@@ -1,5 +1,6 @@
 import { desktopPackageIdentity } from './desktop-package-identity.mjs';
 import { assertElectronLocaleFamilies } from './electron-locale-families.mjs';
+import { sealMacApplication, signMacCarrier } from './macos-bundle-signature.mjs';
 import {
   cp,
   lstat,
@@ -48,7 +49,7 @@ export async function copyRuntimeTree(source, destination) {
   }
 }
 
-/** Directory-only engineering artifact; never publishes or discovers signing credentials. */
+/** Directory-only engineering artifact; local macOS signing needs no credentials. */
 export async function packageLevel3Desktop(stage, output) {
   for (const path of [stage, output]) {
     if (
@@ -129,7 +130,15 @@ export async function packageLevel3Desktop(stage, output) {
         ],
         electronLanguages: ['en', 'ja', 'zh-CN', 'zh-TW'],
         files: ['entry.cjs', 'package.json'],
-        mac: { identity: null, icon: join(stage, 'build/icon.icns'), target: 'dir' },
+        mac: {
+          identity: null,
+          icon: join(stage, 'build/icon.icns'),
+          target: 'dir',
+          extendInfo: {
+            NSLocalNetworkUsageDescription:
+              'Axterm connects to SSH servers and other devices on your local network.',
+          },
+        },
         win: { icon: join(stage, 'build/icon.ico'), signExecutable: false, target: 'dir' },
         linux: {
           executableName: identity.executableName,
@@ -150,20 +159,23 @@ export async function packageLevel3Desktop(stage, output) {
   if (locations.length !== 1) throw new Error('Cannot identify the packaged application directory');
   const app = dirname(join(output, 'artifact', locations[0]));
   const resources = dirname(app);
-  await assertElectronLocaleFamilies(
-    process.platform === 'darwin' ? dirname(dirname(resources)) : dirname(resources),
-  );
+  const artifactRoot = dirname(resources);
+  const macBundle = process.platform === 'darwin' ? dirname(artifactRoot) : null;
+  await assertElectronLocaleFamilies(macBundle ?? artifactRoot);
+  if (macBundle) await signMacCarrier(macBundle);
   await copyRuntimeTree(stage, app);
   await cp(join(stage, 'AXTERM_UPDATE_FEED.json'), join(dirname(app), 'AXTERM_UPDATE_FEED.json'));
   if (process.platform === 'linux')
     await cp(join(stage, 'build/icon.png'), join(dirname(app), 'axterm-icon.png'));
-  const legalDirectory = dirname(dirname(app));
+  const legalDirectory = macBundle ? resources : artifactRoot;
   const electronDist = join(dirname(desktopRequire.resolve('electron/package.json')), 'dist');
   for (const [source, target] of [
     ['LICENSE', 'LICENSE.electron.txt'],
     ['LICENSES.chromium.html', 'LICENSES.chromium.html'],
-  ])
+  ]) {
     await cp(join(electronDist, source), join(legalDirectory, target));
+    if (macBundle) await symlink(join('Resources', target), join(artifactRoot, target));
+  }
   for (const [source, target] of [
     ['LICENSE', 'LICENSE.axterm'],
     ...[
@@ -173,8 +185,11 @@ export async function packageLevel3Desktop(stage, output) {
       'AXTERM_PRODUCTION_DEPENDENCIES.spdx.json',
       'licenses',
     ].map((name) => [name, name]),
-  ])
+  ]) {
     await cp(join(stage, source), join(legalDirectory, target), { recursive: true });
+    if (macBundle) await symlink(join('Resources', target), join(artifactRoot, target));
+  }
+  if (macBundle) await sealMacApplication(macBundle, identity.appId);
   await writeFile(
     join(output, 'LEVEL3_PACKAGE_RESULT.json'),
     JSON.stringify(

@@ -65,6 +65,19 @@ installed_app="$install_directory/$(basename "$source_app")"
 
 ditto "$source_app" "$installed_app"
 
+node --input-type=module - "$installed_app" <<'JS'
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { desktopPackageIdentity } from './scripts/desktop-package-identity.mjs';
+import { verifyMacBundleSignature } from './scripts/macos-bundle-signature.mjs';
+
+const bundle = process.argv[2];
+const inventory = JSON.parse(
+  await readFile(join(bundle, 'Contents/Resources/app/LEVEL3_PACKAGE.json'), 'utf8'),
+);
+await verifyMacBundleSignature(bundle, desktopPackageIdentity(inventory).appId);
+JS
+
 plist_path="$installed_app/Contents/Info.plist"
 if [ ! -f "$plist_path" ]; then
   echo "Installed Axterm Info.plist is missing." >&2

@@ -13,8 +13,23 @@ import { mismatchedPackagedLicenseTexts } from '../../scripts/commercialization/
 
 import { verifyNoVncPackagedBundle } from '../../scripts/commercialization/generate-novnc-source-notices.mjs';
 import { verifySpicePackagedBundle } from '../../scripts/commercialization/generate-spice-source-notices.mjs';
+import { desktopPackageIdentity } from '../../scripts/desktop-package-identity.mjs';
+import { verifyMacBundleSignature } from '../../scripts/macos-bundle-signature.mjs';
 const result = process.env.AXTERM_LEVEL3_PACKAGE_RESULT;
 const artifact = () => resolveLevel3PackagedArtifact({ result });
+
+it.skipIf(!result || process.platform !== 'darwin')(
+  'seals the completed macOS application with its own bundle identifier',
+  async () => {
+    const packaged = (await artifact())!;
+    const inventory = JSON.parse(
+      await readFile(join(packaged.appDirectory, 'LEVEL3_PACKAGE.json'), 'utf8'),
+    );
+    const { appId } = desktopPackageIdentity(inventory);
+    await verifyMacBundleSignature(packaged.artifactRoot, appId);
+    await expect(verifyMacBundleSignature(packaged.artifactRoot, 'Electron')).rejects.toThrow();
+  },
+);
 
 it.skipIf(!result)(
   'retains original external legal materials, every actual dependency notice and exact prepared native addons in the new package',

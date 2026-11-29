@@ -1,4 +1,5 @@
 import { desktopPackageIdentity } from './desktop-package-identity.mjs';
+import { verifyMacBundleSignature } from './macos-bundle-signature.mjs';
 import { cp, lstat, mkdtemp, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
@@ -85,6 +86,7 @@ export async function packageLevel3Installers(app, output) {
     prepackaged.startsWith(output + sep)
   )
     throw Error('Installer output and application cannot contain one another');
+  if (process.platform === 'darwin') await verifyMacBundleSignature(prepackaged, identity.appId);
   const { build } = createRequire(join(desktop, 'package.json'))('electron-builder');
   const discovery = process.env.CSC_IDENTITY_AUTO_DISCOVERY;
   const windowsInput =
