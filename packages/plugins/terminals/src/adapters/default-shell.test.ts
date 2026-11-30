@@ -2,6 +2,23 @@ import { describe, expect, it } from 'vitest';
 import { defaultShellCandidates, openFirstAvailableShell } from './default-shell.ts';
 
 describe('defaultShellCandidates', () => {
+  it('uses only the bundled PowerShell for an unconfigured packaged Windows terminal', () => {
+    const bundled = 'C:\\Program Files\\Axterm\\resources\\app\\powershell\\pwsh.exe';
+    expect(
+      defaultShellCandidates('win32', {
+        AXTERM_BUNDLED_PWSH: bundled,
+        ProgramFiles: 'C:\\Program Files',
+        ComSpec: 'C:\\Windows\\System32\\cmd.exe',
+      }),
+    ).toEqual([bundled]);
+  });
+
+  it('ignores relative paths for the bundled executable', () => {
+    expect(defaultShellCandidates('win32', { AXTERM_BUNDLED_PWSH: '.\\pwsh.exe' })).not.toContain(
+      '.\\pwsh.exe',
+    );
+  });
+
   it('prefers standard PowerShell 7 locations independently of PATH', () => {
     expect(
       defaultShellCandidates(
@@ -28,9 +45,13 @@ describe('defaultShellCandidates', () => {
   });
 
   it('keeps the configured POSIX shell', () => {
-    expect(defaultShellCandidates('linux', { SHELL: '/bin/zsh' }, '/home/tester')).toEqual([
-      '/bin/zsh',
-    ]);
+    expect(
+      defaultShellCandidates(
+        'linux',
+        { SHELL: '/bin/zsh', AXTERM_BUNDLED_PWSH: 'C:\\Axterm\\pwsh.exe' },
+        '/home/tester',
+      ),
+    ).toEqual(['/bin/zsh']);
   });
 });
 

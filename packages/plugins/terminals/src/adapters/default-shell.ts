@@ -9,6 +9,9 @@ export function defaultShellCandidates(
 ): string[] {
   if (platform !== 'win32') return [environment.SHELL ?? '/bin/sh'];
 
+  const bundledPowerShell = environment.AXTERM_BUNDLED_PWSH;
+  if (bundledPowerShell && win32.isAbsolute(bundledPowerShell)) return [bundledPowerShell];
+
   const programFiles = environment.ProgramW6432 ?? environment.ProgramFiles;
   const localAppData =
     environment.LOCALAPPDATA ??

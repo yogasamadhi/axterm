@@ -1,4 +1,12 @@
-import { TERMINAL_ENCODINGS, type TerminalBehavior } from '@axterm/plugin-api/terminals';
+import {
+  DEFAULT_TERMINAL_APPEARANCE,
+  TERMINAL_ENCODINGS,
+  type TerminalBehavior,
+} from '@axterm/plugin-api/terminals';
+import {
+  windowsPowerShellFontFamily,
+  windowsPowerShellFontName,
+} from '../windows-powershell-font.ts';
 import { TerminalFilePanes } from './files/owner.ts';
 import { TerminalFileDropOwner, type TerminalDropState } from './drop/owner.ts';
 import { TerminalFileDropDialog } from './drop/dialog.tsx';
@@ -115,6 +123,25 @@ const cx = (...names: string[]) => names.map((name) => `${name} ${styles[name] ?
 /** Terminals owns its UI contributions, model commands and byte renderer. */
 export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
   ctx.effect(() => ctx.locale.register('terminals', dictionaries));
+  let bundledFont: Promise<boolean> | undefined;
+  let loadedFont: FontFace | undefined;
+  let fontOwnerClosed = false;
+  const loadBundledFont = () =>
+    (bundledFont ??= new FontFace(windowsPowerShellFontName, 'url(assets/axterm-meslo.ttf)')
+      .load()
+      .then(
+        (font) => {
+          if (fontOwnerClosed) return false;
+          document.fonts.add(font);
+          loadedFont = font;
+          return true;
+        },
+        () => false,
+      ));
+  ctx.effect(() => () => {
+    fontOwnerClosed = true;
+    if (loadedFont) document.fonts.delete(loadedFont);
+  });
   const workspace = ctx.workspaceUi;
   const interactions = new TerminalViewOwner();
   ctx.provide('terminalViewUi', interactions);
@@ -1003,8 +1030,10 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
               clearTimeout(timer);
             };
           }
+          const useBundledFont = session.appearance.fontFamily === windowsPowerShellFontFamily;
           const terminal = new Terminal({
             ...session.appearance,
+            ...(useBundledFont ? { fontFamily: DEFAULT_TERMINAL_APPEARANCE.fontFamily } : {}),
             allowProposedApi: true,
             allowTransparency: true,
             scrollback: session.behavior.scrollback,
@@ -1104,6 +1133,12 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
             fitter.fit();
             if (ready) channel.resize(terminal.cols, terminal.rows);
           };
+          if (useBundledFont)
+            void loadBundledFont().then((loaded) => {
+              if (!loaded || disposed || lifetime.signal.aborted) return;
+              terminal.options.fontFamily = windowsPowerShellFontFamily;
+              fit();
+            });
           let outputDecoder = createTerminalOutputDecoder(
             encodingOverrides.get(tabId) ?? session.behavior.encoding,
           );

@@ -15,6 +15,26 @@ replace file-level notices, source-availability duties or legal review.
 Axterm's own code is licensed under Apache-2.0 (see LICENSE). That license does
 not replace the licenses or copyright notices below.
 
+PowerShell 7.6.9 for Windows x64
+--------------------------------
+The Windows x64 desktop package includes Microsoft's PowerShell distribution
+under resources/app/powershell. The unmodified release includes its own .NET
+runtime, MIT LICENSE.txt and ThirdPartyNotices.txt in that directory.
+Source and release: https://github.com/PowerShell/PowerShell/releases/tag/v7.6.9
+
+Oh My Posh 33.4.1 and ys theme
+-----------------------------
+The Windows x64 desktop package includes the upstream Windows executable, ys
+theme configuration, and MIT license under resources/app/powershell/oh-my-posh.
+Source and release: https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.4.1
+
+MesloLGM Nerd Font Mono (Nerd Fonts 3.5.1)
+----------------------------------------
+The Windows x64 Web assets include the unmodified regular font from the Meslo
+archive. The original Meslo Apache-2.0 notice and Nerd Fonts distribution
+readme are under resources/app/powershell/meslo.
+Source and release: https://github.com/ryanoasis/nerd-fonts/releases/tag/v3.5.1
+
 Preserved historical copyright notices pending source review
 ------------------------------------------------------------
 Two historical source and locale archives carried the following copyright

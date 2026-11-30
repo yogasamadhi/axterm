@@ -20,13 +20,25 @@ test.beforeEach(({ browserName: _browserName }, info) => {
   );
 });
 
-test('Windows unconfigured local terminal starts with PowerShell 7', async () => {
+test('Windows unconfigured local terminal starts with PowerShell 7', async ({
+  browserName: _browserName,
+}, info) => {
   test.skip(process.platform !== 'win32', 'PowerShell 7 is the Windows platform default.');
+  const bundled = info.project.name === 'packaged' && process.arch === 'x64';
   const userData = await mkdtemp(resolve(tmpdir(), 'axterm-pwsh-default-'));
   const app = await launchLevel3Desktop({
     executablePath,
     args: [`--user-data-dir=${userData}`],
-    env: { ...process.env },
+    env: {
+      ...process.env,
+      ...(bundled
+        ? {
+            ProgramFiles: resolve(userData, 'no-installed-powershell'),
+            ProgramW6432: resolve(userData, 'no-installed-powershell'),
+            LOCALAPPDATA: resolve(userData, 'no-windowsapps-alias'),
+          }
+        : {}),
+    },
   });
   try {
     const page = await app.firstWindow();
@@ -41,6 +53,77 @@ test('Windows unconfigured local terminal starts with PowerShell 7', async () =>
     await expect
       .poll(() => layer.locator('.xterm-rows').textContent())
       .toContain('AXTERM_PWSH_MAJOR=7');
+    if (bundled) {
+      const appPath = await app.evaluate(({ app }) => app.getAppPath());
+      const expected = resolve(appPath, 'powershell').replaceAll("'", "''");
+      await input.pressSequentially(
+        `'AXTERM_BUNDLE=' + (@($PSVersionTable.PSVersion, $PSVersionTable.PSEdition, [Runtime.InteropServices.RuntimeInformation]::ProcessArchitecture, (Get-PSReadLineOption).HistorySaveStyle, ($PSHOME -ieq '${expected}')) -join '|')`,
+      );
+      await input.press('Enter');
+      await expect
+        .poll(() => layer.locator('.xterm-rows').textContent())
+        .toContain('AXTERM_BUNDLE=7.6.9|Core|X64|SaveNothing|True');
+
+      await expect
+        .poll(() =>
+          page.evaluate(() =>
+            Array.from(document.fonts).some(
+              (font) =>
+                font.family.replaceAll('"', '') === 'Axterm Meslo' && font.status === 'loaded',
+            ),
+          ),
+        )
+        .toBe(true);
+      await expect(layer.locator('.xterm-rows')).toHaveCSS(
+        'font-family',
+        '"Axterm Meslo", Consolas, monospace',
+      );
+      await input.pressSequentially(
+        "'AXTERM_POSH=' + (@((oh-my-posh version), (Split-Path $env:POSH_CONFIG -Leaf), [bool](Get-Module oh-my-posh-core)) -join '|')",
+      );
+      await input.press('Enter');
+      await expect
+        .poll(() => layer.locator('.xterm-rows').textContent())
+        .toContain('AXTERM_POSH=33.4.1|ys.omp.json|True');
+      await input.pressSequentially(
+        "$o = Get-PSReadLineOption; 'AXTERM_READLINE=' + (@((Get-Module PSReadLine).Version, $o.EditMode, $o.PredictionSource, $o.PredictionViewStyle, $o.HistoryNoDuplicates) -join '|')",
+      );
+      await input.press('Enter');
+      await expect
+        .poll(() => layer.locator('.xterm-rows').textContent())
+        .toContain('AXTERM_READLINE=2.4.5|Windows|History|InlineView|True');
+
+      await app.evaluate(({ clipboard }) =>
+        clipboard.writeText("'AXTERM_' + 'PASTE_ONE'\n'AXTERM_' + 'PASTE_TWO'"),
+      );
+      await input.press('Control+v');
+      const pasteDialog = page.getByRole('dialog', { name: '确认粘贴到终端' });
+      await pasteDialog.getByRole('button', { name: '确认粘贴', exact: true }).click();
+      await expect(pasteDialog).toHaveCount(0);
+      await input.press('Enter');
+      const terminalRows = layer.locator('.xterm-rows');
+      await expect.poll(() => terminalRows.textContent()).toContain('AXTERM_PASTE_ONE');
+      await expect.poll(() => terminalRows.textContent()).toContain('AXTERM_PASTE_TWO');
+
+      await input.pressSequentially("'AXTERM_' + 'PREDICT_OK'");
+      await input.press('Enter');
+      const predictionResults = async () =>
+        (await terminalRows.textContent())?.split('AXTERM_PREDICT_OK').length;
+      await expect.poll(predictionResults).toBe(2);
+      await input.pressSequentially("'AXTERM_' + 'PREDICT");
+      await input.press('ArrowRight');
+      await input.press('Enter');
+      await expect.poll(predictionResults).toBe(3);
+
+      await input.pressSequentially('Get-Item -Lit');
+      await input.press('Tab');
+      await expect.poll(() => terminalRows.textContent()).toContain('Get-Item -LiteralPath');
+      await input.press('Escape');
+      await input.press('F2');
+      await input.pressSequentially("'AXTERM_F2=' + (Get-PSReadLineOption).PredictionViewStyle");
+      await input.press('Enter');
+      await expect.poll(() => terminalRows.textContent()).toContain('AXTERM_F2=ListView');
+    }
   } finally {
     await closeLevel3Desktop(app);
     await rm(userData, { recursive: true, force: true });

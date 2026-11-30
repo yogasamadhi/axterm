@@ -265,7 +265,16 @@ export class DesktopShell {
       executable: process.execPath,
       entry: this.options.hostEntry,
       home: this.options.home,
-      environment,
+      environment: {
+        ...Object.fromEntries(
+          Object.entries(environment).filter(
+            ([key]) => key.toUpperCase() !== 'AXTERM_BUNDLED_PWSH',
+          ),
+        ),
+        ...(app.isPackaged && process.platform === 'win32' && process.arch === 'x64'
+          ? { AXTERM_BUNDLED_PWSH: join(app.getAppPath(), 'powershell', 'pwsh.exe') }
+          : {}),
+      },
       vault: this.vault,
       windows: this.windowPreferences,
       lifecycle: this.lifecycle,

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Prepared independent source snapshot, excluding this review ledger",
-  "sourceScopeSha256": "58e53a29abb8629e0210c5736b856db6a451f5ee053285933d36081b0b2964cc",
+  "sourceScopeSha256": "5db0830b8bfa65279ec5ed167fc9d71eb5ee0818158a7e262abfdf313417d231",
   "limitations": [
     "A path and byte hash identify review scope; they do not establish authorship, license, rights or package inclusion.",
     "Git author metadata and prospective contribution rules do not grant retrospective permission for these bytes.",
@@ -312,8 +312,8 @@
     {
       "file": {
         "path": "README.md",
-        "bytes": 1246,
-        "sha256": "2e69fdd6baf8d511ceec2710471088c8a0533a706645d443f3d0cb997e02aa10"
+        "bytes": 1714,
+        "sha256": "95a0133985089365d68c390dbb8abaaa51c7b4d2b2d653a0b14a70f23d0a3bb2"
       },
       "review": {
         "status": "pending",
@@ -372,8 +372,8 @@
     {
       "file": {
         "path": "THIRD_PARTY_NOTICES.txt",
-        "bytes": 27036,
-        "sha256": "852248eaf19de6ede2fa4b87e730bbab3af6cff6f1832647af4a78faf331e109"
+        "bytes": 28079,
+        "sha256": "1de321a311d6e3607daf4ec4c3f3540eeb7c837f782802cee27c211d9ca07fd4"
       },
       "review": {
         "status": "pending",
@@ -972,8 +972,8 @@
     {
       "file": {
         "path": "apps/desktop/src/shell/application.ts",
-        "bytes": 28455,
-        "sha256": "12ec497d029dbdfdfa0e8233006d0c2c7b3a4d6dd8827db52e111aaf35e18e42"
+        "bytes": 28823,
+        "sha256": "12040f1ac8eb0b16be8db02210ae5d6b8ec45f4872ddde7847b5e829b220b777"
       },
       "review": {
         "status": "pending",
@@ -1432,8 +1432,8 @@
     {
       "file": {
         "path": "apps/desktop/src/shell/web-document.ts",
-        "bytes": 6377,
-        "sha256": "05cd063a4028be608bba86583719628048cfb91476c391b860c7ba7b0f1453ea"
+        "bytes": 6399,
+        "sha256": "b8918c91a88b9dcd1bf0ea47d174067a6ce1afbf99840a71444030a003193719"
       },
       "review": {
         "status": "pending",
@@ -27792,8 +27792,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/adapters/default-shell.test.ts",
-        "bytes": 1677,
-        "sha256": "16e134769cc78a2058cdde59cf4a63446396eb21dfb7273234bbe9f889bd0c29"
+        "bytes": 2364,
+        "sha256": "ce0b461a7ec04770ce264efc80afe0e3fb153cad5ffd55cb852e49e71913241b"
       },
       "review": {
         "status": "pending",
@@ -27812,8 +27812,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/adapters/default-shell.ts",
-        "bytes": 1435,
-        "sha256": "0fbbc04b7b86edcc5c685bf447a3cacf281ceb737a829360efcde19d34e62c25"
+        "bytes": 1589,
+        "sha256": "0fed676c3e503fd2b2ff9c56460c695f93a9d4dfd98d674de3b1d4f53809fec0"
       },
       "review": {
         "status": "pending",
@@ -27912,8 +27912,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/adapters/node-pty-adapter.ts",
-        "bytes": 5518,
-        "sha256": "beb0cdbb19f8b957b82fcc717a31fe1cade11ca8e646eeefdb6d2124f1770d27"
+        "bytes": 7058,
+        "sha256": "5a0d3ad32976bc5431c405a7b38007eece3069ec84a3de00e36e554637bcfc27"
       },
       "review": {
         "status": "pending",
@@ -28632,8 +28632,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/application/terminal-service.test.ts",
-        "bytes": 45427,
-        "sha256": "b3e46603780b0122a0fc5589de76e397868eead63e46d03048bcdfd569c4fed6"
+        "bytes": 46205,
+        "sha256": "7847b7b5c1a9c4c7a7b0bc4436a53c4b2bc9903349953ed6acb5cfd354e6f7ec"
       },
       "review": {
         "status": "pending",
@@ -28652,8 +28652,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/application/terminal-service.ts",
-        "bytes": 64798,
-        "sha256": "79cbfaec86ee4d4df6aba7589e5d53ed69fa190dccbe2968918ea4c691ddf8f8"
+        "bytes": 64943,
+        "sha256": "d723afac21b1eedb29541ad417db928caaf140b6aff7b59a2024c53b14bdcedf"
       },
       "review": {
         "status": "pending",
@@ -30932,8 +30932,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/ui.tsx",
-        "bytes": 96572,
-        "sha256": "77a0826c7ec5c2568288492bbe9001653c2dc4fb5833dec965edf36328428771"
+        "bytes": 97759,
+        "sha256": "66baa0057c7788b3b7576461c41bd574d0d7c69a75401b401943be291dbab927"
       },
       "review": {
         "status": "pending",
@@ -31132,8 +31132,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/ports/terminal-channel.ts",
-        "bytes": 521,
-        "sha256": "da73acf121601b91c37258aa1f90c56ed7722d6454da4edf302e876ceb724183"
+        "bytes": 637,
+        "sha256": "52343b9df0340be646cef4acceb653076fe78ae2d646cb23f21112352507fba3"
       },
       "review": {
         "status": "pending",
@@ -31254,6 +31254,26 @@
         "path": "packages/plugins/terminals/src/types/xterm-headless-entry.d.ts",
         "bytes": 257,
         "sha256": "f8a902e4d442428de2584f8221497fc191eb8498571382a7e1addc7445a7e5d1"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "packages/plugins/terminals/src/windows-powershell-font.ts",
+        "bytes": 139,
+        "sha256": "85e8c6087631b5e7d3f9164d8b15405a39881327e1547b863f2f02ad9cbf6505"
       },
       "review": {
         "status": "pending",
@@ -33611,6 +33631,26 @@
     },
     {
       "file": {
+        "path": "scripts/bundle-windows-powershell.mjs",
+        "bytes": 4814,
+        "sha256": "b79dfb78a4ed22db3773a511ffc77f3eede4432c77a3b2817bb4173b44acd9be"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
         "path": "scripts/client-artifact.mjs",
         "bytes": 1102,
         "sha256": "3a3524c3b123db04fc482e417b25422e8b38b6a88a51da0d1b1a9f549a54ddd2"
@@ -35272,8 +35312,8 @@
     {
       "file": {
         "path": "scripts/package-level3-desktop.mjs",
-        "bytes": 8384,
-        "sha256": "9fa7809182b85ffd12fcad02b55e90415cdabd77c62b714217d57e45a135e832"
+        "bytes": 8811,
+        "sha256": "9b8d2679c3f7d340a7fb1fa7725c1057867d8167f222d22525863f93f63adf12"
       },
       "review": {
         "status": "pending",
@@ -36092,8 +36132,8 @@
     {
       "file": {
         "path": "tests/e2e/level3-windows-terminal.spec.ts",
-        "bytes": 22542,
-        "sha256": "b7afa998f968723703cc08bd2da36bf6cf339c9a9d8083bf8a2941aacccf9045"
+        "bytes": 26402,
+        "sha256": "d427a0f24ba15c42d8fdda956194fc3f02b6d68ef8659e6cfc8d5adf74c51ee1"
       },
       "review": {
         "status": "pending",
@@ -44894,6 +44934,26 @@
         "path": "tests/unit/bookmark-trigger-presets.test.ts",
         "bytes": 3161,
         "sha256": "83c8e90b0401daa1a7ad81036873073e8c38b57912bd40753de58d1fa91e0ab3"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "tests/unit/bundle-windows-powershell.test.ts",
+        "bytes": 949,
+        "sha256": "7a6b86cc40dd481dbad8663d4b56487ec1abcbd27958d7f5dbc359d3234d4411"
       },
       "review": {
         "status": "pending",

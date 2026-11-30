@@ -1,14 +1,29 @@
 import { homedir } from 'node:os';
 import { resolve } from 'node:path';
 import type { SubprocessService, SubprocessTerminalHandle } from '@axterm/plugin-api/host';
-import type { PtyPort, TerminalChannel, ShellIntegrationKind } from '../ports/terminal-channel.ts';
+import type {
+  PtyPort,
+  LocalTerminalChannel,
+  ShellIntegrationKind,
+} from '../ports/terminal-channel.ts';
 import { SHELL_INTEGRATION_SENTINEL_VARIABLE } from '../ports/terminal-channel.ts';
 import { defaultShellCandidates } from './default-shell.ts';
+import { windowsPowerShellFontFamily } from '../windows-powershell-font.ts';
+
+const windowsPowerShellStartup = [
+  "Import-Module (Join-Path $PSHOME 'Modules/PSReadLine/PSReadLine.psd1')",
+  'Set-PSReadLineOption -EditMode Windows -PredictionSource History -PredictionViewStyle InlineView -HistoryNoDuplicates -HistorySaveStyle SaveNothing',
+  "$poshDirectory = Join-Path $PSHOME 'oh-my-posh'",
+  '$env:PATH = $poshDirectory + [IO.Path]::PathSeparator + $env:PATH',
+  "$poshInit = & (Join-Path $poshDirectory 'oh-my-posh.exe') init pwsh --config (Join-Path $poshDirectory 'ys.omp.json') --print",
+  'if ($LASTEXITCODE -eq 0 -and $poshInit) { Invoke-Expression ($poshInit -join [Environment]::NewLine) }',
+  'Remove-Variable poshDirectory, poshInit',
+].join('; ');
 
 /** Maps the owned subprocess capability to the application's binary terminal port. */
 export class NodePtyAdapter implements PtyPort {
   constructor(private readonly subprocess: SubprocessService) {}
-  async open(input: Parameters<PtyPort['open']>[0]): Promise<TerminalChannel> {
+  async open(input: Parameters<PtyPort['open']>[0]): Promise<LocalTerminalChannel> {
     const cwd = resolve(input.cwd || homedir());
     const args = [
       ...(input.loginShell && process.platform !== 'win32' ? ['-l'] : []),
@@ -17,13 +32,27 @@ export class NodePtyAdapter implements PtyPort {
     let terminal: SubprocessTerminalHandle | undefined;
     let selected: string | undefined;
     let lastError: unknown;
+    let defaultFontFamily: string | undefined;
     for (const shell of input.shell ? [input.shell] : defaultShellCandidates()) {
       input.signal?.throwIfAborted();
+      const bundled =
+        process.platform === 'win32' && !input.shell && shell === process.env.AXTERM_BUNDLED_PWSH;
+      const defaultInteractive = bundled && args.length === 0;
+      const argv = defaultInteractive
+        ? [shell, '-NoLogo', '-NoProfile', '-NoExit', '-Command', windowsPowerShellStartup]
+        : [shell, ...args];
+      const env = sanitizeEnvironment(input.env);
+      if (bundled) {
+        env.POWERSHELL_TELEMETRY_OPTOUT = '1';
+        env.POWERSHELL_UPDATECHECK = 'Off';
+      }
+      if (defaultInteractive && process.env.AXTERM_HOME)
+        env.OMP_CACHE_DIR = process.env.AXTERM_HOME;
       try {
         terminal = await this.subprocess.spawnTerminal({
-          argv: [shell, ...args],
+          argv,
           cwd,
-          env: sanitizeEnvironment(input.env),
+          env,
           terminalType: input.term,
           cols: input.cols,
           rows: input.rows,
@@ -32,6 +61,7 @@ export class NodePtyAdapter implements PtyPort {
           ...(input.signal ? { signal: input.signal } : {}),
         });
         selected = shell;
+        if (defaultInteractive) defaultFontFamily = windowsPowerShellFontFamily;
         break;
       } catch (error) {
         lastError = error;
@@ -87,6 +117,7 @@ export class NodePtyAdapter implements PtyPort {
     return {
       pid: handle.pid,
       cwd,
+      ...(defaultFontFamily ? { defaultFontFamily } : {}),
       shellIntegrationKind: detectShellIntegrationKind(selected),
       write: (bytes) => {
         const copy = Buffer.from(bytes);

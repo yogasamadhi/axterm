@@ -458,6 +458,23 @@ describe('TerminalService', () => {
     await service.closeAll();
   });
 
+  it('uses the local shell font when a terminal profile has not supplied one', async () => {
+    const defaultFontFamily = "'Axterm Meslo', Consolas, monospace";
+    const service = new TerminalService({
+      open: () => Object.assign(new FakeChannel('unsupported'), { defaultFontFamily }),
+    });
+    try {
+      const size = { cols: 80, rows: 24 };
+      const unconfigured = await service.createLocal(size);
+      const appearance = { ...DEFAULT_TERMINAL_APPEARANCE, fontFamily: 'Consolas, monospace' };
+      const configured = await service.createLocal({ ...size, appearance });
+      expect(unconfigured.appearance.fontFamily).toBe(defaultFontFamily);
+      expect(configured.appearance).toEqual(appearance);
+    } finally {
+      await service.closeAll();
+    }
+  });
+
   it('uses binary terminal frames, validates controls, applies backpressure and cleans resources', async () => {
     const channel = new FakeChannel();
     const pty: PtyPort = { open: () => channel };

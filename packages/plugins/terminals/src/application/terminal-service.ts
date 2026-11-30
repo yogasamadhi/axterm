@@ -305,7 +305,12 @@ export class TerminalService {
       title: '本地终端',
       state: 'ready',
       ...(input.profileId ? { profileId: input.profileId } : {}),
-      appearance: { ...(input.appearance ?? DEFAULT_TERMINAL_APPEARANCE) },
+      appearance: {
+        ...(input.appearance ?? DEFAULT_TERMINAL_APPEARANCE),
+        ...(!input.appearance && channel.defaultFontFamily
+          ? { fontFamily: channel.defaultFontFamily }
+          : {}),
+      },
       behavior: { ...(input.behavior ?? DEFAULT_TERMINAL_BEHAVIOR) },
       createdAt: new Date().toISOString(),
     };

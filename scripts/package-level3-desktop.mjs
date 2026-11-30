@@ -1,6 +1,7 @@
 import { desktopPackageIdentity } from './desktop-package-identity.mjs';
 import { assertElectronLocaleFamilies } from './electron-locale-families.mjs';
 import { sealMacApplication, signMacCarrier } from './macos-bundle-signature.mjs';
+import { bundleWindowsPowerShell } from './bundle-windows-powershell.mjs';
 import {
   cp,
   lstat,
@@ -164,6 +165,11 @@ export async function packageLevel3Desktop(stage, output) {
   await assertElectronLocaleFamilies(macBundle ?? artifactRoot);
   if (macBundle) await signMacCarrier(macBundle);
   await copyRuntimeTree(stage, app);
+  if (process.platform === 'win32' && process.arch === 'x64') {
+    const web = createRequire(join(app, 'package.json')).resolve('@axterm/web/dist');
+    inventory.bundledPowerShell = await bundleWindowsPowerShell(app, join(dirname(web), 'assets'));
+    await writeFile(join(app, 'LEVEL3_PACKAGE.json'), JSON.stringify(inventory, null, 2) + '\n');
+  }
   await cp(join(stage, 'AXTERM_UPDATE_FEED.json'), join(dirname(app), 'AXTERM_UPDATE_FEED.json'));
   if (process.platform === 'linux')
     await cp(join(stage, 'build/icon.png'), join(dirname(app), 'axterm-icon.png'));
