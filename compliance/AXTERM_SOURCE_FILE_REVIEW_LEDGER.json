@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Prepared independent source snapshot, excluding this review ledger",
-  "sourceScopeSha256": "65bf94cf213275b41a123a3d6203713bb8fe9c6d6c24f96f7f71bb3cd0dacc39",
+  "sourceScopeSha256": "58e53a29abb8629e0210c5736b856db6a451f5ee053285933d36081b0b2964cc",
   "limitations": [
     "A path and byte hash identify review scope; they do not establish authorship, license, rights or package inclusion.",
     "Git author metadata and prospective contribution rules do not grant retrospective permission for these bytes.",
@@ -72,8 +72,8 @@
     {
       "file": {
         "path": ".gitattributes",
-        "bytes": 372,
-        "sha256": "8e64e9dd95334ff22eced205e116daece611b4cb7e50376c8266c65cb984036c"
+        "bytes": 364,
+        "sha256": "7294009d01d07e664b499c8fbaee962ec41265d9f6352c46c644465315d1b04e"
       },
       "review": {
         "status": "pending",
@@ -30912,8 +30912,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/ui.module.css",
-        "bytes": 10977,
-        "sha256": "9077c5518726d5add97b56b5de8af1b7166d8f7f40ab8ec06aa19d85d4e2e6df"
+        "bytes": 11086,
+        "sha256": "f57efe0609e4ae164b5a74d93b89708cc7e881a87160604a4b80a5ab7227db38"
       },
       "review": {
         "status": "pending",
@@ -35211,6 +35211,26 @@
     },
     {
       "file": {
+        "path": "scripts/macos-bundle-signature.mjs",
+        "bytes": 1626,
+        "sha256": "31ce14684baa3aec605736cc25296b850854f14ce005e1dc0b8e1f5509a3da2c"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
         "path": "scripts/native-build-snapshot.mjs",
         "bytes": 1216,
         "sha256": "14a3ffbc4e4d35a6c64a30e0a5f893249172dc2de692ecea20d3ac3ac9a899a1"
@@ -35252,8 +35272,8 @@
     {
       "file": {
         "path": "scripts/package-level3-desktop.mjs",
-        "bytes": 7714,
-        "sha256": "de2abe76787a9d6d8acf882abc1a51b120c1b9e0f59060164086a83bf28866db"
+        "bytes": 8384,
+        "sha256": "9fa7809182b85ffd12fcad02b55e90415cdabd77c62b714217d57e45a135e832"
       },
       "review": {
         "status": "pending",
@@ -35272,8 +35292,8 @@
     {
       "file": {
         "path": "scripts/package-level3-installers.mjs",
-        "bytes": 5060,
-        "sha256": "d87858a8cb40ad3a88409becdb13aa71de3397b2717baad18fc7ceda7718753d"
+        "bytes": 5231,
+        "sha256": "250d4d54829fb3515d1a4275cbd35f2f84035febfb354d4bb550b16f487d9c3b"
       },
       "review": {
         "status": "pending",
@@ -35672,8 +35692,8 @@
     {
       "file": {
         "path": "scripts/test-macos-dmg.sh",
-        "bytes": 3573,
-        "sha256": "9ef8448c101852eac0dc8e6092d8d3f0da7a6dce9d3bfca15d73407a41618679"
+        "bytes": 4102,
+        "sha256": "c3b46c5836c6c70a97f8481e7f1cd9a5acff4406f1a3579f96da8e2e27ed2e43"
       },
       "review": {
         "status": "pending",
@@ -35952,8 +35972,8 @@
     {
       "file": {
         "path": "tests/e2e/level3-platform-window.spec.ts",
-        "bytes": 5752,
-        "sha256": "569efadfb6c390b777e9b8535ffb5c18a75001e17a0aac023f41ac1e4b27dc73"
+        "bytes": 8161,
+        "sha256": "2e2e4ecb57cf4026c5d8fe11376f478bf7be783fac4fb77eb851d31ca56db77c"
       },
       "review": {
         "status": "pending",
@@ -41072,8 +41092,8 @@
     {
       "file": {
         "path": "tests/integration/level3-native-package-materials.test.ts",
-        "bytes": 7571,
-        "sha256": "3965217fbd56b5bbc03dca15d196bb11acd9686c1b037957d67e8706ddbf9063"
+        "bytes": 8278,
+        "sha256": "1e18c49c51e730da3ad5c20858a7a25df2f8a91924023f6fc60a35b16f1eaf0e"
       },
       "review": {
         "status": "pending",

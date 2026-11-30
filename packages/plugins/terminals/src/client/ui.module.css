@@ -177,6 +177,8 @@
   overflow: hidden;
 }
 .terminal-canvas {
+  /* FitAddon measures this element's computed size as the xterm content area. */
+  box-sizing: content-box;
   z-index: var(--ax-layer-terminals-ui-terminal-canvas-z-index);
   padding: 8px;
 }

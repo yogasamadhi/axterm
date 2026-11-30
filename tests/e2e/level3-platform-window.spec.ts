@@ -13,6 +13,62 @@ test.beforeEach(({ browserName: _browserName }, info) => {
   );
 });
 
+test('the terminal keeps its last row visible after resizing', async () => {
+  const home = await mkdtemp(resolve(tmpdir(), 'axterm-terminal-fit-'));
+  let app: Awaited<ReturnType<typeof launchLevel3Desktop>> | undefined;
+  try {
+    app = await launchLevel3Desktop({
+      executablePath: createRequire(resolve('apps/desktop/package.json'))('electron') as string,
+      args: [`--user-data-dir=${home}`],
+      env: { ...process.env },
+    });
+    const page = await app.firstWindow();
+    const terminal = page.locator('[data-terminal-channel=ready]:visible');
+    await expect(terminal).toHaveAttribute('data-terminal-capabilities', 'ready');
+    const canvas = terminal.locator('.terminal-canvas');
+    await canvas.locator('.xterm-rows > div').first().waitFor();
+    const measure = () =>
+      canvas.evaluate((element) => {
+        const bounds = element.getBoundingClientRect();
+        const style = getComputedStyle(element);
+        const paddingBottom = Number.parseFloat(style.paddingBottom);
+        const rows = element.querySelectorAll('.xterm-rows > div');
+        const lastRow = rows[rows.length - 1]!.getBoundingClientRect();
+        return {
+          canvasHeight: bounds.height,
+          availableHeight: bounds.height - Number.parseFloat(style.paddingTop) - paddingBottom,
+          rowHeight: lastRow.height,
+          rows: rows.length,
+          bottomGap: bounds.bottom - paddingBottom - lastRow.bottom,
+        };
+      });
+
+    const width = 1100;
+    const initialHeight = 780;
+    await page.setViewportSize({ width, height: initialHeight });
+    const { canvasHeight, rowHeight } = await measure();
+    expect(rowHeight).toBeGreaterThan(0);
+    // Choose a height where the outer box fits another row, but the padded content does not.
+    const wholeRows = Math.floor(canvasHeight / rowHeight) - 1;
+    const height = Math.ceil(initialHeight - canvasHeight + wholeRows * rowHeight);
+    await page.setViewportSize({ width, height });
+
+    await expect
+      .poll(async () => {
+        const { availableHeight, rowHeight, rows } = await measure();
+        return rows - Math.floor(Math.floor(availableHeight) / rowHeight);
+      })
+      .toBe(0);
+    expect((await measure()).bottomGap).toBeGreaterThanOrEqual(-0.5);
+  } finally {
+    try {
+      if (app) await closeLevel3Desktop(app);
+    } finally {
+      await rm(home, { recursive: true, force: true });
+    }
+  }
+});
+
 test('the close control remains hittable and applies the platform policy with multiple tabs', async () => {
   test.skip(process.platform === 'darwin', 'Custom native title-bar controls are Windows/Linux.');
   const home = await mkdtemp(resolve(tmpdir(), 'axterm-platform-close-'));
