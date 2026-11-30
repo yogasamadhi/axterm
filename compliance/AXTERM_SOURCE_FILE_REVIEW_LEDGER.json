@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Prepared independent source snapshot, excluding this review ledger",
-  "sourceScopeSha256": "5db0830b8bfa65279ec5ed167fc9d71eb5ee0818158a7e262abfdf313417d231",
+  "sourceScopeSha256": "ce76335d358db2d8f1e4bfe314cd52fc25580fea6993add8c868ea2356af7bda",
   "limitations": [
     "A path and byte hash identify review scope; they do not establish authorship, license, rights or package inclusion.",
     "Git author metadata and prospective contribution rules do not grant retrospective permission for these bytes.",
@@ -232,8 +232,8 @@
     {
       "file": {
         "path": "ARCHITECTURE.md",
-        "bytes": 4006,
-        "sha256": "df70a6b5242b25326b3347706e2a39bfca06360a0e5f2ae01ee83d646181c34b"
+        "bytes": 4104,
+        "sha256": "22f6ecfb3a3b36e9f8802b15c479bef9c071123b6bb4a85ee1ac1830c0594458"
       },
       "review": {
         "status": "pending",
@@ -312,8 +312,8 @@
     {
       "file": {
         "path": "README.md",
-        "bytes": 1714,
-        "sha256": "95a0133985089365d68c390dbb8abaaa51c7b4d2b2d653a0b14a70f23d0a3bb2"
+        "bytes": 1803,
+        "sha256": "1ad4a5c64fba403cab85b5f2e2744758780b9ee6a04ec5eaac8253f3ee5dbd84"
       },
       "review": {
         "status": "pending",
@@ -27892,8 +27892,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/adapters/node-pty-adapter.test.ts",
-        "bytes": 8535,
-        "sha256": "8a14cdf5e8fa5860296755fd9b9b722fa9182b59ebf99463d6b3fcda2063a306"
+        "bytes": 8653,
+        "sha256": "ffed2ee1411263f779f1adab7fda96f9f50e63a8b8ac5c3f5d605f5df1d64275"
       },
       "review": {
         "status": "pending",
@@ -27912,8 +27912,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/adapters/node-pty-adapter.ts",
-        "bytes": 7058,
-        "sha256": "5a0d3ad32976bc5431c405a7b38007eece3069ec84a3de00e36e554637bcfc27"
+        "bytes": 7374,
+        "sha256": "196ed8ac2815d85c1e94bbf31305accae68726f1f196d5e7cf7270aee55f8d41"
       },
       "review": {
         "status": "pending",
@@ -36132,8 +36132,8 @@
     {
       "file": {
         "path": "tests/e2e/level3-windows-terminal.spec.ts",
-        "bytes": 26402,
-        "sha256": "d427a0f24ba15c42d8fdda956194fc3f02b6d68ef8659e6cfc8d5adf74c51ee1"
+        "bytes": 28933,
+        "sha256": "26eb9ac933bc26252f5dd854c74b0f4906344d0450cd3cf703667057c1c0ce4d"
       },
       "review": {
         "status": "pending",

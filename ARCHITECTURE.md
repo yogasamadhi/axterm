@@ -24,7 +24,7 @@ Axterm 是 Apache-2.0 桌面终端与远程运维工具。采用 Cordis Level 3�
 
 - Desktop Host 默认 loopback + 系统分配端口；凭据每 generation 更新，只存 Shell 内存。Web 经无 token URL 的认证页 POST /connect 交换；不使用 wildcard CORS。
 - Saved Secret 使用 application-local Host Credential Vault，业务库只存 credentialRef；禁止系统 Keychain/Credential Manager/Keyring/safeStorage。Secret 不进入 UI 状态、浏览器存储、URL 或日志。
-- Unknown/Changed SSH Host Key 须用户确认；Changed 必须高风险展示。Terminal history 默认不持久化。
+- Unknown/Changed SSH Host Key 须用户确认，Changed 必须高风险展示。Axterm 通用终端历史默认不持久化。Windows x64 的默认内置 PowerShell 通过 PSReadLine 本地保存已提交的命令。
 - AI 是 Host 业务域，优先复用固定 vendor/pi 的 Agent 循环和模型协议；Renderer 不调用 Provider SDK，Tool 调 Application Service。
 - AI 上下文有界且脱敏；不暴露或持久化隐藏推理。生成命令默认不执行。聊天模式无可执行工具；工作模式按所有者要求使用 Pi 循环和当前执行账户完整权限，暂停命令审核与逐条命令确认，保留目标/generation 绑定、取消、脱敏、资源上限与执行事实。其他 Tool/MCP 审批不变。OAuth/订阅登录和刷新直接复用 Pi，凭据只存应用 Vault。
 

@@ -62,7 +62,7 @@ test('Windows unconfigured local terminal starts with PowerShell 7', async ({
       await input.press('Enter');
       await expect
         .poll(() => layer.locator('.xterm-rows').textContent())
-        .toContain('AXTERM_BUNDLE=7.6.9|Core|X64|SaveNothing|True');
+        .toContain('AXTERM_BUNDLE=7.6.9|Core|X64|SaveIncrementally|True');
 
       await expect
         .poll(() =>
@@ -126,6 +126,66 @@ test('Windows unconfigured local terminal starts with PowerShell 7', async ({
     }
   } finally {
     await closeLevel3Desktop(app);
+    await rm(userData, { recursive: true, force: true });
+  }
+});
+
+test('Windows bundled PowerShell suggests saved commands after restarting Axterm', async ({
+  browserName: _browserName,
+}, info) => {
+  test.skip(
+    process.platform !== 'win32' || process.arch !== 'x64' || info.project.name !== 'packaged',
+    'Requires the Windows x64 desktop package.',
+  );
+  test.setTimeout(90_000);
+  const userData = await mkdtemp(resolve(tmpdir(), 'axterm PSReadLine restart '));
+  const command = "'AXTERM_' + 'HISTORY_REOPENED'";
+  const history = resolve(userData, 'powershell-history.txt');
+  let app: Awaited<ReturnType<typeof launchLevel3Desktop>> | undefined;
+  const openTerminal = async () => {
+    app = await launchLevel3Desktop({
+      executablePath,
+      args: [`--user-data-dir=${userData}`],
+      env: { ...process.env },
+    });
+    const page = await app.firstWindow();
+    const layer = page.locator('[data-terminal-id]:visible');
+    await expect(layer).toHaveAttribute('data-terminal-channel', 'ready');
+    return {
+      app,
+      input: layer.locator('.xterm-helper-textarea'),
+      rows: layer.locator('.xterm-rows'),
+    };
+  };
+
+  try {
+    const first = await openTerminal();
+    await first.input.pressSequentially(command);
+    await first.input.press('Enter');
+    await expect.poll(() => first.rows.textContent()).toContain('AXTERM_HISTORY_REOPENED');
+
+    await first.input.pressSequentially("$token = 'axterm-synthetic-credential-fixture'");
+    await first.input.press('Enter');
+    await first.input.pressSequentially("'AXTERM_' + 'HISTORY_CHECKED'");
+    await first.input.press('Enter');
+    await expect.poll(() => first.rows.textContent()).toContain('AXTERM_HISTORY_CHECKED');
+    const saved = await readFile(history, 'utf8');
+    expect(saved).toContain(command);
+    expect(saved).not.toContain('axterm-synthetic-credential-fixture');
+    expect(saved).not.toContain('AXTERM_HISTORY_REOPENED');
+
+    await closeLevel3Desktop(first.app);
+    app = undefined;
+    const second = await openTerminal();
+    await second.input.press('ArrowUp');
+    await expect.poll(() => second.rows.textContent()).toContain("'AXTERM_' + 'HISTORY_CHECKED'");
+    await second.input.press('Escape');
+    await second.input.pressSequentially("'AXTERM_' + 'HISTORY_REO");
+    await second.input.press('ArrowRight');
+    await second.input.press('Enter');
+    await expect.poll(() => second.rows.textContent()).toContain('AXTERM_HISTORY_REOPENED');
+  } finally {
+    if (app) await closeLevel3Desktop(app);
     await rm(userData, { recursive: true, force: true });
   }
 });

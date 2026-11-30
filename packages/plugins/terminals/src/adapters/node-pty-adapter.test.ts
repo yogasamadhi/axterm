@@ -140,11 +140,13 @@ describe('NodePtyAdapter', () => {
       PATH: '/usr/bin',
       AXTERM_SHELL_INTEGRATION: '1',
       AXTERM_RUNTIME_TOKEN: 'token',
+      axterm_pwsh_history_path: 'override.txt',
       ELECTRON_RUN_AS_NODE: '1',
       NODE_OPTIONS: '--inspect',
     });
     expect(sanitized).not.toHaveProperty('AXTERM_SHELL_INTEGRATION');
     expect(sanitized).not.toHaveProperty('AXTERM_RUNTIME_TOKEN');
+    expect(sanitized).not.toHaveProperty('axterm_pwsh_history_path');
     expect(sanitized).not.toHaveProperty('ELECTRON_RUN_AS_NODE');
     expect(sanitized).not.toHaveProperty('NODE_OPTIONS');
   });

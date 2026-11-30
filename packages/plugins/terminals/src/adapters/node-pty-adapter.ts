@@ -1,5 +1,5 @@
 import { homedir } from 'node:os';
-import { resolve } from 'node:path';
+import { join, resolve } from 'node:path';
 import type { SubprocessService, SubprocessTerminalHandle } from '@axterm/plugin-api/host';
 import type {
   PtyPort,
@@ -12,7 +12,8 @@ import { windowsPowerShellFontFamily } from '../windows-powershell-font.ts';
 
 const windowsPowerShellStartup = [
   "Import-Module (Join-Path $PSHOME 'Modules/PSReadLine/PSReadLine.psd1')",
-  'Set-PSReadLineOption -EditMode Windows -PredictionSource History -PredictionViewStyle InlineView -HistoryNoDuplicates -HistorySaveStyle SaveNothing',
+  'Set-PSReadLineOption -EditMode Windows -PredictionSource History -PredictionViewStyle InlineView -HistoryNoDuplicates',
+  'if ($env:AXTERM_PWSH_HISTORY_PATH) { Set-PSReadLineOption -HistorySavePath $env:AXTERM_PWSH_HISTORY_PATH -HistorySaveStyle SaveIncrementally } else { Set-PSReadLineOption -HistorySaveStyle SaveNothing }',
   "$poshDirectory = Join-Path $PSHOME 'oh-my-posh'",
   '$env:PATH = $poshDirectory + [IO.Path]::PathSeparator + $env:PATH',
   "$poshInit = & (Join-Path $poshDirectory 'oh-my-posh.exe') init pwsh --config (Join-Path $poshDirectory 'ys.omp.json') --print",
@@ -46,8 +47,10 @@ export class NodePtyAdapter implements PtyPort {
         env.POWERSHELL_TELEMETRY_OPTOUT = '1';
         env.POWERSHELL_UPDATECHECK = 'Off';
       }
-      if (defaultInteractive && process.env.AXTERM_HOME)
+      if (defaultInteractive && process.env.AXTERM_HOME) {
         env.OMP_CACHE_DIR = process.env.AXTERM_HOME;
+        env.AXTERM_PWSH_HISTORY_PATH = join(process.env.AXTERM_HOME, 'powershell-history.txt');
+      }
       try {
         terminal = await this.subprocess.spawnTerminal({
           argv,
@@ -158,7 +161,7 @@ export class NodePtyAdapter implements PtyPort {
  * Runtime never forwards it and lets each shell set its own copy.
  */
 export function sanitizeEnvironment(environment: NodeJS.ProcessEnv): Record<string, string> {
-  const blocked = /^(ELECTRON_|AXTERM_.*TOKEN|NODE_OPTIONS$)/i;
+  const blocked = /^(ELECTRON_|AXTERM_.*TOKEN|AXTERM_PWSH_HISTORY_PATH$|NODE_OPTIONS$)/i;
   const sanitized = Object.fromEntries(
     Object.entries(environment).filter(
       (entry): entry is [string, string] =>

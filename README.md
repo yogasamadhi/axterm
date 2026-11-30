@@ -6,7 +6,8 @@ Apache-2.0 开源桌面终端与远程运维工作台，包含 CLI、独立 Host
 
 Windows 运行期间显示系统托盘图标，单击可恢复最小化窗口。右键菜单可显示窗口、新建窗口或退出。关闭主窗口会进入退出流程。
 Windows x64 安装包内置 PowerShell 7.6.9、PSReadLine 和 Oh My Posh 的 `ys` 主题。
-默认本地终端可离线使用 Meslo 字体、语法高亮、Tab 补全和当前会话的行内历史预测。
+默认本地终端可离线使用 Meslo 字体、语法高亮、Tab 补全和跨会话的行内历史预测。
+PSReadLine 命令历史保存到 Axterm 资料目录的 `powershell-history.txt`。
 
 ## 开发与检查
 
@@ -22,7 +23,7 @@ pnpm run package
 pnpm snapshot:check
 ```
 
-本项目不需要私有平台源码、依赖或服务。terminal history 默认不持久化，
+本项目不需要私有平台源码、依赖或服务。Axterm 通用终端历史默认不持久化，
 保存的凭据只使用应用本地 Host Credential Vault。
 Windows x64 打包下载固定版本的终端引擎、提示符和字体，并校验 SHA-256。
 离线打包可将 `AXTERM_WINDOWS_TERMINAL_ASSETS` 设为存放固定上游文件的绝对目录。
