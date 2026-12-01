@@ -71,7 +71,7 @@ for (const configured of [false, true]) {
         const appPath = await app.evaluate(({ app }) => app.getAppPath());
         const expected = resolve(appPath, '../../Helpers/bash').replaceAll("'", "'\\''");
         await input.pressSequentially(
-          `[[ "$BASH" == '${expected}' && "$SHELL" == "$BASH" ]] && printf 'AXTERM_%s\\n' PATH_OK`,
+          `[[ "$BASH" == '${expected}' && "$SHELL" == "$BASH" && "$(command -v bash)" == "$BASH" ]] && printf 'AXTERM_%s\\n' PATH_OK`,
           { delay: 4 },
         );
         await input.press('Enter');
@@ -136,10 +136,19 @@ test('macOS package routes a terminal Pi command to the bundled Bash', async ({
       resolve(home, '.bash_profile'),
       `export PATH=${bashQuote(piDirectory!)}:"$PATH"\n`,
     );
+    const reportShell = 'printf "%s\\n%s\\n" "$BASH" "$BASH_VERSION"';
+    await writeFile(resolve(home, 'env-bash'), `#!/usr/bin/env bash\n${reportShell}\n`, {
+      mode: 0o700,
+    });
     const request = JSON.stringify({
       id: 'axterm-pi-shell',
       type: 'bash',
-      command: 'printf "%s\\n%s\\n" "$BASH" "$BASH_VERSION"',
+      command: [
+        reportShell,
+        `bash -c ${bashQuote(reportShell)}`,
+        `/usr/bin/env bash -c ${bashQuote(reportShell)}`,
+        '"$HOME/env-bash"',
+      ].join(' && '),
       excludeFromContext: true,
     });
     await writeFile(
@@ -172,7 +181,7 @@ test('macOS package routes a terminal Pi command to the bundled Bash', async ({
         },
         { timeout: 15_000 },
       )
-      .toBe(`${shell}\n5.3.20(1)-release\n`);
+      .toBe(`${shell}\n5.3.20(1)-release\n`.repeat(4));
   } finally {
     try {
       if (app) await closeLevel3Desktop(app);

@@ -1,5 +1,5 @@
 import { homedir } from 'node:os';
-import { basename, dirname, join, resolve } from 'node:path';
+import { basename, delimiter, dirname, join, resolve } from 'node:path';
 import type { SubprocessService, SubprocessTerminalHandle } from '@axterm/plugin-api/host';
 import type {
   PtyPort,
@@ -55,6 +55,8 @@ export class NodePtyAdapter implements PtyPort {
         : [shell, ...(bundledBash ? ['--noprofile', '--norc'] : []), ...args];
       const env = sanitizeEnvironment(input.env);
       if (bundledBash) {
+        const terminalPath = env.PATH ?? process.env.PATH ?? '/usr/bin:/bin:/usr/sbin:/sbin';
+        env.PATH = [dirname(bundledBash), terminalPath].filter(Boolean).join(delimiter);
         env.SHELL = bundledBash;
         env.HISTFILE = '/dev/null';
         env.HISTCONTROL = 'ignorespace';

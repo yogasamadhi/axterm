@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Prepared independent source snapshot, excluding this review ledger",
-  "sourceScopeSha256": "5147a529bc5f906fdd369dc5525ccba1cde80d1c47c8f6fe920b95f70c3f23a9",
+  "sourceScopeSha256": "667c47ccc12896f8237133a261687ab7435b45874eee370e7d27288683415d3e",
   "limitations": [
     "A path and byte hash identify review scope; they do not establish authorship, license, rights or package inclusion.",
     "Git author metadata and prospective contribution rules do not grant retrospective permission for these bytes.",
@@ -27912,8 +27912,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/adapters/node-pty-adapter.ts",
-        "bytes": 8314,
-        "sha256": "43f2112d1e80c1185f96c1c68f103258144b0961658438478d7217cf4adc75ee"
+        "bytes": 8508,
+        "sha256": "a8ffd2ce8886e4be2e675c8a2f901d558ffa0415e724951b5af6248d7fe3bde6"
       },
       "review": {
         "status": "pending",
@@ -36192,8 +36192,8 @@
     {
       "file": {
         "path": "tests/e2e/level3-platform-window.spec.ts",
-        "bytes": 15712,
-        "sha256": "3f8a29159effdc0335c41823e80ee30972844189dc668761d39d3f2e97866295"
+        "bytes": 16074,
+        "sha256": "f219f22175c77ba942f8bade52800d4adfe0114e5dda2c7842df2b1893b88ce3"
       },
       "review": {
         "status": "pending",
