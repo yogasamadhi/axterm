@@ -33,7 +33,7 @@ import {
 } from 'electron';
 import { mkdir, rename, writeFile } from 'node:fs/promises';
 import { prepareProfileRecovery } from '@axterm/infra-profile-recovery';
-import { join, isAbsolute, dirname } from 'node:path';
+import { join, isAbsolute, dirname, resolve } from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { EncryptedVault } from '@axterm/infra-credential-vault';
 import type { DesktopBootPayload } from '@axterm/web/bootstrap';
@@ -73,6 +73,10 @@ export class DesktopShell {
       : join(dirname(createRequire(import.meta.url).resolve('electron/package.json')), 'dist'),
   });
   private readonly lifetime = new AbortController();
+  private readonly bundledBash =
+    app.isPackaged && process.platform === 'darwin'
+      ? resolve(process.resourcesPath, '../Helpers/bash')
+      : undefined;
   private readonly login: Promise<NodeJS.ProcessEnv>;
   private boot = Promise.withResolvers<HostReady>();
   private host: DesktopHostProcess | undefined;
@@ -134,7 +138,7 @@ export class DesktopShell {
     this.lifecycle = new ShellPowerLifecycle(powerMonitor);
     this.vault = new EncryptedVault(join(options.home, 'vault-v2'));
     this.observeBoot();
-    this.login = readLoginEnvironment(options.environment, this.lifetime.signal);
+    this.login = readLoginEnvironment(options.environment, this.lifetime.signal, this.bundledBash);
     app.on('activate', this.activate);
     app.on('second-instance', this.secondInstance);
     app.on('open-url', this.openUrl);
@@ -268,12 +272,13 @@ export class DesktopShell {
       environment: {
         ...Object.fromEntries(
           Object.entries(environment).filter(
-            ([key]) => key.toUpperCase() !== 'AXTERM_BUNDLED_PWSH',
+            ([key]) => !['AXTERM_BUNDLED_PWSH', 'AXTERM_BUNDLED_BASH'].includes(key.toUpperCase()),
           ),
         ),
         ...(app.isPackaged && process.platform === 'win32' && process.arch === 'x64'
           ? { AXTERM_BUNDLED_PWSH: join(app.getAppPath(), 'powershell', 'pwsh.exe') }
           : {}),
+        ...(this.bundledBash ? { AXTERM_BUNDLED_BASH: this.bundledBash } : {}),
       },
       vault: this.vault,
       windows: this.windowPreferences,

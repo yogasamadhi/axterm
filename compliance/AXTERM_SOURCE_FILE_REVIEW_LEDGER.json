@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Prepared independent source snapshot, excluding this review ledger",
-  "sourceScopeSha256": "ce76335d358db2d8f1e4bfe314cd52fc25580fea6993add8c868ea2356af7bda",
+  "sourceScopeSha256": "5147a529bc5f906fdd369dc5525ccba1cde80d1c47c8f6fe920b95f70c3f23a9",
   "limitations": [
     "A path and byte hash identify review scope; they do not establish authorship, license, rights or package inclusion.",
     "Git author metadata and prospective contribution rules do not grant retrospective permission for these bytes.",
@@ -312,8 +312,8 @@
     {
       "file": {
         "path": "README.md",
-        "bytes": 1803,
-        "sha256": "1ad4a5c64fba403cab85b5f2e2744758780b9ee6a04ec5eaac8253f3ee5dbd84"
+        "bytes": 2657,
+        "sha256": "19eed4c0a88b6c7dcc5c3195fc1e70a578102756ca2c57061b32fdb190f32018"
       },
       "review": {
         "status": "pending",
@@ -372,8 +372,8 @@
     {
       "file": {
         "path": "THIRD_PARTY_NOTICES.txt",
-        "bytes": 28079,
-        "sha256": "1de321a311d6e3607daf4ec4c3f3540eeb7c837f782802cee27c211d9ca07fd4"
+        "bytes": 29576,
+        "sha256": "c19a0ffeb3031a1af211b898993f3674d273e54f2bb6c0d3e259992cbc8f1af8"
       },
       "review": {
         "status": "pending",
@@ -972,8 +972,8 @@
     {
       "file": {
         "path": "apps/desktop/src/shell/application.ts",
-        "bytes": 28823,
-        "sha256": "12040f1ac8eb0b16be8db02210ae5d6b8ec45f4872ddde7847b5e829b220b777"
+        "bytes": 29124,
+        "sha256": "62c3891704b873aefecd98067833760844b96e34bef822b7e779eca8d790a569"
       },
       "review": {
         "status": "pending",
@@ -1272,8 +1272,8 @@
     {
       "file": {
         "path": "apps/desktop/src/shell/login-environment.ts",
-        "bytes": 4304,
-        "sha256": "9903c9a9e22495e14f98299c4beaa619985445bd604a14ecc5239a4d9a37337b"
+        "bytes": 4494,
+        "sha256": "ccbf3938474faa625db98b76872c9b792ff71c37d1590a2ac754547e014f089d"
       },
       "review": {
         "status": "pending",
@@ -27792,8 +27792,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/adapters/default-shell.test.ts",
-        "bytes": 2364,
-        "sha256": "ce0b461a7ec04770ce264efc80afe0e3fb153cad5ffd55cb852e49e71913241b"
+        "bytes": 3104,
+        "sha256": "c4fb96256ce1d58dfdd128e17dd7cc3a6e6bddc96d34241a022d524c287cc4da"
       },
       "review": {
         "status": "pending",
@@ -27812,8 +27812,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/adapters/default-shell.ts",
-        "bytes": 1589,
-        "sha256": "0fed676c3e503fd2b2ff9c56460c695f93a9d4dfd98d674de3b1d4f53809fec0"
+        "bytes": 1990,
+        "sha256": "03af4b3b1ffba32de94d98cc55363dad8a498b9facc46054fd733168009ebb1a"
       },
       "review": {
         "status": "pending",
@@ -27912,8 +27912,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/adapters/node-pty-adapter.ts",
-        "bytes": 7374,
-        "sha256": "196ed8ac2815d85c1e94bbf31305accae68726f1f196d5e7cf7270aee55f8d41"
+        "bytes": 8314,
+        "sha256": "43f2112d1e80c1185f96c1c68f103258144b0961658438478d7217cf4adc75ee"
       },
       "review": {
         "status": "pending",
@@ -28291,6 +28291,26 @@
     },
     {
       "file": {
+        "path": "packages/plugins/terminals/src/adapters/windows-pi-startup.ts",
+        "bytes": 424,
+        "sha256": "2bd9d5f6250edb6b081a012be0b64ce751887fac15fa247132fc2b4f1cef8a65"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
         "path": "packages/plugins/terminals/src/application/assets-observation.ts",
         "bytes": 4754,
         "sha256": "26ec457a5e7e190c60a2692bcd55a61df8b2b50a2822acd4569296515aa24f74"
@@ -28432,8 +28452,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/application/shell-integration.ts",
-        "bytes": 4003,
-        "sha256": "fd17d60aea98790547a950e9c71ad81b3877a70b6f63f17ac5b0dbcbe76fe085"
+        "bytes": 4507,
+        "sha256": "fdeea6703357ae6e23bf8f9d8f4faf1c90303d58e07e40ad1bf13b44d836f2f4"
       },
       "review": {
         "status": "pending",
@@ -28652,8 +28672,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/application/terminal-service.ts",
-        "bytes": 64943,
-        "sha256": "d723afac21b1eedb29541ad417db928caaf140b6aff7b59a2024c53b14bdcedf"
+        "bytes": 65046,
+        "sha256": "67ac73c049177bfbeee56a440ed3c68566aa2b5d5baf45b10574576afd38c348"
       },
       "review": {
         "status": "pending",
@@ -31132,8 +31152,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/ports/terminal-channel.ts",
-        "bytes": 637,
-        "sha256": "52343b9df0340be646cef4acceb653076fe78ae2d646cb23f21112352507fba3"
+        "bytes": 675,
+        "sha256": "e5a3940d1f411918b2f5dceca8a816e9569d117bfbb01b6a8cace255742e9e12"
       },
       "review": {
         "status": "pending",
@@ -33551,6 +33571,26 @@
     },
     {
       "file": {
+        "path": "scripts/build-gnu-bash.sh",
+        "bytes": 1128,
+        "sha256": "c8a45ab4c28ba3e4bd53f15550102a115d37332c1748351f0e45ba3a75fc3e95"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
         "path": "scripts/build-level3-shell.mjs",
         "bytes": 2200,
         "sha256": "1ee5d1e58670555bf9650f68519d267a372863306aa64322bb18d1e0f9e002d5"
@@ -33614,6 +33654,46 @@
         "path": "scripts/build-runtime.mjs",
         "bytes": 309,
         "sha256": "73fccfaf97d788f6f84fa4ff8dc1b61ed8ac2d379418c5a3f8bb1df85a0dcf1d"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "scripts/bundle-macos-bash-interactive.mjs",
+        "bytes": 4490,
+        "sha256": "95736b94886b14628b59807cfadf0e5f2d6525a9209835ff74986701b535de59"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "scripts/bundle-macos-bash.mjs",
+        "bytes": 2995,
+        "sha256": "e05a19e21621f5772baa5b2b94882ba18cb753c8eb62fcd9d924c37ccac2e682"
       },
       "review": {
         "status": "pending",
@@ -34012,8 +34092,8 @@
     {
       "file": {
         "path": "scripts/commercialization/generate-packaged-artifact-sbom.mjs",
-        "bytes": 11477,
-        "sha256": "8a88530665f7a75b752e5542b249dfa23a6a5ea31ebbf8af3d5258a27dd5fbb2"
+        "bytes": 12639,
+        "sha256": "75e757a89b48aaec627300eb9a6b3565869973655d171f6aec6fedc58395bdf5"
       },
       "review": {
         "status": "pending",
@@ -34332,8 +34412,8 @@
     {
       "file": {
         "path": "scripts/commercialization/packaged-license-inventory.mjs",
-        "bytes": 12191,
-        "sha256": "94d728ee76b8a786a38528c07c00a181bdcac98b004a052786263fc5c3b2cbf3"
+        "bytes": 12707,
+        "sha256": "808d78fe7686f835b9203b2a8e6369b602ec0369c8919dfd4639e7302acd6be4"
       },
       "review": {
         "status": "pending",
@@ -34811,6 +34891,26 @@
     },
     {
       "file": {
+        "path": "scripts/gnu-bash-SHA256SUMS",
+        "bytes": 1622,
+        "sha256": "33a97d9e2fa006125ad9fbc670786da162887f4690bacbd7dea274a77e97c0cb"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
         "path": "scripts/joined-tasks.mjs",
         "bytes": 948,
         "sha256": "2d9cc1e4cea5c62a701992f6f2297cabb0bd35df1e7e4768b296ee2cc1e0db27"
@@ -35251,9 +35351,29 @@
     },
     {
       "file": {
+        "path": "scripts/macos-bash-interactive.bash",
+        "bytes": 1681,
+        "sha256": "60d2cc3b9531ba658d910ab707a030f46892684afa9206e7572801116b2f3a6f"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
         "path": "scripts/macos-bundle-signature.mjs",
-        "bytes": 1626,
-        "sha256": "31ce14684baa3aec605736cc25296b850854f14ce005e1dc0b8e1f5509a3da2c"
+        "bytes": 1742,
+        "sha256": "f3e5dc60d42f8d425de413c2cd80a92a48bf934c70a56ac0eeb5b7b435c3bcf6"
       },
       "review": {
         "status": "pending",
@@ -35312,8 +35432,8 @@
     {
       "file": {
         "path": "scripts/package-level3-desktop.mjs",
-        "bytes": 8811,
-        "sha256": "9b8d2679c3f7d340a7fb1fa7725c1057867d8167f222d22525863f93f63adf12"
+        "bytes": 9292,
+        "sha256": "e43fef76ba3cbfca249da6a89c4a348c34137793209b2cbfe8c62719469256da"
       },
       "review": {
         "status": "pending",
@@ -35634,6 +35754,66 @@
         "path": "scripts/stage-level3-desktop.mjs",
         "bytes": 12104,
         "sha256": "724f49018da92d7f49a448c1089c6056835ce7dc92c700ae466473d75807f0a1"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "scripts/terminal-pi/extension.mjs",
+        "bytes": 1597,
+        "sha256": "50ee0f15f25042625b8e25157ac37495dc288f1ec6b1b30d3ad0913bdb4127e0"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "scripts/terminal-pi/pi.bash",
+        "bytes": 259,
+        "sha256": "8e84820d6fb487a4d45f5edddd1a613afcbf087da3790e2757921e2696ebe899"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "scripts/terminal-pi/powershell.mjs",
+        "bytes": 2928,
+        "sha256": "80adfd3c8675eedf2a3ae2d7f21c3d126781a855d34ed5ef119fdbd595587dee"
       },
       "review": {
         "status": "pending",
@@ -36012,8 +36192,8 @@
     {
       "file": {
         "path": "tests/e2e/level3-platform-window.spec.ts",
-        "bytes": 8161,
-        "sha256": "2e2e4ecb57cf4026c5d8fe11376f478bf7be783fac4fb77eb851d31ca56db77c"
+        "bytes": 15712,
+        "sha256": "3f8a29159effdc0335c41823e80ee30972844189dc668761d39d3f2e97866295"
       },
       "review": {
         "status": "pending",
@@ -49534,6 +49714,26 @@
         "path": "tests/unit/terminal-ai-context.test.ts",
         "bytes": 1153,
         "sha256": "441cb918a34640c288ec18d6ce6a638c072a48e710ee192ffb68d1ea49e05465"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "tests/unit/terminal-pi.test.ts",
+        "bytes": 2692,
+        "sha256": "6b54651fa29280a3a4efb1bb1dfa9e5910343a9fb8f7765ad01c048f88090183"
       },
       "review": {
         "status": "pending",

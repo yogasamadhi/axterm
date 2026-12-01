@@ -228,6 +228,17 @@ export function inventoryPackagedResources(resourcesDirectory) {
     const nativePrebuildFiles = application.files
       .filter(({ path }) => nativePrebuildRoots.some((prefix) => path.startsWith(prefix)))
       .map(({ path }) => '/' + path);
+    const packageRecord = join(appDirectory, 'LEVEL3_PACKAGE.json');
+    const bash = existsSync(packageRecord)
+      ? JSON.parse(readFileSync(packageRecord, 'utf8')).bundledBash
+      : undefined;
+    const bashPath = 'Helpers/bash';
+    if (
+      bash &&
+      (bash.executable !== bashPath ||
+        hash(readFileSync(join(artifactDirectory, bashPath))) !== bash.sha256)
+    )
+      throw new Error('Packaged GNU Bash differs from the desktop package inventory');
     return {
       schemaVersion: 2,
       artifact: resolve(resourcesDirectory),
@@ -235,6 +246,7 @@ export function inventoryPackagedResources(resourcesDirectory) {
       ...report,
       nativePrebuildFiles,
       archivedPrebuildFiles: nativePrebuildFiles,
+      ...(bash ? { bundledBash: bash } : {}),
       rendererAssetFiles: clientFiles
         .filter(({ path }) => !/provenance\.json$/.test(path))
         .map(({ path, sha256 }) => ({ path: '/' + path, sha256 })),

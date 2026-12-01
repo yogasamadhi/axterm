@@ -15,6 +15,31 @@ replace file-level notices, source-availability duties or legal review.
 Axterm's own code is licensed under Apache-2.0 (see LICENSE). That license does
 not replace the licenses or copyright notices below.
 
+GNU Bash 5.3.20 for macOS
+------------------------
+Copyright (C) 2025 Free Software Foundation, Inc. GNU Bash and the included
+GNU Readline are distributed under the GNU General Public License version 3
+or later. The executable is installed at Contents/Helpers/bash. The exact
+corresponding source, GNU patches, and build instructions are in
+Contents/Resources/licenses/gnu-bash-5.3.20-source.tar.gz beside
+gnu-bash-COPYING.txt. To rebuild on macOS, extract the archive and run
+sh build-gnu-bash.sh /absolute/path/to/bash from the extracted directory.
+Upstream source: https://ftp.gnu.org/gnu/bash/
+
+Oh My Bash, ble.sh and Bash completions for macOS
+-----------------------------------------------
+The macOS package contains Oh My Bash and its axin theme from
+https://github.com/ohmybash/oh-my-bash/commit/94c2977eda06f230aafa9628fcd869123f01896b
+under MIT, with the included GPL-2.0 Git prompt source retained verbatim.
+It contains ble.sh 0.4.0-nightly+1529427 from
+https://github.com/akinomyoga/ble.sh/releases/tag/nightly under BSD-3-Clause
+and its included contrib notices. Bash-completion 2.18.0 and the Git 2.56.1
+Bash completion are distributed as shell source under GPL-2.0-or-later and
+GPL-2.0-only respectively. The code, copyrights and licenses are in
+Contents/Resources/app/bash-interactive. Standalone license texts are also
+available under Contents/Resources/licenses, including bash-completion-COPYING.txt
+for GPL-2.0. Exact upstream URLs and SHA-256 are in the package inventory.
+
 PowerShell 7.6.9 for Windows x64
 --------------------------------
 The Windows x64 desktop package includes Microsoft's PowerShell distribution

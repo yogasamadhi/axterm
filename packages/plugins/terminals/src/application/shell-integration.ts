@@ -21,10 +21,13 @@ export function detectShellIntegrationKind(
  * files. The leading space avoids adding the bootstrap itself to shells
  * configured with ignore-space history.
  */
-export function createShellIntegrationCommand(kind: ShellIntegrationKind): string | undefined {
+export function createShellIntegrationCommand(
+  kind: ShellIntegrationKind,
+  startupFile?: string,
+): string | undefined {
   const inline =
     kind === 'bash'
-      ? bashIntegration()
+      ? bashIntegration(startupFile)
       : kind === 'zsh'
         ? zshIntegration()
         : kind === 'fish'
@@ -38,16 +41,28 @@ export function createShellIntegrationCommand(kind: ShellIntegrationKind): strin
   return command;
 }
 
-function bashIntegration(): string {
+function bashIntegration(startupFile?: string): string {
   return [
     `if [[ $- == *i* ]] && [[ -z "\${${SHELL_INTEGRATION_SENTINEL_VARIABLE}:-}" ]]`,
     `then export ${SHELL_INTEGRATION_SENTINEL_VARIABLE}=1`,
     '__ax_esc() { local v="$1"; v="${v//\\\\/\\\\\\\\}"; v="${v//;/\\\\x3b}"; printf \'%s\' "$v"; }',
     '__ax_pre() { local row c; [[ "${__ax_in:-0}" == "0" ]] || return; __ax_in=1; row="$(HISTTIMEFORMAT= builtin history 1)"; [[ "$row" != "${__ax_lastrow:-}" ]] || { __ax_in=0; return; }; __ax_lastrow="$row"; if [[ "$row" =~ ^[[:space:]]*[0-9]+[[:space:]][[:space:]](.*)$ ]]; then c="${BASH_REMATCH[1]}"; printf \'\\e]633;E;%s\\a\\e]633;C\\a\' "$(__ax_esc "$c")"; else __ax_in=0; fi; }',
     '__ax_cmd() { local c="$?"; [[ "${__ax_in:-0}" == "1" ]] && { printf \'\\e]633;D;%s\\a\' "$c"; __ax_in=0; }; printf \'\\e]633;P;Cwd=%s\\a\\e]633;A\\a\' "$(__ax_esc "$PWD")"; return "$c"; }',
+    ...(startupFile
+      ? [
+          `builtin source '${startupFile.replace(/'/g, "'\\''")}'`,
+          'if declare -F blehook >/dev/null',
+          'then __ax_ble_pre() { __ax_in=1; builtin printf \'\\e]633;E;%s\\a\\e]633;C\\a\' "$(__ax_esc "$1")"; }',
+          'blehook PREEXEC+=__ax_ble_pre PRECMD+=__ax_cmd',
+          '__ax_cmd',
+          'ble-attach',
+          'else :',
+        ]
+      : []),
     '__ax_lastrow="$(HISTTIMEFORMAT= builtin history 1)"',
     "trap '__ax_pre' DEBUG",
     'PROMPT_COMMAND="__ax_cmd${PROMPT_COMMAND:+; $PROMPT_COMMAND}"',
+    ...(startupFile ? ['fi'] : []),
     'fi',
   ].join('; ');
 }

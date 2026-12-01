@@ -1,16 +1,185 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, rm } from 'node:fs/promises';
+import { randomUUID } from 'node:crypto';
+import { access, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { resolve } from 'node:path';
 import { createRequire } from 'node:module';
 import { expect, test } from '@playwright/test';
+import { terminalProfileInputSchema } from '@axterm/plugin-api/terminals';
 import { launchLevel3Desktop, closeLevel3Desktop } from '../fixtures/level3-desktop-launch';
+import { withLevel3ProductSeed } from '../fixtures/level3-product-seed';
 
 test.beforeEach(({ browserName: _browserName }, info) => {
   test.skip(
     info.project.name === 'packaged' && !process.env.AXTERM_LEVEL3_PACKAGE_RESULT,
     'An explicit new-architecture package result is required.',
   );
+});
+
+for (const configured of [false, true]) {
+  test(
+    configured
+      ? 'macOS package uses bundled Bash with an existing zsh profile'
+      : 'macOS package starts its bundled Bash',
+    async ({ browserName: _browserName }, info) => {
+      test.skip(
+        process.platform !== 'darwin' || info.project.name !== 'packaged',
+        'Requires a macOS desktop package.',
+      );
+      const home = await mkdtemp(resolve(tmpdir(), 'axterm bash '));
+      const history = resolve(home, '.bash_history');
+      const originalHistory = 'existing_command\n';
+      let app: Awaited<ReturnType<typeof launchLevel3Desktop>> | undefined;
+      try {
+        if (configured) {
+          await withLevel3ProductSeed(home, (ctx) => {
+            const profile = ctx.terminalFacts.createProfile(
+              randomUUID(),
+              terminalProfileInputSchema.parse({
+                name: 'Existing zsh',
+                shell: '/bin/zsh',
+                shellArgs: ['-d'],
+              }),
+            );
+            const settings = ctx.configurationController.getSettings();
+            ctx.configurationController.updateSettings(
+              randomUUID(),
+              { terminal: { defaultProfileId: profile.ids[0]! } },
+              `"v${settings.version}"`,
+            );
+          });
+        }
+        await writeFile(history, originalHistory);
+        await writeFile(resolve(home, '.bashrc'), 'export AXTERM_BASH_RC=loaded\n');
+        await writeFile(
+          resolve(home, '.bash_profile'),
+          `export BASH_LOGIN_FIXTURE=loaded\nexport SHELL=${configured ? '/bin/zsh' : '/opt/homebrew/bin/bash'}\n`,
+        );
+        await writeFile(resolve(home, '.zshenv'), 'touch "$HOME/zsh-started"\n');
+        await writeFile(resolve(home, '.blerc'), 'touch "$HOME/user-blerc-started"\n');
+        await writeFile(resolve(home, 'axterm-complete-example'), 'AXTERM_TAB_COMPLETED\n');
+        app = await launchLevel3Desktop({
+          executablePath: createRequire(resolve('apps/desktop/package.json'))('electron') as string,
+          args: [`--user-data-dir=${home}`],
+          env: { ...process.env, AXTERM_BUNDLED_BASH: '/bin/false' },
+        });
+        const page = await app.firstWindow();
+        const terminal = page.locator('[data-terminal-channel=ready]:visible');
+        await expect(terminal).toHaveAttribute('data-terminal-capabilities', 'ready');
+        const input = terminal.locator('.xterm-helper-textarea');
+        const rows = terminal.locator('.xterm-rows');
+        const appPath = await app.evaluate(({ app }) => app.getAppPath());
+        const expected = resolve(appPath, '../../Helpers/bash').replaceAll("'", "'\\''");
+        await input.pressSequentially(
+          `[[ "$BASH" == '${expected}' && "$SHELL" == "$BASH" ]] && printf 'AXTERM_%s\\n' PATH_OK`,
+          { delay: 4 },
+        );
+        await input.press('Enter');
+        await expect(rows).toContainText('AXTERM_PATH_OK');
+        await input.pressSequentially(
+          'printf \'AXTERM_%s=%s|%s|%s|%s\\n\' BASH "$BASH_VERSION" "$HISTFILE" "$BASH_LOGIN_FIXTURE" "${AXTERM_BASH_RC:-unset}"',
+          { delay: 4 },
+        );
+        await input.press('Enter');
+        await expect(rows).toContainText('AXTERM_BASH=5.3.20(1)-release|/dev/null|loaded|unset');
+        await expect(access(resolve(home, 'zsh-started'))).rejects.toMatchObject({
+          code: 'ENOENT',
+        });
+        await input.pressSequentially(
+          'printf \'AXTERM_%s=%s|%s|%s\\n\' EDITOR "$OSH_THEME" "$BLE_VERSION" "$BLE_ATTACHED"',
+          { delay: 4 },
+        );
+        await input.press('Enter');
+        await expect(rows).toContainText('AXTERM_EDITOR=axin|0.4.0-nightly+1529427|1');
+        await input.pressSequentially(
+          "complete -p git >/dev/null && ! alias cp 2>/dev/null && printf 'AXTERM_%s\\n' COMPLETION_OK",
+          { delay: 4 },
+        );
+        await input.press('Enter');
+        await expect(rows).toContainText('AXTERM_COMPLETION_OK');
+        await expect(access(resolve(home, 'user-blerc-started'))).rejects.toMatchObject({
+          code: 'ENOENT',
+        });
+        await input.pressSequentially('cat axterm-complete-exa', { delay: 4 });
+        await input.press('Tab');
+        await expect(rows).toContainText('axterm-complete-example');
+        await input.press('Enter');
+        await expect(rows).toContainText('AXTERM_TAB_COMPLETED');
+        await input.pressSequentially('exit');
+        await input.press('Enter');
+        await expect(terminal).toHaveCount(0);
+        expect(await readFile(history, 'utf8')).toBe(originalHistory);
+      } finally {
+        try {
+          if (app) await closeLevel3Desktop(app);
+        } finally {
+          await rm(home, { recursive: true, force: true, maxRetries: 3 });
+        }
+      }
+    },
+  );
+}
+
+test('macOS package routes a terminal Pi command to the bundled Bash', async ({
+  browserName: _browserName,
+}, info) => {
+  const piDirectory = process.env.AXTERM_TEST_PI_DIRECTORY;
+  test.skip(
+    process.platform !== 'darwin' || info.project.name !== 'packaged' || !piDirectory,
+    'Requires a macOS package and the path to the Pi 1.7 CLI directory.',
+  );
+  const home = await mkdtemp(resolve(tmpdir(), 'axterm terminal pi '));
+  let app: Awaited<ReturnType<typeof launchLevel3Desktop>> | undefined;
+  try {
+    const bashQuote = (value: string) => `'${value.replaceAll("'", "'\\''")}'`;
+    await writeFile(
+      resolve(home, '.bash_profile'),
+      `export PATH=${bashQuote(piDirectory!)}:"$PATH"\n`,
+    );
+    const request = JSON.stringify({
+      id: 'axterm-pi-shell',
+      type: 'bash',
+      command: 'printf "%s\\n%s\\n" "$BASH" "$BASH_VERSION"',
+      excludeFromContext: true,
+    });
+    await writeFile(
+      resolve(home, 'pi-proof.sh'),
+      `{ printf '%s\\n' ${bashQuote(request)}; sleep 3; } | pi --offline --mode rpc --no-session --no-extensions --agent-dir "$HOME/pi-agent" > "$HOME/pi-proof.jsonl"\n`,
+    );
+    app = await launchLevel3Desktop({
+      executablePath: createRequire(resolve('apps/desktop/package.json'))('electron') as string,
+      args: [`--user-data-dir=${home}`],
+      env: { ...process.env },
+    });
+    const page = await app.firstWindow();
+    const terminal = page.locator('[data-terminal-channel=ready]:visible');
+    await expect(terminal).toHaveAttribute('data-terminal-capabilities', 'ready');
+    const input = terminal.locator('.xterm-helper-textarea');
+    await input.pressSequentially('source "$HOME/pi-proof.sh"', { delay: 4 });
+    await input.press('Enter');
+    const appPath = await app.evaluate(({ app }) => app.getAppPath());
+    const shell = resolve(appPath, '../../Helpers/bash');
+    await expect
+      .poll(
+        async () => {
+          const output = await readFile(resolve(home, 'pi-proof.jsonl'), 'utf8').catch(() => '');
+          const response = output
+            .split('\n')
+            .slice(0, -1)
+            .map((line) => JSON.parse(line))
+            .find(({ type, id }) => type === 'response' && id === 'axterm-pi-shell');
+          return response?.data?.output;
+        },
+        { timeout: 15_000 },
+      )
+      .toBe(`${shell}\n5.3.20(1)-release\n`);
+  } finally {
+    try {
+      if (app) await closeLevel3Desktop(app);
+    } finally {
+      await rm(home, { recursive: true, force: true, maxRetries: 3 });
+    }
+  }
 });
 
 test('the terminal keeps its last row visible after resizing', async () => {

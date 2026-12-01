@@ -21,6 +21,10 @@ export async function signMacCarrier(bundle) {
   });
 }
 
+export async function signMacHelper(executable) {
+  await run(codesign, ['--force', '--sign', '-', executable]);
+}
+
 /** Seal the final resources without rewriting the already hashed native addons. */
 export async function sealMacApplication(bundle, appId) {
   await run(codesign, ['--force', '--sign', '-', '--identifier', appId, bundle]);

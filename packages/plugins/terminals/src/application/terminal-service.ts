@@ -370,7 +370,11 @@ export class TerminalService {
     });
     this.sessions.set(id, managed);
     this.notifyMetadata(id);
-    this.startShellIntegration(managed, channel.shellIntegrationKind ?? 'unsupported');
+    this.startShellIntegration(
+      managed,
+      channel.shellIntegrationKind ?? 'unsupported',
+      channel.shellStartupFile,
+    );
     return structuredClone(metadata);
   }
 
@@ -795,8 +799,12 @@ export class TerminalService {
     socket.close(1000, 'terminal exited');
   }
 
-  private startShellIntegration(managed: ManagedTerminal, kind: ShellIntegrationKind): void {
-    const command = createShellIntegrationCommand(kind);
+  private startShellIntegration(
+    managed: ManagedTerminal,
+    kind: ShellIntegrationKind,
+    startupFile?: string,
+  ): void {
+    const command = createShellIntegrationCommand(kind, startupFile);
     if (!command) {
       managed.shellIntegrationState = 'unavailable';
       this.resolveInputReady(managed, true);

@@ -4,6 +4,7 @@ export { SHELL_INTEGRATION_SENTINEL_VARIABLE } from '@axterm/plugin-api/host';
 
 export interface LocalTerminalChannel extends TerminalChannel {
   readonly defaultFontFamily?: string;
+  readonly shellStartupFile?: string;
 }
 
 export interface PtyPort {

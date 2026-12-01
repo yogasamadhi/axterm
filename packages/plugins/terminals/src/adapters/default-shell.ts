@@ -1,12 +1,22 @@
 import { homedir } from 'node:os';
-import { win32 } from 'node:path';
+import { posix, win32 } from 'node:path';
 import process from 'node:process';
+
+export function bundledMacOSBash(
+  platform: NodeJS.Platform = process.platform,
+  environment: NodeJS.ProcessEnv = process.env,
+): string | undefined {
+  const bash = environment.AXTERM_BUNDLED_BASH;
+  return platform === 'darwin' && bash && posix.isAbsolute(bash) ? bash : undefined;
+}
 
 export function defaultShellCandidates(
   platform: NodeJS.Platform = process.platform,
   environment: NodeJS.ProcessEnv = process.env,
   homeDirectory: string = homedir(),
 ): string[] {
+  const bundledBash = bundledMacOSBash(platform, environment);
+  if (bundledBash) return [bundledBash];
   if (platform !== 'win32') return [environment.SHELL ?? '/bin/sh'];
 
   const bundledPowerShell = environment.AXTERM_BUNDLED_PWSH;

@@ -113,8 +113,13 @@ async function probe(
 export async function readLoginEnvironment(
   base: NodeJS.ProcessEnv,
   signal: AbortSignal,
+  bundledBash?: string,
 ): Promise<NodeJS.ProcessEnv> {
   if (process.platform === 'win32') return { ...base };
+  if (bundledBash) {
+    const values = await probe(bundledBash, { ...base, SHELL: bundledBash }, signal);
+    return { ...base, ...values, SHELL: bundledBash };
+  }
   let account: string | null = null;
   try {
     account = userInfo().shell;

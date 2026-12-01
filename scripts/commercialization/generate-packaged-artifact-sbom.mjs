@@ -128,9 +128,38 @@ export function packagedArtifactSbomFromInventory(inventory, product, platform) 
     .filter(({ name }) => name && !name.startsWith('@workspace/'))
     .map(sourcePackage)
     .sort((left, right) => left.SPDXID.localeCompare(right.SPDXID));
+  const bash = inventory.bundledBash;
+  if (bash) {
+    packages.push({
+      SPDXID: stableId('Package', `gnu-bash\0${bash.version}\0${bash.arch}`),
+      name: 'GNU Bash',
+      versionInfo: bash.version,
+      downloadLocation: 'https://ftp.gnu.org/gnu/bash/',
+      filesAnalyzed: false,
+      licenseDeclared: 'GPL-3.0-or-later',
+      licenseConcluded: 'GPL-3.0-or-later',
+      copyrightText: 'Copyright (C) 2025 Free Software Foundation, Inc.',
+      comment: `Corresponding source and build script in ${bash.source}.`,
+    });
+    for (const { name, version, license, url, sha256 } of bash.interactive ?? [])
+      packages.push({
+        SPDXID: stableId('Package', `${name}\0${version}`),
+        name,
+        versionInfo: version,
+        downloadLocation: url,
+        filesAnalyzed: false,
+        licenseDeclared: license,
+        licenseConcluded: 'NOASSERTION',
+        copyrightText: 'NOASSERTION',
+        comment: `Pinned upstream SHA-256 ${sha256}. Shell materials in bash-interactive/.`,
+      });
+  }
   const files = distinctArtifactFiles(
     directory
       ? [
+          ...(bash
+            ? [{ path: bash.executable, sha256: bash.sha256, comment: 'Signed GNU Bash helper.' }]
+            : []),
           ...directory.files.map(({ path, sha256 }) => ({
             path: `${directory.path}/${path}`,
             sha256,

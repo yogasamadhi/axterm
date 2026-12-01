@@ -1,5 +1,5 @@
 import { homedir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { basename, dirname, join, resolve } from 'node:path';
 import type { SubprocessService, SubprocessTerminalHandle } from '@axterm/plugin-api/host';
 import type {
   PtyPort,
@@ -7,8 +7,9 @@ import type {
   ShellIntegrationKind,
 } from '../ports/terminal-channel.ts';
 import { SHELL_INTEGRATION_SENTINEL_VARIABLE } from '../ports/terminal-channel.ts';
-import { defaultShellCandidates } from './default-shell.ts';
+import { bundledMacOSBash, defaultShellCandidates } from './default-shell.ts';
 import { windowsPowerShellFontFamily } from '../windows-powershell-font.ts';
+import { windowsPiStartup } from './windows-pi-startup.ts';
 
 const windowsPowerShellStartup = [
   "Import-Module (Join-Path $PSHOME 'Modules/PSReadLine/PSReadLine.psd1')",
@@ -19,6 +20,7 @@ const windowsPowerShellStartup = [
   "$poshInit = & (Join-Path $poshDirectory 'oh-my-posh.exe') init pwsh --config (Join-Path $poshDirectory 'ys.omp.json') --print",
   'if ($LASTEXITCODE -eq 0 -and $poshInit) { Invoke-Expression ($poshInit -join [Environment]::NewLine) }',
   'Remove-Variable poshDirectory, poshInit',
+  windowsPiStartup,
 ].join('; ');
 
 /** Maps the owned subprocess capability to the application's binary terminal port. */
@@ -26,23 +28,38 @@ export class NodePtyAdapter implements PtyPort {
   constructor(private readonly subprocess: SubprocessService) {}
   async open(input: Parameters<PtyPort['open']>[0]): Promise<LocalTerminalChannel> {
     const cwd = resolve(input.cwd || homedir());
+    const bundledBash = bundledMacOSBash();
+    const configuredShell = input.shell;
+    const candidates = bundledBash
+      ? [bundledBash]
+      : configuredShell
+        ? [configuredShell]
+        : defaultShellCandidates();
+    const replacesConfiguredShell =
+      bundledBash && configuredShell && basename(configuredShell) !== 'bash';
     const args = [
       ...(input.loginShell && process.platform !== 'win32' ? ['-l'] : []),
-      ...input.args,
+      ...(replacesConfiguredShell ? [] : input.args),
     ];
     let terminal: SubprocessTerminalHandle | undefined;
     let selected: string | undefined;
     let lastError: unknown;
     let defaultFontFamily: string | undefined;
-    for (const shell of input.shell ? [input.shell] : defaultShellCandidates()) {
+    for (const shell of candidates) {
       input.signal?.throwIfAborted();
       const bundled =
         process.platform === 'win32' && !input.shell && shell === process.env.AXTERM_BUNDLED_PWSH;
       const defaultInteractive = bundled && args.length === 0;
       const argv = defaultInteractive
         ? [shell, '-NoLogo', '-NoProfile', '-NoExit', '-Command', windowsPowerShellStartup]
-        : [shell, ...args];
+        : [shell, ...(bundledBash ? ['--noprofile', '--norc'] : []), ...args];
       const env = sanitizeEnvironment(input.env);
+      if (bundledBash) {
+        env.SHELL = bundledBash;
+        env.HISTFILE = '/dev/null';
+        env.HISTCONTROL = 'ignorespace';
+        if (process.env.AXTERM_HOME) env.AXTERM_HOME = process.env.AXTERM_HOME;
+      }
       if (bundled) {
         env.POWERSHELL_TELEMETRY_OPTOUT = '1';
         env.POWERSHELL_UPDATECHECK = 'Off';
@@ -121,6 +138,14 @@ export class NodePtyAdapter implements PtyPort {
       pid: handle.pid,
       cwd,
       ...(defaultFontFamily ? { defaultFontFamily } : {}),
+      ...(bundledBash
+        ? {
+            shellStartupFile: resolve(
+              dirname(bundledBash),
+              '../Resources/app/bash-interactive/axterm.bashrc',
+            ),
+          }
+        : {}),
       shellIntegrationKind: detectShellIntegrationKind(selected),
       write: (bytes) => {
         const copy = Buffer.from(bytes);
