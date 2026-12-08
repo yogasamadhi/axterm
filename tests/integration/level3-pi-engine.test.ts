@@ -73,6 +73,34 @@ const input = (runId = 'run') =>
     context: 'Reviewed context',
   });
 
+it('loads bundled Bedrock code and sends a request through the AWS SDK', async () => {
+  const requests: Array<{ method?: string; url?: string; authorization?: string }> = [];
+  const endpoint = await server((request, response) => {
+    requests.push({
+      method: request.method,
+      url: request.url,
+      authorization: request.headers.authorization,
+    });
+    request.resume();
+    response.writeHead(400, { 'content-type': 'application/json' });
+    response.end(JSON.stringify({ message: 'Fixture response' }));
+  });
+  const { session } = await boot(config(endpoint, 'bedrock-converse-stream'));
+  vi.stubEnv('AWS_BEDROCK_FORCE_HTTP1', '1');
+  try {
+    await session.run(input(), { event: async () => {} }).done;
+  } finally {
+    vi.unstubAllEnvs();
+  }
+  expect(requests).toEqual([
+    {
+      method: 'POST',
+      url: '/v1/model/fixture-model/converse-stream',
+      authorization: 'Bearer PRIVATE_API_KEY',
+    },
+  ]);
+});
+
 it.each(['google-generative-ai', 'google-vertex'] as const)(
   'streams %s through the request-owned transport without automatic continuation',
   async (api) => {

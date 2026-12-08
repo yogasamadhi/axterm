@@ -14,10 +14,19 @@ import { piCommit } from './pi-source-provenance.mjs';
 
 const hash = (bytes) => createHash('sha256').update(bytes).digest('hex');
 export const piBundleFilename = 'pi-bundle.json';
-export const piRuntimeExternals = Object.freeze(['ws']);
+// Keep the Bedrock transport in its installed dependency tree for optional provider imports.
+export const piRuntimeExternals = Object.freeze([
+  '@aws-sdk/client-bedrock-runtime',
+  '@aws-sdk/credential-provider-node',
+  '@smithy/node-http-handler',
+  'http-proxy-agent',
+  'https-proxy-agent',
+  'ws',
+]);
 const owner = '@axterm/engine-pi-core';
 const requiredInputs = [
   'vendor/pi/packages/agent/src/agent-loop.ts',
+  'vendor/pi/packages/ai/src/api/bedrock-converse-stream.ts',
   'vendor/pi/packages/ai/src/providers/all.ts',
   'scripts/build-pi-engine.mjs',
   'packages/pi-engine/package.json',

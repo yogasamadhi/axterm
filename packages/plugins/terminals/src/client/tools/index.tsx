@@ -13,7 +13,7 @@ import { BatchInput } from './batch-panel.tsx';
 import { TerminalInformationPanel } from './information-panel.tsx';
 import { TerminalInformationModel } from './information-model.ts';
 import { TerminalMonitorCommands } from './preferences.ts';
-import { cssText } from './tools.module.css';
+import { cssText } from './tools.css';
 /** One window's pure view flags; canonical business facts stay in the paired models. */
 export function installTerminalTools(
   ctx: Context,

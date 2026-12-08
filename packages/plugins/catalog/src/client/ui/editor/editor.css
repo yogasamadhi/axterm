@@ -1,0 +1,1926 @@
+/* Retained Axterm declarations, owned by the Catalog CSS module. */
+.ax-catalog-editor-top-actions button.ax-catalog-editor-active {
+  background: var(--ax-color-catalog-editor-top-actions-button-active-background);
+  color: var(--ax-color-catalog-editor-top-actions-button-active-color);
+}
+.ax-catalog-editor-runtime-led.ax-catalog-editor-ready {
+  background: var(--ax-color-catalog-editor-runtime-led-ready-background);
+  box-shadow: var(--ax-shadow-catalog-editor-runtime-led-ready-box-shadow);
+}
+.ax-catalog-editor-app-sidebar nav button.ax-catalog-editor-active,
+.ax-catalog-editor-session-list button.ax-catalog-editor-active {
+  background: var(
+    --ax-color-catalog-editor-app-sidebar-nav-button-active-session-list-button-act-41e9fbc
+  );
+  color: var(
+    --ax-color-catalog-editor-app-sidebar-nav-button-active-session-list-button-act-00a818b
+  );
+}
+.ax-catalog-editor-tabbar-actions button.ax-catalog-editor-active {
+  color: var(--ax-color-catalog-editor-tabbar-actions-button-active-color);
+  background: var(--ax-color-catalog-editor-tabbar-actions-button-active-background);
+}
+button.ax-catalog-editor-primary {
+  border-color: var(--ax-color-catalog-editor-button-primary-border-color);
+  background: var(--ax-color-catalog-editor-button-primary-background);
+  color: var(--ax-color-catalog-editor-button-primary-color);
+}
+button.ax-catalog-editor-primary:hover {
+  background: var(--ax-color-catalog-editor-button-primary-hover-background);
+}
+button.ax-catalog-editor-danger {
+  border-color: var(--ax-color-action-danger-border);
+  background: var(--ax-color-action-danger);
+  color: var(--ax-color-on-action-danger);
+}
+.ax-catalog-editor-group-strip span.ax-catalog-editor-active {
+  background: var(--ax-color-catalog-editor-group-strip-span-active-background);
+  color: var(--ax-color-catalog-editor-group-strip-span-active-color);
+}
+.ax-catalog-editor-modal {
+  width: min(580px, calc(100vw - 40px));
+  max-height: calc(100vh - 60px);
+  @apply overflow-auto;
+  border: var(--ax-border-catalog-editor-modal-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-catalog-editor-modal-background);
+  box-shadow: var(--ax-shadow-catalog-editor-modal-box-shadow);
+}
+.ax-catalog-editor-modal > header {
+  height: 43px;
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  padding: 0 15px;
+  border-bottom: var(--ax-border-catalog-editor-modal-header-border-bottom);
+}
+.ax-catalog-editor-modal > header h2 {
+  margin: 0;
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-emphasis);
+}
+.ax-catalog-editor-modal > header button {
+  border: 0;
+  background: transparent;
+  font-size: var(--ax-font-size-title-large);
+  color: var(--ax-color-catalog-editor-modal-header-button-color);
+}
+.ax-catalog-editor-modal > form {
+  padding: 16px;
+}
+.ax-catalog-editor-form-grid {
+  @apply grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.ax-catalog-editor-form-grid label:has(textarea),
+.ax-catalog-editor-form-grid .ax-catalog-editor-full-field,
+.ax-catalog-editor-form-grid .ax-catalog-editor-modal-actions {
+  grid-column: 1 / -1;
+}
+.ax-catalog-editor-connection-options {
+  @apply grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 0;
+  padding: 12px;
+  border: var(--ax-border-catalog-editor-connection-options-border);
+  border-radius: var(--ax-radius-control);
+}
+.ax-catalog-editor-connection-options legend {
+  padding: 0 5px;
+  color: var(--ax-color-catalog-editor-connection-options-legend-color);
+  font-size: var(--ax-font-size-caption);
+}
+.ax-catalog-editor-connection-options .ax-catalog-editor-check {
+  align-self: end;
+  min-height: 30px;
+}
+.ax-catalog-editor-terminal-security-settings .ax-catalog-editor-hint {
+  grid-column: 1 / -1;
+}
+.ax-catalog-editor-stack {
+  @apply grid;
+  gap: 12px;
+}
+.ax-catalog-editor-inline {
+  @apply grid;
+  grid-template-columns: 1fr 110px;
+  gap: 8px;
+}
+.ax-catalog-editor-inline-field-actions {
+  @apply grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+.ax-catalog-editor-checkbox-grid {
+  @apply grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px;
+  border: var(--ax-border-catalog-editor-checkbox-grid-border);
+  border-radius: var(--ax-radius-control);
+}
+.ax-catalog-editor-checkbox-grid legend {
+  padding: 0 5px;
+  color: var(--ax-color-catalog-editor-checkbox-grid-legend-color);
+  font-size: var(--ax-font-size-caption);
+}
+.ax-catalog-editor-check {
+  @apply flex;
+  @apply items-center;
+  grid-template: none;
+  gap: 7px;
+}
+.ax-catalog-editor-check input {
+  width: auto;
+}
+.ax-catalog-editor-modal-actions {
+  @apply flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 5px;
+}
+.ax-catalog-editor-hint {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+  line-height: var(--ax-line-height-relaxed);
+}
+.ax-catalog-editor-danger-text {
+  @apply whitespace-pre-wrap;
+  color: var(--ax-color-catalog-editor-danger-text-color);
+  background: var(--ax-color-catalog-editor-danger-text-background);
+  padding: 10px;
+  border-radius: var(--ax-radius-field);
+}
+.ax-catalog-editor-tunnel-profile-row.ax-catalog-editor-active {
+  border-color: var(--ax-color-catalog-editor-tunnel-profile-row-active-border-color);
+  color: var(--ax-color-catalog-editor-tunnel-profile-row-active-color);
+}
+.ax-catalog-editor-tunnel-profile-row.ax-catalog-editor-failed {
+  border-color: var(--ax-color-catalog-editor-tunnel-profile-row-failed-border-color);
+}
+.ax-catalog-editor-run-state.ax-catalog-editor-failed {
+  background: var(--ax-color-catalog-editor-run-state-failed-background);
+  color: var(--ax-color-catalog-editor-run-state-failed-color);
+}
+.ax-catalog-editor-spin {
+  animation: ax-catalog-editor-spin var(--ax-motion-spin) var(--ax-motion-easing-linear) infinite;
+}
+.ax-catalog-editor-command-palette li button.ax-catalog-editor-active {
+  background: var(--ax-color-surface-raised);
+  outline: 1px solid var(--ax-color-primary);
+}
+button.ax-catalog-editor-primary {
+  border-color: var(--ax-color-action-success-border);
+  background: var(--ax-color-action-success);
+  color: var(--ax-color-on-action-success);
+  transition: border-color var(--ax-motion-interaction) var(--ax-motion-easing-ease);
+}
+button.ax-catalog-editor-primary:hover {
+  border-color: var(--ax-color-catalog-editor-button-primary-hover-border-color);
+  background: var(--ax-color-action-success-hover);
+}
+button.ax-catalog-editor-primary:disabled {
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text-muted);
+}
+.ax-catalog-editor-top-actions button.ax-catalog-editor-active {
+  background: var(--ax-color-surface-muted);
+  color: var(--ax-color-primary);
+}
+.ax-catalog-editor-host-status.ax-catalog-editor-ready {
+  border-color: var(--ax-color-primary);
+  background: var(--ax-color-primary);
+  box-shadow: var(--ax-shadow-catalog-editor-host-status-ready-box-shadow);
+}
+.ax-catalog-editor-host-status.ax-catalog-editor-failed {
+  border-color: var(--ax-color-danger);
+  background: var(--ax-color-danger);
+}
+.ax-catalog-editor-session-list .ax-catalog-editor-session-main.ax-catalog-editor-active {
+  color: var(--ax-color-catalog-editor-session-list-session-main-active-color);
+  background: var(--ax-color-surface-muted);
+}
+.ax-catalog-editor-session-list .ax-catalog-editor-session-main.ax-catalog-editor-active {
+  color: var(--ax-color-catalog-editor-session-list-session-main-active-color);
+  background: var(--ax-color-surface-raised);
+}
+.ax-catalog-editor-group-strip button.ax-catalog-editor-active {
+  color: var(--ax-color-catalog-editor-group-strip-button-active-color);
+  background: var(--ax-color-surface-raised);
+}
+.ax-catalog-editor-card-copy small.ax-catalog-editor-connection-state {
+  @apply flex;
+  @apply items-center;
+  gap: 5px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+  text-transform: none;
+}
+.ax-catalog-editor-connection-state i {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--ax-radius-circle);
+  background: var(--ax-color-catalog-editor-connection-state-i-background);
+}
+.ax-catalog-editor-connection-state.ax-catalog-editor-ready {
+  color: var(--ax-color-catalog-editor-connection-state-ready-color) !important;
+}
+.ax-catalog-editor-connection-state.ax-catalog-editor-ready i {
+  background: var(--ax-color-primary);
+}
+.ax-catalog-editor-connection-state.ax-catalog-editor-failed {
+  color: var(--ax-color-danger) !important;
+}
+.ax-catalog-editor-connection-state.ax-catalog-editor-failed i {
+  background: var(--ax-color-danger);
+}
+.ax-catalog-editor-connection-state.ax-catalog-editor-connecting i,
+.ax-catalog-editor-connection-state.ax-catalog-editor-authenticating i,
+.ax-catalog-editor-connection-state.ax-catalog-editor-reconnecting i,
+.ax-catalog-editor-connection-state.ax-catalog-editor-resolving i {
+  background: var(--ax-color-warning);
+}
+.ax-catalog-editor-file-keyword-filter.ax-catalog-editor-active {
+  border-color: var(--ax-color-catalog-editor-file-keyword-filter-active-border-color);
+  color: var(--ax-color-catalog-editor-file-keyword-filter-active-color);
+}
+.ax-catalog-editor-file-permission-editor .ax-catalog-editor-hint,
+.ax-catalog-editor-file-permission-editor .ax-catalog-editor-danger-text {
+  margin: 9px 0 0;
+}
+.ax-catalog-editor-modal {
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-sheet);
+  background: var(--ax-color-catalog-editor-modal-background);
+  box-shadow: var(--ax-shadow-catalog-editor-modal-box-shadow);
+}
+.ax-catalog-editor-modal > header {
+  height: 48px;
+  padding: 0 17px;
+  border-color: var(--ax-color-border);
+}
+.ax-catalog-editor-modal > header h2 {
+  font-size: var(--ax-font-size-heading);
+}
+.ax-catalog-editor-modal > form {
+  padding: 18px;
+}
+.ax-catalog-editor-hint {
+  font-size: var(--ax-font-size-body);
+}
+.ax-catalog-editor-status-transfer.ax-catalog-editor-active {
+  color: var(--ax-color-catalog-editor-status-transfer-active-color);
+  background: var(--ax-color-catalog-editor-status-transfer-active-background);
+}
+.ax-catalog-editor-session-list .ax-catalog-editor-session-main.ax-catalog-editor-active {
+  color: var(--ax-color-text-strong);
+  background: var(--ax-color-primary);
+}
+.ax-catalog-editor-terminal-tab.ax-catalog-editor-active .ax-catalog-editor-tab-number {
+  border-radius: var(--ax-radius-card-soft);
+}
+.ax-catalog-editor-tab-add.ax-catalog-editor-active,
+.ax-catalog-editor-tab-add-menu.ax-catalog-editor-active {
+  border: 0;
+  background: transparent;
+  color: var(--ax-color-text-strong);
+}
+.ax-catalog-editor-tabbar-actions button.ax-catalog-editor-active {
+  border: 0;
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+}
+.ax-catalog-editor-pane-tab-entry.ax-catalog-editor-active {
+  min-width: 134px;
+}
+.ax-catalog-editor-pane-tabbar-overflow button.ax-catalog-editor-active {
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text-strong);
+}
+.ax-catalog-editor-terminal-pane.ax-catalog-editor-active > .ax-catalog-editor-pane-tabbar {
+  box-shadow: var(--ax-shadow-catalog-editor-terminal-pane-active-pane-tabbar-box-shadow);
+}
+.ax-catalog-editor-terminal-pane
+  > header
+  .ax-catalog-editor-session-mode-tabs
+  button.ax-catalog-editor-active::after {
+  @apply absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: var(--ax-color-text);
+  content: '';
+}
+.ax-catalog-editor-terminal-pane.ax-catalog-editor-active > header {
+  box-shadow: var(--ax-shadow-catalog-editor-terminal-pane-active-header-box-shadow);
+  color: var(--ax-color-text);
+}
+.ax-catalog-editor-rdp-state.ax-catalog-editor-ready {
+  color: var(--ax-color-catalog-editor-rdp-state-ready-color);
+}
+.ax-catalog-editor-rdp-state.ax-catalog-editor-failed {
+  color: var(--ax-color-catalog-editor-rdp-state-failed-color);
+}
+.ax-catalog-editor-terminal-suggestions-ai .ax-catalog-editor-spin {
+  animation: ax-catalog-editor-terminal-suggestion-spin var(--ax-motion-spin-quick)
+    var(--ax-motion-easing-linear) infinite;
+}
+.ax-catalog-editor-terminal-search button.ax-catalog-editor-active {
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+.ax-catalog-editor-terminal-transfer-indicator.ax-catalog-editor-completed {
+  border-color: color-mix(in srgb, var(--ax-color-success) 55%, var(--ax-color-border));
+}
+.ax-catalog-editor-terminal-transfer-indicator.ax-catalog-editor-failed {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 55%, var(--ax-color-border));
+}
+.ax-catalog-editor-terminal-pane.ax-catalog-editor-empty.ax-catalog-editor-active
+  .ax-catalog-editor-empty-pane-landing {
+  box-shadow: var(
+    --ax-shadow-catalog-editor-terminal-pane-empty-active-empty-pane-landing-box-shadow
+  );
+}
+.ax-catalog-editor-no-session-actions button.ax-catalog-editor-primary {
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+}
+.ax-catalog-editor-no-session-sort > i.ax-catalog-editor-active {
+  background: var(--ax-color-primary);
+}
+.ax-catalog-editor-no-session-sort > i.ax-catalog-editor-active > span {
+  transform: translateX(12px);
+}
+.ax-catalog-editor-menu-tabs button.ax-catalog-editor-active {
+  background: transparent;
+  color: var(--ax-color-primary);
+}
+.ax-catalog-editor-menu-tabs button.ax-catalog-editor-active::after {
+  @apply absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: var(--ax-color-primary);
+  content: '';
+}
+.ax-catalog-editor-layout-choice-grid > button.ax-catalog-editor-active {
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+.ax-catalog-editor-tab-overflow-menu button.ax-catalog-editor-active {
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+.ax-catalog-editor-status-transfer.ax-catalog-editor-active,
+.ax-catalog-editor-status-information.ax-catalog-editor-active {
+  border: 0;
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+}
+.ax-catalog-editor-modal button,
+.ax-catalog-editor-modal input,
+.ax-catalog-editor-modal select,
+.ax-catalog-editor-modal textarea {
+  font: inherit;
+}
+.ax-catalog-editor-modal button {
+  color: inherit;
+}
+.ax-catalog-editor-modal button:focus-visible,
+.ax-catalog-editor-modal input:focus-visible,
+.ax-catalog-editor-modal select:focus-visible,
+.ax-catalog-editor-modal textarea:focus-visible {
+  outline: var(
+    --ax-border-catalog-editor-modal-button-focus-visible-modal-input-focus-visible--2296c40
+  );
+  outline-offset: 1px;
+}
+.ax-catalog-editor-modal button:disabled {
+  opacity: 1;
+  @apply cursor-not-allowed;
+}
+.ax-catalog-editor-modal input,
+.ax-catalog-editor-modal select,
+.ax-catalog-editor-modal textarea {
+  @apply w-full;
+  border: var(--ax-border-catalog-editor-modal-input-modal-select-modal-textarea-border);
+  background: var(--ax-color-catalog-editor-modal-input-modal-select-modal-textarea-background);
+  color: var(--ax-color-catalog-editor-modal-input-modal-select-modal-textarea-color);
+  border-radius: var(--ax-radius-control);
+  padding: 8px 9px;
+}
+.ax-catalog-editor-modal textarea {
+  resize: vertical;
+  font-family: var(--ax-font-code-compact);
+}
+.ax-catalog-editor-modal label {
+  @apply grid;
+  gap: 6px;
+  color: var(--ax-color-catalog-editor-modal-label-color);
+  font-size: var(--ax-font-size-body);
+}
+.ax-catalog-editor-modal button {
+  @apply cursor-pointer;
+  border: var(--ax-border-catalog-editor-modal-button-border);
+  border-radius: var(--ax-radius-field);
+  background: var(--ax-color-catalog-editor-modal-button-background);
+  padding: 6px 9px;
+  font-size: var(--ax-font-size-small);
+  @apply inline-flex;
+  gap: 6px;
+  @apply items-center;
+  @apply justify-center;
+}
+.ax-catalog-editor-modal button:hover {
+  border-color: var(--ax-color-catalog-editor-modal-button-hover-border-color);
+  background: var(--ax-color-catalog-editor-modal-button-hover-background);
+}
+.ax-catalog-editor-modal button.ax-catalog-editor-primary {
+  border-color: var(--ax-color-catalog-editor-modal-button-primary-border-color);
+  background: var(--ax-color-catalog-editor-modal-button-primary-background);
+  color: var(--ax-color-catalog-editor-modal-button-primary-color);
+}
+.ax-catalog-editor-modal button.ax-catalog-editor-primary:hover {
+  background: var(--ax-color-catalog-editor-modal-button-primary-hover-background);
+}
+.ax-catalog-editor-modal button.ax-catalog-editor-danger {
+  border-color: var(--ax-color-action-danger-border);
+  background: var(--ax-color-action-danger);
+  color: var(--ax-color-on-action-danger);
+}
+.ax-catalog-editor-modal button,
+.ax-catalog-editor-modal input,
+.ax-catalog-editor-modal select,
+.ax-catalog-editor-modal textarea {
+  color: var(--ax-color-text);
+}
+.ax-catalog-editor-modal input,
+.ax-catalog-editor-modal select,
+.ax-catalog-editor-modal textarea {
+  min-height: 34px;
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-surface-sunken);
+  padding: 7px 10px;
+  font-size: var(--ax-font-size-control);
+}
+.ax-catalog-editor-modal input[type='checkbox'],
+.ax-catalog-editor-modal input[type='radio'] {
+  accent-color: var(--ax-color-primary);
+}
+.ax-catalog-editor-modal input::placeholder,
+.ax-catalog-editor-modal textarea::placeholder {
+  color: var(--ax-color-catalog-editor-modal-input-placeholder-modal-textarea-placeholder-color);
+}
+.ax-catalog-editor-modal button {
+  min-height: 30px;
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-surface-raised);
+  padding: 6px 10px;
+  font-size: var(--ax-font-size-control);
+  transition:
+    color var(--ax-motion-interaction) var(--ax-motion-easing-ease),
+    background var(--ax-motion-interaction) var(--ax-motion-easing-ease),
+    border-color var(--ax-motion-interaction) var(--ax-motion-easing-ease),
+    opacity var(--ax-motion-interaction) var(--ax-motion-easing-ease);
+}
+.ax-catalog-editor-modal button:hover {
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-surface-muted);
+}
+.ax-catalog-editor-modal button.ax-catalog-editor-primary {
+  border-color: var(--ax-color-action-success-border);
+  background: var(--ax-color-action-success);
+  color: var(--ax-color-on-action-success);
+  transition: border-color var(--ax-motion-interaction) var(--ax-motion-easing-ease);
+}
+.ax-catalog-editor-modal button.ax-catalog-editor-primary:hover {
+  border-color: var(--ax-color-catalog-editor-modal-button-primary-hover-border-color);
+  background: var(--ax-color-action-success-hover);
+}
+.ax-catalog-editor-modal button:disabled,
+.ax-catalog-editor-modal button.ax-catalog-editor-primary:disabled {
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text-muted);
+}
+.ax-catalog-editor-modal label {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+}
+.ax-catalog-editor-host-protocol-form {
+  align-items: start;
+}
+
+.ax-catalog-editor-host-form-tabs {
+  @apply flex;
+  gap: 18px;
+  margin: -16px -16px 2px;
+  padding: 0 16px;
+  @apply overflow-x-auto;
+  border-bottom: var(--ax-border-catalog-editor-host-form-tabs-border-bottom);
+  scrollbar-width: thin;
+}
+
+.ax-catalog-editor-host-form-tabs button {
+  @apply min-w-0;
+  padding: 12px 2px 10px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: var(--ax-radius-none);
+  color: var(--ax-color-catalog-editor-host-form-tabs-button-color);
+  background: transparent;
+  font-size: var(--ax-font-size-body);
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-editor-host-form-tabs button:hover,
+.ax-catalog-editor-host-form-tabs button:focus-visible {
+  color: var(
+    --ax-color-catalog-editor-host-form-tabs-button-hover-host-form-tabs-button-foc-43db7b0
+  );
+  background: transparent;
+}
+
+.ax-catalog-editor-host-form-tabs button.ax-catalog-editor-active {
+  border-bottom-color: var(
+    --ax-color-catalog-editor-host-form-tabs-button-active-border-bottom-color
+  );
+  color: var(--ax-color-catalog-editor-host-form-tabs-button-active-color);
+}
+
+.ax-catalog-editor-host-protocol-form .ax-catalog-editor-host-form-field {
+  display: none !important;
+}
+
+.ax-catalog-editor-host-protocol-form[data-active-tab='auth']
+  .ax-catalog-editor-host-form-field[data-tab~='auth'],
+.ax-catalog-editor-host-protocol-form[data-active-tab='settings']
+  .ax-catalog-editor-host-form-field[data-tab~='settings'],
+.ax-catalog-editor-host-protocol-form[data-active-tab='quickCommands']
+  .ax-catalog-editor-host-form-field[data-tab~='quickCommands'],
+.ax-catalog-editor-host-protocol-form[data-active-tab='triggers']
+  .ax-catalog-editor-host-form-field[data-tab~='triggers'],
+.ax-catalog-editor-host-protocol-form[data-active-tab='tunnels']
+  .ax-catalog-editor-host-form-field[data-tab~='tunnels'],
+.ax-catalog-editor-host-protocol-form[data-active-tab='hops']
+  .ax-catalog-editor-host-form-field[data-tab~='hops'] {
+  display: grid !important;
+}
+
+.ax-catalog-editor-bookmark-quick-command-field {
+  @apply grid;
+  gap: 12px;
+  align-content: start;
+  grid-column: 1 / -1;
+  order: 2;
+}
+
+.ax-catalog-editor-bookmark-quick-command-field > header {
+  @apply flex;
+  align-items: flex-start;
+  @apply justify-between;
+  gap: 16px;
+}
+
+.ax-catalog-editor-bookmark-quick-command-field > header p {
+  margin: 4px 0 0;
+  color: var(--ax-color-text-muted);
+}
+
+.ax-catalog-editor-bookmark-quick-command-list {
+  @apply grid;
+  gap: 8px;
+}
+
+.ax-catalog-editor-bookmark-quick-command-row {
+  @apply grid;
+  grid-template-columns: 24px minmax(130px, 0.4fr) minmax(240px, 1fr) auto;
+  align-items: start;
+  gap: 8px;
+  padding: 9px;
+  border: 1px solid var(--ax-color-surface-raised);
+  border-radius: var(--ax-radius-field);
+  background: var(--ax-color-surface-raised);
+}
+
+.ax-catalog-editor-bookmark-quick-command-row > span {
+  padding-top: 23px;
+  color: var(--ax-color-text-muted);
+  @apply text-center;
+}
+
+.ax-catalog-editor-bookmark-quick-command-row label {
+  @apply grid;
+  gap: 4px;
+}
+
+.ax-catalog-editor-bookmark-quick-command-row textarea {
+  min-height: 56px;
+  resize: vertical;
+  font-family: var(--ax-font-mono);
+}
+
+.ax-catalog-editor-bookmark-quick-command-actions {
+  @apply flex;
+  gap: 4px;
+  padding-top: 20px;
+}
+
+.ax-catalog-editor-bookmark-quick-command-empty {
+  padding: 32px 16px;
+  border: 1px dashed var(--ax-color-surface-raised);
+  border-radius: var(--ax-radius-field);
+  color: var(--ax-color-text-muted);
+  @apply text-center;
+}
+
+.ax-catalog-editor-bookmark-trigger-field {
+  @apply grid;
+  grid-column: 1 / -1;
+  gap: 12px;
+  align-content: start;
+  order: 2;
+  @apply text-left;
+}
+
+.ax-catalog-editor-bookmark-trigger-field > header,
+.ax-catalog-editor-bookmark-trigger-row > header,
+.ax-catalog-editor-bookmark-trigger-add,
+.ax-catalog-editor-bookmark-trigger-actions {
+  @apply flex;
+  @apply items-center;
+  gap: 7px;
+}
+
+.ax-catalog-editor-bookmark-trigger-field > header {
+  align-items: flex-start;
+  @apply justify-between;
+}
+
+.ax-catalog-editor-bookmark-trigger-field > header p {
+  margin: 4px 0 0;
+  color: var(--ax-color-text-muted);
+}
+
+.ax-catalog-editor-bookmark-trigger-list {
+  @apply grid;
+  gap: 9px;
+}
+
+.ax-catalog-editor-bookmark-trigger-row {
+  @apply grid;
+  gap: 10px;
+  padding: 11px;
+  border: 1px solid var(--ax-color-surface-raised);
+  border-radius: var(--ax-radius-field);
+  background: var(--ax-color-surface-raised);
+}
+
+.ax-catalog-editor-bookmark-trigger-row > header > span {
+  @apply inline-grid;
+  @apply place-items-center;
+  color: var(--ax-color-catalog-editor-bookmark-trigger-row-header-span-color);
+}
+
+.ax-catalog-editor-bookmark-trigger-actions {
+  margin-left: auto;
+}
+
+.ax-catalog-editor-bookmark-trigger-grid {
+  @apply grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ax-catalog-editor-bookmark-trigger-grid label {
+  @apply grid;
+  gap: 4px;
+}
+
+.ax-catalog-editor-bookmark-trigger-grid label.ax-catalog-editor-wide {
+  grid-column: span 2;
+}
+
+.ax-catalog-editor-bookmark-trigger-grid label.ax-catalog-editor-check.ax-catalog-editor-compact {
+  @apply flex;
+  @apply items-center;
+  align-self: end;
+  min-height: 32px;
+}
+
+.ax-catalog-editor-bookmark-trigger-grid textarea {
+  min-height: 56px;
+  resize: vertical;
+  font-family: var(--ax-font-mono);
+}
+
+.ax-catalog-editor-bookmark-trigger-empty {
+  padding: 32px 16px;
+  border: 1px dashed var(--ax-color-surface-raised);
+  border-radius: var(--ax-radius-field);
+  color: var(--ax-color-text-muted);
+  @apply text-center;
+}
+
+.ax-catalog-editor-host-protocol-form[data-active-tab]
+  label.ax-catalog-editor-check.ax-catalog-editor-host-form-field {
+  display: none !important;
+}
+
+.ax-catalog-editor-host-protocol-form[data-active-tab='auth']
+  label.ax-catalog-editor-check.ax-catalog-editor-host-form-field[data-tab~='auth'],
+.ax-catalog-editor-host-protocol-form[data-active-tab='settings']
+  label.ax-catalog-editor-check.ax-catalog-editor-host-form-field[data-tab~='settings'] {
+  display: flex !important;
+}
+
+.ax-catalog-editor-host-form-tab-intro {
+  margin: 0;
+  padding: 1px 0 2px;
+  color: var(--ax-color-catalog-editor-host-form-tab-intro-color);
+  font-size: var(--ax-font-size-small);
+  line-height: var(--ax-line-height-code);
+}
+
+.ax-catalog-editor-host-auth-note {
+  margin: 0;
+  padding: 10px 12px;
+  border: var(--ax-border-catalog-editor-host-auth-note-border);
+  border-radius: var(--ax-radius-control);
+  color: var(--ax-color-catalog-editor-host-auth-note-color);
+  background: var(--ax-color-catalog-editor-host-auth-note-background);
+  font-size: var(--ax-font-size-body);
+  line-height: var(--ax-line-height-reading);
+}
+
+.ax-catalog-editor-host-protocol-form > .ax-catalog-editor-modal-actions {
+  margin-top: 3px;
+  padding-top: 13px;
+  border-top: var(--ax-border-catalog-editor-host-protocol-form-modal-actions-border-top);
+}
+
+@media (max-width: 720px) {
+  .ax-catalog-editor-host-protocol-form[data-active-tab]
+    .ax-catalog-editor-host-form-field[data-tab] {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Protocol editors keep the bookmark workspace recognizable without letting
+ * its controls compete with a dense connection form. The restrained mint
+ * edge, fixed header and sticky action bar are shared by every non-SSH
+ * protocol so they read as one Axterm-owned editor family. */
+.ax-catalog-editor-modal-backdrop:has(.ax-catalog-editor-protocol-bookmark-modal) {
+  padding: 16px;
+  background: color-mix(in srgb, var(--ax-color-canvas) 76%, transparent);
+  backdrop-filter: blur(2px);
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-protocol-bookmark-modal {
+  @apply grid;
+  width: min(820px, calc(100vw - 40px));
+  max-height: calc(100vh - 32px);
+  grid-template-rows: auto minmax(0, 1fr);
+  @apply overflow-hidden;
+  border-color: color-mix(in srgb, var(--ax-color-primary) 34%, var(--ax-color-border));
+  background: var(--ax-color-catalog-editor-modal-protocol-bookmark-modal-background);
+  box-shadow: var(--ax-shadow-catalog-editor-modal-protocol-bookmark-modal-box-shadow);
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-protocol-bookmark-modal > header {
+  @apply relative;
+  height: 54px;
+  padding: 0 18px 0 22px;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--ax-color-primary) 8%, var(--ax-color-canvas)),
+    color-mix(in srgb, var(--ax-color-canvas) 96%, transparent) 48%
+  );
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-protocol-bookmark-modal > header::before {
+  @apply absolute;
+  top: 16px;
+  bottom: 16px;
+  left: 12px;
+  width: 3px;
+  border-radius: var(--ax-radius-pill);
+  background: var(--ax-color-primary);
+  content: '';
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-protocol-bookmark-modal > header h2 {
+  color: var(--ax-color-text-strong);
+  letter-spacing: var(--ax-letter-spacing-text);
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-protocol-bookmark-modal > header button {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: var(--ax-radius-card);
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-protocol-bookmark-modal
+  > .ax-catalog-editor-protocol-bookmark-form {
+  @apply min-h-0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 16px;
+  padding: 20px;
+  @apply overflow-x-hidden;
+  @apply overflow-y-auto;
+  scrollbar-gutter: stable;
+}
+
+.ax-catalog-editor-protocol-bookmark-form > label {
+  @apply min-w-0;
+}
+
+.ax-catalog-editor-protocol-bookmark-form > .ax-catalog-editor-error-banner {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.ax-catalog-editor-protocol-bookmark-form .ax-catalog-editor-checkbox-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+  padding: 12px 14px;
+  border-color: var(--ax-color-border);
+  background: color-mix(in srgb, var(--ax-color-primary) 4%, var(--ax-color-canvas));
+}
+
+.ax-catalog-editor-protocol-bookmark-form .ax-catalog-editor-checkbox-grid legend {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-editor-protocol-bookmark-form .ax-catalog-editor-hint.ax-catalog-editor-full-field {
+  padding: 10px 12px;
+  border-left: 2px solid color-mix(in srgb, var(--ax-color-primary) 68%, transparent);
+  border-radius: var(
+    --ax-radius-catalog-editor-protocol-bookmark-form-hint-full-field-border-radius
+  );
+  color: var(--ax-color-text-muted);
+  background: color-mix(in srgb, var(--ax-color-primary) 5%, var(--ax-color-canvas));
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-editor-protocol-bookmark-form > .ax-catalog-editor-modal-actions {
+  @apply sticky;
+  z-index: var(--ax-layer-catalog-editor-protocol-bookmark-form-modal-actions-z-index);
+  bottom: -20px;
+  margin: 2px -20px -20px;
+  padding: 14px 20px 16px;
+  border-top: 1px solid var(--ax-color-border);
+  background: color-mix(in srgb, var(--ax-color-canvas) 96%, transparent);
+  box-shadow: var(--ax-shadow-catalog-editor-protocol-bookmark-form-modal-actions-box-shadow);
+}
+
+.ax-catalog-editor-protocol-bookmark-form > .ax-catalog-editor-modal-actions button {
+  min-width: 92px;
+}
+
+@media (max-width: 720px) {
+  .ax-catalog-editor-modal-backdrop:has(.ax-catalog-editor-protocol-bookmark-modal) {
+    padding: 12px;
+  }
+
+  .ax-catalog-editor-modal.ax-catalog-editor-protocol-bookmark-modal {
+    width: calc(100vw - 24px);
+    max-height: calc(100vh - 24px);
+  }
+
+  .ax-catalog-editor-modal.ax-catalog-editor-protocol-bookmark-modal
+    > .ax-catalog-editor-protocol-bookmark-form {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 16px;
+  }
+
+  .ax-catalog-editor-protocol-bookmark-form > label,
+  .ax-catalog-editor-protocol-bookmark-form > .ax-catalog-editor-full-field,
+  .ax-catalog-editor-protocol-bookmark-form > .ax-catalog-editor-modal-actions,
+  .ax-catalog-editor-protocol-bookmark-form > .ax-catalog-editor-error-banner {
+    grid-column: 1;
+  }
+
+  .ax-catalog-editor-protocol-bookmark-form > .ax-catalog-editor-modal-actions {
+    bottom: -16px;
+    margin: 2px -16px -16px;
+    padding: 12px 16px 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .ax-catalog-editor-protocol-bookmark-form .ax-catalog-editor-checkbox-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ax-catalog-editor-protocol-bookmark-form > .ax-catalog-editor-modal-actions {
+    @apply flex-wrap;
+  }
+
+  .ax-catalog-editor-protocol-bookmark-form > .ax-catalog-editor-modal-actions button {
+    flex: 1 1 130px;
+  }
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-interaction-modal {
+  width: min(660px, calc(100vw - 32px));
+  @apply overflow-auto;
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-interaction-modal > header {
+  min-height: 52px;
+  height: auto;
+  background: color-mix(in srgb, var(--ax-color-primary) 5%, var(--ax-color-canvas));
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-host-key-interaction-modal.ax-catalog-editor-unknown {
+  border-color: color-mix(in srgb, var(--ax-color-warning) 52%, var(--ax-color-border));
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-host-key-interaction-modal.ax-catalog-editor-changed {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 68%, var(--ax-color-border));
+  box-shadow: var(--ax-shadow-catalog-editor-modal-host-key-interaction-modal-changed-box-shadow);
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-host-key-interaction-modal.ax-catalog-editor-unknown
+  > header {
+  border-color: color-mix(in srgb, var(--ax-color-warning) 26%, var(--ax-color-border));
+  background: color-mix(in srgb, var(--ax-color-warning) 7%, var(--ax-color-canvas));
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-host-key-interaction-modal.ax-catalog-editor-changed
+  > header {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 34%, var(--ax-color-border));
+  background: color-mix(in srgb, var(--ax-color-danger) 9%, var(--ax-color-canvas));
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-interaction-modal > form {
+  gap: 16px;
+  padding: 20px;
+}
+
+.ax-catalog-editor-host-key-interaction-detail,
+.ax-catalog-editor-keyboard-interaction-detail {
+  @apply grid;
+  gap: 14px;
+}
+
+.ax-catalog-editor-host-key-interaction-summary {
+  @apply grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  @apply items-center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--ax-color-warning) 34%, var(--ax-color-border));
+  border-radius: var(--ax-radius-card-soft);
+  color: var(--ax-color-warning);
+  background: color-mix(in srgb, var(--ax-color-warning) 8%, var(--ax-color-canvas));
+}
+
+.ax-catalog-editor-host-key-interaction-modal.ax-catalog-editor-changed
+  .ax-catalog-editor-host-key-interaction-summary {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 46%, var(--ax-color-border));
+  color: var(--ax-color-danger);
+  background: color-mix(in srgb, var(--ax-color-danger) 10%, var(--ax-color-canvas));
+}
+
+.ax-catalog-editor-host-key-interaction-summary strong {
+  color: var(--ax-color-text-strong);
+  font-size: var(--ax-font-size-control);
+  line-height: var(--ax-line-height-code-compact);
+}
+
+.ax-catalog-editor-host-key-interaction-summary span {
+  padding: 3px 7px;
+  border: 1px solid currentColor;
+  border-radius: var(--ax-radius-pill);
+  font-size: var(--ax-font-size-caption);
+  font-weight: var(--ax-font-weight-bold);
+  letter-spacing: var(--ax-letter-spacing-caption);
+  text-transform: uppercase;
+}
+
+.ax-catalog-editor-host-key-interaction-detail dl {
+  @apply grid;
+  gap: 1px;
+  margin: 0;
+  @apply overflow-hidden;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-border);
+}
+
+.ax-catalog-editor-host-key-interaction-detail dl > div {
+  @apply grid;
+  grid-template-columns: minmax(120px, 0.34fr) minmax(0, 1fr);
+  @apply items-center;
+  gap: 14px;
+  padding: 10px 12px;
+  background: color-mix(in srgb, var(--ax-color-canvas) 94%, var(--ax-color-primary));
+}
+
+.ax-catalog-editor-host-key-interaction-detail dt {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-editor-host-key-interaction-detail dd {
+  @apply min-w-0;
+  margin: 0;
+}
+
+.ax-catalog-editor-host-key-interaction-detail code,
+.ax-catalog-editor-keyboard-interaction-detail > code {
+  @apply block;
+  @apply max-w-full;
+  overflow-wrap: anywhere;
+  color: var(--ax-color-text-strong);
+  font-size: var(--ax-font-size-body);
+  user-select: text;
+}
+
+.ax-catalog-editor-host-key-interaction-detail > p,
+.ax-catalog-editor-keyboard-interaction-detail > p {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+  line-height: var(--ax-line-height-relaxed);
+}
+
+.ax-catalog-editor-host-key-interaction-modal.ax-catalog-editor-changed
+  .ax-catalog-editor-host-key-interaction-detail
+  > p {
+  color: color-mix(in srgb, var(--ax-color-danger) 76%, var(--ax-color-text));
+}
+
+.ax-catalog-editor-host-key-interaction-modal .ax-catalog-editor-check {
+  align-items: flex-start;
+  padding: 11px 12px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card);
+  background: color-mix(in srgb, var(--ax-color-primary) 4%, var(--ax-color-canvas));
+  line-height: var(--ax-line-height-reading);
+}
+
+.ax-catalog-editor-host-key-interaction-modal.ax-catalog-editor-changed .ax-catalog-editor-check {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 30%, var(--ax-color-border));
+  background: color-mix(in srgb, var(--ax-color-danger) 5%, var(--ax-color-canvas));
+}
+
+.ax-catalog-editor-host-key-confirmation-error {
+  margin: -8px 0 0;
+  color: var(--ax-color-danger);
+  font-size: var(--ax-font-size-body);
+  line-height: var(--ax-line-height-reading);
+}
+
+.ax-catalog-editor-keyboard-interaction-detail {
+  padding: 12px 14px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: color-mix(in srgb, var(--ax-color-primary) 4%, var(--ax-color-canvas));
+}
+
+@media (max-width: 520px) {
+  .ax-catalog-editor-host-key-interaction-summary {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .ax-catalog-editor-host-key-interaction-summary span {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .ax-catalog-editor-host-key-interaction-detail dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-jump-chain {
+  @apply grid;
+  gap: 12px;
+  padding: 16px;
+  border: var(--ax-border-catalog-editor-host-bookmark-modal-host-jump-chain-border);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-catalog-editor-host-bookmark-modal-host-jump-chain-background);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-tunnel-editor {
+  gap: 14px;
+  padding: 16px;
+  border: var(--ax-border-catalog-editor-host-bookmark-modal-host-tunnel-editor-border);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-catalog-editor-host-bookmark-modal-host-tunnel-editor-background);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-tunnel-editor legend {
+  padding: 0 6px;
+  color: var(--ax-color-catalog-editor-host-bookmark-modal-host-tunnel-editor-legend-color);
+  font-size: var(--ax-font-size-heading);
+}
+
+.ax-catalog-editor-host-tunnel-draft {
+  @apply grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ax-catalog-editor-host-tunnel-draft > label {
+  @apply grid;
+  gap: 5px;
+}
+
+.ax-catalog-editor-host-tunnel-draft .ax-catalog-editor-host-tunnel-non-loopback {
+  align-self: end;
+}
+
+.ax-catalog-editor-host-tunnel-draft-actions {
+  @apply flex;
+  align-items: end;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.ax-catalog-editor-host-tunnel-list {
+  @apply grid;
+  gap: 7px;
+}
+
+.ax-catalog-editor-host-tunnel-row {
+  @apply grid;
+  grid-template-columns: minmax(0, 1fr) 32px 32px 32px;
+  @apply items-center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 6px 8px;
+  border: var(--ax-border-catalog-editor-host-tunnel-row-border);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-catalog-editor-host-tunnel-row-background);
+}
+
+.ax-catalog-editor-host-tunnel-row.ax-catalog-editor-active {
+  border-color: var(--ax-color-catalog-editor-host-tunnel-row-active-border-color);
+}
+
+.ax-catalog-editor-host-tunnel-row.ax-catalog-editor-failed {
+  border-color: var(--ax-color-catalog-editor-host-tunnel-row-failed-border-color);
+}
+
+.ax-catalog-editor-host-tunnel-row > span {
+  @apply grid;
+  @apply min-w-0;
+  gap: 2px;
+}
+
+.ax-catalog-editor-host-tunnel-row strong,
+.ax-catalog-editor-host-tunnel-row small {
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-editor-host-tunnel-row small {
+  color: var(--ax-color-catalog-editor-host-tunnel-row-small-color);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-editor-host-tunnel-row button {
+  min-height: 32px;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-jump-chain legend {
+  padding: 0 6px;
+  color: var(--ax-color-catalog-editor-host-bookmark-modal-host-jump-chain-legend-color);
+  font-size: var(--ax-font-size-heading);
+}
+
+.ax-catalog-editor-host-jump-chain-add {
+  @apply grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 8px;
+}
+
+.ax-catalog-editor-host-jump-chain-add label {
+  @apply grid;
+  gap: 5px;
+}
+
+.ax-catalog-editor-host-jump-chain-add select,
+.ax-catalog-editor-host-jump-chain-add button,
+.ax-catalog-editor-host-jump-chain-list button {
+  min-height: 32px;
+}
+
+.ax-catalog-editor-host-jump-chain-list {
+  @apply grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ax-catalog-editor-host-jump-chain-list li {
+  @apply grid;
+  grid-template-columns: 28px minmax(0, 1fr) 32px 32px 32px;
+  @apply items-center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 5px 6px;
+  border: var(--ax-border-catalog-editor-host-jump-chain-list-li-border);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-catalog-editor-host-jump-chain-list-li-background);
+}
+
+.ax-catalog-editor-host-jump-chain-list li > span:nth-of-type(2) {
+  @apply grid;
+  @apply min-w-0;
+}
+
+.ax-catalog-editor-host-jump-chain-list strong,
+.ax-catalog-editor-host-jump-chain-list small {
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-editor-host-jump-chain-list small {
+  color: var(--ax-color-catalog-editor-host-jump-chain-list-small-color);
+}
+
+.ax-catalog-editor-host-jump-chain-index {
+  @apply grid;
+  width: 24px;
+  height: 24px;
+  @apply place-items-center;
+  border-radius: var(--ax-radius-circle);
+  background: var(--ax-color-primary);
+  color: var(--ax-color-catalog-editor-host-jump-chain-index-color);
+  font-size: var(--ax-font-size-control);
+}
+
+.ax-catalog-editor-host-jump-chain-empty {
+  margin: 0;
+}
+
+.ax-catalog-editor-host-jump-chain-path {
+  @apply flex;
+  @apply flex-wrap;
+  gap: 6px;
+  margin: 0;
+  color: var(--ax-color-catalog-editor-host-jump-chain-path-color);
+  font-size: var(--ax-font-size-control);
+}
+
+.ax-catalog-editor-host-jump-chain-path span + span::before {
+  content: '→';
+  margin-right: 6px;
+  color: var(--ax-color-catalog-editor-host-jump-chain-path-span-span-before-color);
+}
+
+.ax-catalog-editor-ssh-algorithm-settings {
+  padding: 10px 12px;
+  border: var(--ax-border-catalog-editor-ssh-algorithm-settings-border);
+  border-radius: var(--ax-radius-compact);
+}
+
+.ax-catalog-editor-ssh-algorithm-settings summary {
+  @apply cursor-pointer;
+  color: var(--ax-color-catalog-editor-ssh-algorithm-settings-summary-color);
+}
+
+.ax-catalog-editor-ssh-algorithm-grid {
+  @apply grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.ax-catalog-editor-ssh-algorithm-grid label {
+  @apply grid;
+  gap: 5px;
+}
+
+.ax-catalog-editor-ssh-algorithm-grid select {
+  min-height: 92px;
+  border-color: var(--ax-color-catalog-editor-ssh-algorithm-grid-select-border-color);
+  background: var(--ax-color-catalog-editor-ssh-algorithm-grid-select-background);
+  color: var(--ax-color-catalog-editor-ssh-algorithm-grid-select-color);
+  font-size: var(--ax-font-size-control);
+}
+
+.ax-catalog-editor-ssh-startup-settings {
+  padding: 10px 12px;
+  border: var(--ax-border-catalog-editor-ssh-startup-settings-border);
+  border-radius: var(--ax-radius-compact);
+}
+
+.ax-catalog-editor-ssh-x11-settings {
+  @apply grid;
+  gap: 10px;
+  padding: 10px 12px;
+  border: var(--ax-border-catalog-editor-ssh-x11-settings-border);
+  border-radius: var(--ax-radius-compact);
+}
+
+.ax-catalog-editor-ssh-x11-settings:not([open]) > :not(summary) {
+  @apply hidden;
+}
+
+.ax-catalog-editor-ssh-x11-settings summary {
+  @apply cursor-pointer;
+  color: var(--ax-color-catalog-editor-ssh-x11-settings-summary-color);
+}
+
+.ax-catalog-editor-ssh-x11-settings > label:not(.ax-catalog-editor-check) {
+  @apply grid;
+  gap: 5px;
+}
+
+.ax-catalog-editor-ssh-startup-settings summary {
+  @apply cursor-pointer;
+  color: var(--ax-color-catalog-editor-ssh-startup-settings-summary-color);
+}
+
+.ax-catalog-editor-ssh-startup-settings[open] {
+  @apply relative;
+  z-index: var(--ax-layer-catalog-editor-ssh-startup-settings-open-z-index);
+  @apply grid;
+  grid-template-columns: minmax(0, 1fr);
+  @apply items-stretch;
+  gap: 12px;
+  background: var(--ax-color-catalog-editor-ssh-startup-settings-open-background);
+  @apply text-left;
+}
+
+.ax-catalog-editor-ssh-startup-settings[open] > * {
+  grid-column: 1;
+}
+
+.ax-catalog-editor-ssh-startup-settings > label,
+.ax-catalog-editor-ssh-startup-script-row label {
+  @apply grid;
+  gap: 5px;
+}
+
+.ax-catalog-editor-ssh-startup-settings small {
+  color: var(--ax-color-catalog-editor-ssh-startup-settings-small-color);
+}
+
+.ax-catalog-editor-ssh-startup-script-group {
+  @apply grid;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: var(--ax-border-catalog-editor-ssh-startup-script-group-border-top);
+}
+
+.ax-catalog-editor-ssh-startup-script-heading {
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+}
+
+.ax-catalog-editor-ssh-startup-script-heading button {
+  @apply inline-flex;
+  min-height: 30px;
+  @apply items-center;
+  gap: 5px;
+}
+
+.ax-catalog-editor-ssh-startup-script-row {
+  @apply grid;
+  grid-template-columns: 112px minmax(210px, 1fr) minmax(260px, 0.8fr) 32px;
+  align-items: end;
+  gap: 8px;
+}
+
+.ax-catalog-editor-ssh-startup-script-row > button {
+  min-height: 32px;
+}
+
+.ax-catalog-editor-ssh-startup-script-row textarea {
+  min-height: 54px;
+  resize: vertical;
+}
+
+.ax-catalog-editor-ssh-startup-script-options {
+  @apply grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.ax-catalog-editor-ssh-startup-script-options label {
+  @apply min-w-0;
+}
+
+.ax-catalog-editor-ssh-startup-script-options input,
+.ax-catalog-editor-ssh-startup-script-options select {
+  @apply w-full;
+  min-height: 30px;
+}
+
+/* ADR-016/P-07: the SSH editor is an Axterm task dialog, not a reproduction of
+ * another product's full-window settings workspace. Keep protocol switching
+ * and the complete advanced form, but present them in the shared modal shell. */
+.ax-catalog-editor-modal-backdrop:has(.ax-catalog-editor-host-bookmark-modal) {
+  inset: 0;
+  @apply grid;
+  @apply place-items-center;
+  background: var(--ax-color-catalog-editor-modal-backdrop-has-host-bookmark-modal-background);
+  backdrop-filter: blur(4px);
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-host-bookmark-modal {
+  @apply static;
+  inset: auto;
+  width: min(920px, calc(100vw - 40px));
+  max-height: calc(100vh - 48px);
+  @apply overflow-auto;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-sheet);
+  background: var(--ax-color-canvas);
+  box-shadow: var(--ax-shadow-catalog-editor-modal-host-bookmark-modal-box-shadow);
+}
+
+.ax-catalog-editor-host-bookmark-modal > header {
+  @apply sticky;
+  z-index: var(--ax-layer-catalog-editor-host-bookmark-modal-header-z-index);
+  inset: 0 0 auto;
+  height: 52px;
+  padding: 0 18px;
+  border-bottom: 1px solid var(--ax-color-surface-raised);
+  background: color-mix(in srgb, var(--ax-color-canvas) 96%, transparent);
+  backdrop-filter: blur(12px);
+  @apply pointer-events-auto;
+}
+
+.ax-catalog-editor-host-bookmark-modal > header h2 {
+  @apply block;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-heading-large);
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-host-bookmark-modal > header button {
+  @apply static;
+  @apply grid;
+  width: 30px;
+  height: 30px;
+  min-height: 30px;
+  @apply place-items-center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ax-radius-soft);
+  color: var(--ax-color-text-muted);
+  background: transparent;
+  font-size: var(--ax-font-size-title-large);
+}
+
+.ax-catalog-editor-host-bookmark-modal > .ax-catalog-editor-host-protocol-form {
+  @apply static;
+  @apply grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 14px;
+  @apply min-h-0;
+  padding: 18px;
+  @apply overflow-visible;
+}
+
+.ax-catalog-editor-host-bookmark-modal > .ax-catalog-editor-host-protocol-form > * {
+  order: initial !important;
+  flex: initial;
+}
+
+.ax-catalog-editor-host-bookmark-dialog-intro {
+  @apply grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--ax-color-surface-raised);
+  border-radius: var(--ax-radius-card-soft);
+  background: color-mix(in srgb, var(--ax-color-surface-raised) 82%, var(--ax-color-canvas));
+}
+
+.ax-catalog-editor-host-bookmark-dialog-summary {
+  @apply flex;
+  align-items: flex-start;
+  @apply justify-between;
+  gap: 16px;
+}
+
+.ax-catalog-editor-host-bookmark-dialog-summary > div {
+  @apply grid;
+  gap: 4px;
+}
+
+.ax-catalog-editor-host-bookmark-dialog-summary strong {
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-subheading);
+}
+
+.ax-catalog-editor-host-bookmark-dialog-summary p {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-editor-host-bookmark-dialog-summary > button {
+  @apply inline-flex;
+  @apply items-center;
+  gap: 6px;
+  flex: 0 0 auto;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-bookmark-protocols {
+  @apply static;
+  @apply flex;
+  height: auto;
+  @apply flex-wrap;
+  gap: 6px;
+  margin: 0;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-bookmark-protocols button {
+  height: 30px;
+  min-height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  color: var(--ax-color-text-muted);
+  background: var(--ax-color-surface-raised);
+  font-size: var(--ax-font-size-body);
+  font-weight: var(--ax-font-weight-emphasis-soft);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-bookmark-protocols button + button {
+  margin-left: 0;
+  border-left: 1px solid var(--ax-color-border);
+}
+
+.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-bookmark-protocols
+  button.ax-catalog-editor-active {
+  border-color: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+  background: var(--ax-color-primary);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-tabs {
+  @apply flex;
+  @apply items-stretch;
+  height: auto;
+  margin: 0;
+  padding: 0 2px;
+  gap: 18px;
+  @apply overflow-x-auto;
+  border-bottom: 1px solid var(--ax-color-surface-raised);
+  scrollbar-width: thin;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-tabs button {
+  height: 38px;
+  min-height: 38px;
+  padding: 0 2px;
+  color: var(--ax-color-text-muted);
+  background: transparent;
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-form-tabs
+  button.ax-catalog-editor-active {
+  border-bottom-color: var(--ax-color-primary);
+  color: var(--ax-color-primary);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-field,
+.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-protocol-form[data-active-tab]
+  label.ax-catalog-editor-check.ax-catalog-editor-host-form-field {
+  grid-column: auto;
+  grid-template-columns: minmax(0, 1fr);
+  @apply items-stretch;
+  gap: 6px;
+  @apply min-h-0;
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+  @apply text-left;
+}
+
+.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-form-field.ax-catalog-editor-full-field,
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-tabs,
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-modal-actions {
+  grid-column: 1 / -1;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-field-category {
+  grid-template-columns: minmax(0, 1fr) 34px;
+  align-items: end;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-field-category > label {
+  @apply min-w-0;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-field-category > button {
+  @apply grid;
+  width: 34px;
+  min-height: 34px;
+  @apply place-items-center;
+  padding: 0;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-field-port > input,
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-field > input,
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-field > select,
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-field > textarea {
+  @apply w-full;
+  min-height: 34px;
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  color: var(--ax-color-text);
+  background: var(
+    --ax-color-catalog-editor-host-bookmark-modal-host-field-port-input-host-bookma-4dfe15e
+  );
+  font-size: var(--ax-font-size-control);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-field > textarea {
+  height: auto;
+  min-height: 76px;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-field > input:focus,
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-field > select:focus,
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-field > textarea:focus {
+  border-color: var(--ax-color-primary);
+  outline: 1px solid var(--ax-color-primary);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-required-label i {
+  margin-right: 3px;
+  color: var(--ax-color-danger);
+  font-style: normal;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-auth-selector {
+  @apply static;
+  @apply min-h-0;
+  margin: 0;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-auth-selector > div {
+  @apply flex;
+  @apply flex-wrap;
+  gap: 6px;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-auth-selector button {
+  height: 30px;
+  min-height: 30px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  color: var(--ax-color-text-muted);
+  background: var(--ax-color-surface-raised);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-auth-selector button + button {
+  border-left: 1px solid var(--ax-color-border);
+}
+
+.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-auth-selector
+  button.ax-catalog-editor-active {
+  border-color: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+  background: var(--ax-color-primary);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-auth-native-select {
+  @apply absolute;
+  width: 1px;
+  height: 1px;
+  @apply overflow-hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-field-agent > div {
+  @apply grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  @apply items-center;
+  gap: 8px;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-field-agent > div > input {
+  @apply w-full;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-field-mfa {
+  align-content: start;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-field-mfa > button {
+  justify-self: start;
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-switch {
+  @apply relative;
+  @apply block;
+  width: 43px;
+  height: 22px;
+  min-height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ax-radius-sheet);
+  background: var(--ax-color-border);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-switch i {
+  @apply absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--ax-radius-circle);
+  background: var(--ax-color-text);
+  transition: left var(--ax-motion-interaction) var(--ax-motion-easing-ease);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-switch[aria-checked='true'] {
+  background: var(--ax-color-primary);
+}
+
+.ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-switch[aria-checked='true'] i {
+  left: 23px;
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-protocol-form[data-active-tab]
+  label.ax-catalog-editor-check.ax-catalog-editor-host-form-field {
+  display: flex !important;
+  @apply items-center;
+  justify-content: flex-start;
+}
+
+.ax-catalog-editor-modal.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-protocol-form[data-active-tab]
+  label.ax-catalog-editor-check.ax-catalog-editor-host-form-field
+  input[type='checkbox'] {
+  grid-column: auto;
+  justify-self: auto;
+  width: 16px;
+  height: 16px;
+  @apply min-h-0;
+  flex: 0 0 16px;
+}
+
+.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-protocol-form
+  > .ax-catalog-editor-modal-actions {
+  @apply sticky;
+  bottom: -18px;
+  z-index: var(
+    --ax-layer-catalog-editor-host-bookmark-modal-host-protocol-form-modal-actions-z-index
+  );
+  justify-content: flex-end;
+  margin: 4px -18px -18px;
+  padding: 14px 18px 18px;
+  border-top: 1px solid var(--ax-color-surface-raised);
+  background: color-mix(in srgb, var(--ax-color-canvas) 96%, transparent);
+  backdrop-filter: blur(12px);
+}
+
+@media (max-width: 760px) {
+  .ax-catalog-editor-modal.ax-catalog-editor-host-bookmark-modal {
+    width: min(680px, calc(100vw - 20px));
+    max-height: calc(100vh - 20px);
+  }
+
+  .ax-catalog-editor-host-bookmark-modal > .ax-catalog-editor-host-protocol-form {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 14px;
+  }
+
+  .ax-catalog-editor-host-bookmark-dialog-summary {
+    @apply items-stretch;
+    @apply flex-col;
+  }
+
+  .ax-catalog-editor-host-bookmark-dialog-summary > button {
+    align-self: start;
+  }
+
+  .ax-catalog-editor-host-bookmark-modal .ax-catalog-editor-host-form-field,
+  .ax-catalog-editor-host-bookmark-modal
+    .ax-catalog-editor-host-protocol-form[data-active-tab]
+    label.ax-catalog-editor-check.ax-catalog-editor-host-form-field {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ax-catalog-editor-host-bookmark-modal
+    .ax-catalog-editor-host-protocol-form
+    > .ax-catalog-editor-modal-actions {
+    margin: 4px -14px -14px;
+    padding: 12px 14px 14px;
+  }
+}
+.ax-catalog-editor-ssh-overwrite-confirmation {
+  padding: 20px;
+}
+
+.ax-catalog-editor-ssh-overwrite-confirmation p {
+  margin: 0 0 16px;
+  line-height: var(--ax-line-height-relaxed);
+  overflow-wrap: anywhere;
+}
+
+.ax-catalog-editor-modal {
+  padding: 0;
+}
+.ax-catalog-editor-modal > form {
+  padding: 16px;
+}
+.ax-catalog-editor-modal .ax-catalog-editor-danger-text {
+  color: var(--ax-color-danger);
+}
+
+/* Retained form roles are local aliases of the selected Axterm theme. */
+.ax-catalog-editor-modal {
+}
+/* Radix owns portal positioning; the retained backdrop's static child rule no longer applies. */
+.ax-catalog-editor-modal.ax-catalog-editor-host-bookmark-modal {
+  @apply fixed;
+  inset: auto;
+  top: 50%;
+  left: 50%;
+  z-index: var(--ax-layer-catalog-editor-modal-host-bookmark-modal-z-index);
+  transform: translate(-50%, -50%);
+}
+
+.ax-catalog-editor-modal,
+.ax-catalog-editor-modal * {
+  @apply box-border;
+}
+
+.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-form-field
+  > select.ax-catalog-editor-host-auth-native-select {
+  width: 1px;
+  height: 1px;
+  @apply min-h-0;
+  padding: 0;
+  border: 0;
+}
+
+.ax-catalog-editor-modal-backdrop {
+  background: var(--ax-color-task-dialog-scrim);
+  backdrop-filter: blur(4px);
+}
+.ax-catalog-editor-protocol-backdrop {
+  background: color-mix(in srgb, var(--ax-color-canvas) 76%, transparent);
+  backdrop-filter: blur(2px);
+}
+.ax-catalog-editor-modal.ax-catalog-editor-host-bookmark-modal {
+  background: var(--ax-color-task-dialog-surface);
+  border-color: var(--ax-color-task-dialog-border);
+}
+.ax-catalog-editor-host-bookmark-modal > header,
+.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-protocol-form
+  > .ax-catalog-editor-modal-actions {
+  background: var(--ax-color-task-dialog-surface);
+}
+.ax-catalog-editor-host-bookmark-dialog-intro {
+  background: var(--ax-color-task-dialog-surface);
+  border: 0;
+}
+.ax-catalog-editor-modal input[type='checkbox'] {
+  margin: 0;
+}
+
+/* The final frozen global shell rule had precedence over the earlier editor import. */
+.ax-catalog-editor-host-bookmark-modal > header {
+  height: 48px;
+}
+.ax-catalog-editor-host-bookmark-modal
+  .ax-catalog-editor-host-protocol-form
+  label.ax-catalog-editor-check {
+  gap: 5px;
+}

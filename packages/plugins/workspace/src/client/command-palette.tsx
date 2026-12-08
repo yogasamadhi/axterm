@@ -3,9 +3,8 @@ import { Command, X } from 'lucide-react';
 
 import type { WorkspacePaletteItem } from '@axterm/ui/workspace';
 import type { PaletteTranslate } from './palette-locales.ts';
-import styles from './palette.module.css';
 const cx = (...values: string[]) =>
-  values.map((value) => `${value} ${styles[value] ?? ''}`).join(' ');
+  values.map((value) => `${value} ax-workspace-palette-${value}`).join(' ');
 import { paletteResults, MAX_PALETTE_RESULTS, type PaletteUsage } from './palette-model';
 
 export function CommandPalette({

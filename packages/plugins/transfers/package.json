@@ -47,8 +47,8 @@
     "tar": "7.5.22",
     "zod": "4.4.3",
     "@axterm/ui": "workspace:*",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "lucide-react": "1.44.0"
   },
   "peerDependencies": {
@@ -68,7 +68,7 @@
   },
   "devDependencies": {
     "vitest": "5.0.0",
-    "@types/react": "18.3.31",
-    "@types/react-dom": "18.3.7"
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0"
   }
 }

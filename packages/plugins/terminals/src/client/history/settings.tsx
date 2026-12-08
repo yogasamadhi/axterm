@@ -2,11 +2,10 @@ import { useState, useSyncExternalStore } from 'react';
 import type { TranslateNS } from '@axterm/ui';
 import type { ConfigurationClientActions } from '@axterm/plugin-api/configuration';
 import type { TerminalHistoryCommands } from './commands.ts';
-import styles from './history.module.css';
 const cx = (value: string) =>
   value
     .split(/\s+/u)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-terminals-history-${name}`)
     .join(' ');
 export function CommandHistorySettingsPanel({
   configuration,

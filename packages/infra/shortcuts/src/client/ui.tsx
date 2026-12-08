@@ -13,12 +13,12 @@ import { presentBinding } from '@axterm/plugin-api/shortcuts';
 import { Check, Keyboard, Pencil, RotateCcw, Trash2, X } from 'lucide-react';
 import { observeComposition } from './primitives.ts';
 import { dictionaries } from './locales.ts';
-import styles, { cssText } from './shortcuts.module.css';
+import { cssText } from './shortcuts.css';
 
 const cx = (value: string) =>
   value
     .split(/\s+/u)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-shortcuts-${name}`)
     .join(' ');
 const actionOrder = [
   'app.closeCurrentTab',

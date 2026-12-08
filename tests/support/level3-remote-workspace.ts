@@ -35,7 +35,7 @@ export function createRemoteWorkspace(): string {
   write('tsconfig.host.json', {
     extends: './tsconfig.base.json',
     dependencies: { zod: '4.4.3' },
-    peerDependencies: { '@axterm/plugin-api': '0.10.0', '@deepseek-ai/cordis': '~4.1.0' },
+    peerDependencies: { '@axterm/plugin-api': '0.10.0', '@deepseek-ai/cordis': '~4.2.0-alpha.3' },
     files: [],
     references: [{ path: './packages/catalog' }, { path: './packages/remote' }],
   });
@@ -59,7 +59,7 @@ export function createRemoteWorkspace(): string {
       },
     },
     dependencies: { zod: '4.4.3' },
-    peerDependencies: { '@axterm/plugin-api': '0.10.0', '@deepseek-ai/cordis': '~4.1.0' },
+    peerDependencies: { '@axterm/plugin-api': '0.10.0', '@deepseek-ai/cordis': '~4.2.0-alpha.3' },
     files: [
       'lib/typert.host.js',
       'lib/typert.host.d.ts',

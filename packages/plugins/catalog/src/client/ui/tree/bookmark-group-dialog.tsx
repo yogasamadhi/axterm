@@ -1,10 +1,9 @@
 import { Dialog, DialogContent, DialogTitle } from '@axterm/ui/controls';
-import styles from './bookmark-tree.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-bookmark-tree-${name}`)
     .join(' ');
 import { useId, useState, type FormEvent } from 'react';
 import { useI18n } from '../i18n.tsx';

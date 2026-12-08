@@ -1,4 +1,4 @@
-import styles, { cssText } from './recovery.module.css';
+import { cssText } from './recovery.css';
 import type { Context } from '@deepseek-ai/cordis';
 import type { PropsLocale } from '@axterm/ui';
 import type {} from '@axterm/ui/workspace';
@@ -89,10 +89,10 @@ export function installRecoveryUi(ctx: Context, model: DesktopRuntimeModel): voi
                 <DialogDescription>{t('disabled')}</DialogDescription>
                 <p>{t('detail')}</p>
                 <p>{t('clear')}</p>
-                <p className={styles.command}>
+                <p className={'ax-desktop-recovery-command'}>
                   <code data-recovery-home="">{state.baseline.metadata.recoveryHome}</code>
                 </p>
-                <p className={styles.command}>
+                <p className={'ax-desktop-recovery-command'}>
                   <code data-recovery-command="">
                     axterm plugin --profile desktop recovery clear --confirm
                   </code>

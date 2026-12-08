@@ -5,6 +5,7 @@ import { isBuiltin } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import ts from 'typescript';
 import { checkStyleOwnership } from './level3-style-check.mjs';
+import { clientVersionErrors } from './client-platform.mjs';
 import { frameworkNames } from './dsh-framework.mjs';
 import { isSystemCredentialModule } from './architecture-policy.mjs';
 
@@ -30,8 +31,10 @@ const pinnedPiSourceImports = new Set([
   '../../../vendor/pi-auto-review/src/policy.ts',
   '../../../vendor/pi/packages/agent/src/types.ts',
   '../../../vendor/pi/packages/ai/src/types.ts',
+  '../../../vendor/pi/packages/ai/src/lazy-bedrock-provider.ts',
   '../../../vendor/pi/packages/ai/src/providers/all.ts',
   '../../../vendor/pi/packages/ai/src/models.ts',
+  '../../../vendor/pi/packages/ai/src/session-resources.ts',
   '../../../vendor/pi/packages/coding-agent/src/core/provider-composer.ts',
   '../../../vendor/pi/packages/coding-agent/src/core/model-config.ts',
   '../../../vendor/pi/packages/ai/src/api/openai-completions.lazy.ts',
@@ -70,6 +73,8 @@ const bareName = (value) =>
 const aiProviderSdks = new Set([
   'openai',
   '@anthropic-ai/sdk',
+  '@aws-sdk/client-bedrock-runtime',
+  '@aws-sdk/credential-provider-node',
   '@google/genai',
   '@google/generative-ai',
   '@mistralai/mistralai',
@@ -241,12 +246,9 @@ export function inspectLevel3Source(filename, source, manifest, face = 'host') {
     if (
       name === 'radix-ui' ||
       name.startsWith('@radix-ui/') ||
-      name === 'class-variance-authority'
-    ) {
-      if (manifest.name !== '@axterm/ui')
-        errors.push(`Shared UI primitives require the public controls owner: ${name}`);
-    }
-    if (
+      name === 'class-variance-authority' ||
+      name === 'shadcn' ||
+      name === 'shadcn-ui' ||
       name === '@base-ui/react' ||
       name === 'tailwind-merge' ||
       name === 'tailwindcss' ||
@@ -617,6 +619,15 @@ export async function checkLevel3Architecture(root = resolve(import.meta.dirname
   const desktopManifest = JSON.parse(
     await readFile(join(root, 'apps/desktop/package.json'), 'utf8'),
   );
+  const webManifest = ownedPackages.find(({ directory }) => directory === 'apps/web')?.manifest;
+  if (!webManifest) errors.push('Missing Web Client manifest');
+  else
+    errors.push(
+      ...clientVersionErrors(
+        webManifest,
+        ownedPackages.map(({ manifest }) => manifest),
+      ),
+    );
   if (
     desktopManifest.name !== '@axterm/desktop' ||
     desktopManifest.main !== 'lib/shell/main.js' ||
@@ -648,7 +659,7 @@ export async function checkLevel3Architecture(root = resolve(import.meta.dirname
   const hostConfig = JSON.parse(await readFile(join(root, 'tsconfig.host.json'), 'utf8'));
   errors.push(...inspectSourceFirst(hostConfig, sourcePackages));
   errors.push(...inspectClientProgram(root, ownedPackages));
-  checkStyleOwnership(root);
+  await checkStyleOwnership(root);
   if (errors.length) throw new Error(errors.join('\n'));
   return packages.length;
 }

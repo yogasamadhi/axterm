@@ -10,7 +10,9 @@ Windows x64 安装包内置 PowerShell 7.6.9、PSReadLine 和 Oh My Posh 的 `ys
 PSReadLine 命令历史保存到 Axterm 资料目录的 `powershell-history.txt`。
 
 macOS 安装包内置 GNU Bash 5.3.20。应用使用包内 Bash 采集登录环境并运行所有本地终端，安装后即可离线使用。
-交互终端自带 Oh My Bash 的 `axin` 主题、ble.sh 和 Bash/Git 补全。Enter 直接执行，历史建议来自当前会话。
+每次打开本地交互终端，Bash 都会依次加载 `~/.bash_profile` 和 `~/.bashrc`。
+交互终端自带 Oh My Bash 的 `axin` 主题、ble.sh 和 Bash/Git 补全。Enter 直接执行。
+命令历史保存到 Axterm 资料目录的 `bash-interactive/bash-history.txt`，重启后仍可用于行内提示。
 在打包版的内置交互终端输入 `pi`，Pi 1.7 的命令执行随终端使用包内 Bash 或 PowerShell。
 Pi 继续读取原有设置和会话。
 

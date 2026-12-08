@@ -5,9 +5,10 @@ export function retainBootstrapCss(root) {
   const normalize = (value) => value.replaceAll('\\', '/');
   const entries = new Set(
     [
-      'apps/web/src/auth.module.css',
-      'apps/web/src/base.module.css',
-      'packages/infra/ui-theme/lib/bootstrap.module.css',
+      'apps/web/src/auth.css',
+      'apps/web/src/base.css',
+      'apps/web/src/boot-page.css',
+      'packages/infra/ui-theme/lib/bootstrap.css',
     ].map((path) => normalize(resolve(root, path))),
   );
   return {

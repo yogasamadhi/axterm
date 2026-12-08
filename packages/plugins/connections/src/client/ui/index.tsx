@@ -8,7 +8,7 @@ import type { ConnectionsModel } from '../index.ts';
 import { InteractionResponses } from './response-owner.ts';
 import { ConnectionInteractions } from './interactions.tsx';
 import { dictionaries } from './locales.ts';
-import { cssText } from './ui.module.css';
+import { cssText } from './ui.css';
 /** Connections owns this contribution; Workspace is the only renderer root. */
 export function installConnectionUi(ctx: Context, model: ConnectionsModel): void {
   installConnectionTools(ctx, model);

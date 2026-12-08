@@ -42,6 +42,8 @@ import { installSshForwardingWire } from '../fixtures/ssh-forwarding-wire.ts';
 import { installTunnelFrameFixture } from '../support/level3-tunnel-frame.ts';
 import { createServer as createTcpServer, createConnection, type Socket } from 'node:net';
 import { createHash } from 'node:crypto';
+import { missingPackagedComponents } from '../../scripts/commercialization/generate-component-index.mjs';
+import { mismatchedPackagedLicenseTexts } from '../../scripts/commercialization/generate-license-texts.mjs';
 
 it('rejects unsafe staging targets, a shared native-store link and an unprepared package before executing builds', async () => {
   const root = await mkdtemp(join(tmpdir(), 'axterm-l3-package-admission-'));
@@ -108,7 +110,7 @@ it('rejects unsafe staging targets, a shared native-store link and an unprepared
 });
 
 it('stages the complete new runtime dependency closure without checkout links or old product packages', async () => {
-  const directory = await mkdtemp(join(tmpdir(), 'axterm-l3-closure-test-'));
+  const directory = await realpath(await mkdtemp(join(tmpdir(), 'axterm-l3-closure-test-')));
   try {
     const result = await stageLevel3Desktop(directory);
     expect(result.inventory.packages.length).toBeGreaterThan(40);
@@ -128,6 +130,14 @@ it('stages the complete new runtime dependency closure without checkout links or
       true,
     );
     expect(result.inventory.packages.some((entry) => entry.name === 'openai')).toBe(false);
+    const componentIndex = JSON.parse(
+      await readFile(join(directory, 'THIRD_PARTY_COMPONENTS.json'), 'utf8'),
+    );
+    const licenseTexts = JSON.parse(
+      await readFile(join(directory, 'THIRD_PARTY_LICENSE_TEXTS.json'), 'utf8'),
+    );
+    expect(missingPackagedComponents(componentIndex, piProof.components)).toEqual([]);
+    expect(mismatchedPackagedLicenseTexts(licenseTexts, piProof.components)).toEqual([]);
     for (const component of piProof.components)
       for (const notice of component.licenseFiles)
         expect(

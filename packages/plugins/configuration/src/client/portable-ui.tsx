@@ -1,19 +1,16 @@
 import { CheckCircle2, Download, FileJson2, LoaderCircle, Upload, X } from 'lucide-react';
-import presentationStyles, {
-  cssText as portablePresentationCss,
-} from './portable-presentation.module.css';
+import { cssText as portablePresentationCss } from './portable-presentation.css';
 export { portablePresentationCss };
 const cx = (names: string) =>
   names
     .split(/\s+/u)
-    .map((name) => name + ' ' + (presentationStyles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-configuration-portable-presentation-${name}`)
     .join(' ');
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import type { Context } from '@deepseek-ai/cordis';
 import type { PropsLocale } from '@axterm/ui';
 import { Button, Input } from '@axterm/ui/controls';
 import type { ConfigurationPortableModel } from './portable.ts';
-import styles from './ui.module.css';
 export function ConfigurationPortablePanel({
   ctx,
   model,
@@ -35,7 +32,7 @@ export function ConfigurationPortablePanel({
   >();
   const [unconfirmed, setUnconfirmed] = useState<{ commandId: string; previewId: string }>();
   const active = useRef(false);
-  const commitIntent = useRef<{ commandId: string; previewId: string; generation: string }>();
+  const commitIntent = useRef<{ commandId: string; previewId: string; generation: string }>(undefined);
   const alive = useRef(true);
   const lifetime = useRef(new AbortController());
   useEffect(() => {
@@ -158,7 +155,7 @@ export function ConfigurationPortablePanel({
     >
       <Input
         ref={upload}
-        className={styles.fileInput}
+        className={'ax-configuration-fileInput'}
         type="file"
         accept="application/json,.json"
         hidden

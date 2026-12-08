@@ -160,7 +160,7 @@ export function FilesPanel({
     dropFailure,
     select: selectLocalDirectory,
   } = useLocalDirectoryGrant(owner);
-  const selectedDirectory = useRef<string>();
+  const selectedDirectory = useRef<string>(undefined);
 
   const localFilePanelMountedRef = useRef(true);
   const defaultLocalGrantRequestedRef = useRef(false);

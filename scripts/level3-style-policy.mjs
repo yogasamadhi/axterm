@@ -89,11 +89,7 @@ export function visualKind(property, value) {
 function inspectValue(value, property, definitions, errors) {
   const kind = visualKind(property, value);
   mapCssVariables(value, (name, fallback) => {
-    if (
-      !name.startsWith('--ax-') &&
-      !['--radix-select-trigger-width', '--radix-select-content-available-height'].includes(name)
-    )
-      errors.push(`Legacy or unowned variable: ${name}`);
+    if (!name.startsWith('--ax-')) errors.push(`Legacy or unowned variable: ${name}`);
     if (name.startsWith('--ax-') && !definitions.has(name))
       errors.push(`Undefined owned variable: ${name}`);
     const gradientGeometry =
@@ -141,12 +137,22 @@ export function inspectStyleSource(path, source, definitions = new Set()) {
     return [`${path}: Invalid CSS syntax`];
   }
   const owner = path.startsWith(themeDirectory);
-  if (!path.endsWith('.module.css')) errors.push('Client styles must use CSS Modules');
+  if (path.endsWith('.module.css')) errors.push('Client styles must use Tailwind CSS');
   root.walkRules((rule) => {
+    if (/:(?:global|local)\(/u.test(rule.selector))
+      errors.push('CSS Modules selectors are forbidden');
     if (!owner && /\[data-(?:ax-)?theme(?:=|\]|\s)/u.test(rule.selector))
       errors.push('Theme selection belongs to the theme component');
   });
   root.walkAtRules((rule) => {
+    if (
+      rule.name === 'reference' &&
+      (path.startsWith('apps/web/src/') || path === themeDirectory + 'bootstrap.css') &&
+      /^(['"])tailwindcss\1$/u.test(rule.params)
+    )
+      return;
+    if (['plugin', 'config', 'source', 'reference', 'import', 'theme'].includes(rule.name))
+      errors.push(`Unapproved stylesheet directive @${rule.name}`);
     if (!owner && rule.name === 'media' && /prefers-color-scheme/u.test(rule.params))
       errors.push('Theme selection belongs to the theme component');
   });
@@ -164,7 +170,10 @@ export function inspectStyleSource(path, source, definitions = new Set()) {
 }
 export function inspectInlineStyle(path, source, definitions = new Set()) {
   const errors = [];
-  const tree = ts.createSourceFile(path, source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
+  const tree =
+    typeof source === 'string'
+      ? ts.createSourceFile(path, source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX)
+      : source;
   function initializer(name, use) {
     for (let scope = use.parent; scope; scope = scope.parent) {
       if (!ts.isBlock(scope) && !ts.isSourceFile(scope)) continue;

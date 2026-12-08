@@ -3,12 +3,11 @@ import { LoaderCircle } from 'lucide-react';
 import type { Host, ConnectionClientActions } from '@axterm/plugin-api/connections';
 import { createProxyTestRequest, type ProxyMode, type ProxyDraft } from './proxy-model.ts';
 import { useI18n } from '../i18n.tsx';
-import styles from './editor.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-editor-${name}`)
     .join(' ');
 export function HostProxyFields({
   actions,

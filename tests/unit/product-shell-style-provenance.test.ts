@@ -5,10 +5,10 @@ import { describe, expect, it } from 'vitest';
 import { checkStyleOwnership } from '../../scripts/level3-style-check.mjs';
 import { ownedStyleDeclarations } from '../support/owned-product-styles';
 const theme = 'packages/infra/ui-theme/src/client';
-const editor = 'packages/plugins/catalog/src/client/ui/editor/editor.module.css';
+const editor = 'packages/plugins/catalog/src/client/ui/editor/editor.css';
 describe('Axterm product-shell style provenance', () => {
   it('uses only Axterm-named shell entry points without historical-reference copy', async () => {
-    for (const file of ['tokens.module.css', 'semantic-roles.module.css']) {
+    for (const file of ['tokens.css', 'semantic-roles.css']) {
       const source = await readFile(resolve(theme, file), 'utf8');
       expect(source).not.toMatch(/\b(?:legacy-prototype|parity|upstream)\b/iu);
     }
@@ -17,23 +17,29 @@ describe('Axterm product-shell style provenance', () => {
   });
   it('uses the mint product accent and excludes the retired blue product marks', async () => {
     const workspace = await ownedStyleDeclarations(
-      'packages/plugins/workspace/src/client/workspace.module.css',
-      /^\.tab-number$/u,
+      'packages/plugins/workspace/src/client/workspace.css',
+      /^\.ax-workspace-tab-number$/u,
     );
     expect(
       workspace.some(
         (rule) => rule.get('background') === '#2fc7a1' && rule.get('color') === '#06201b',
       ),
     ).toBe(true);
-    const host = await ownedStyleDeclarations(editor, /^\.modal\.host-bookmark-modal$/u),
-      protocol = await ownedStyleDeclarations(editor, /^\.modal\.protocol-bookmark-modal$/u),
+    const host = await ownedStyleDeclarations(
+        editor,
+        /^\.ax-catalog-editor-modal\.ax-catalog-editor-host-bookmark-modal$/u,
+      ),
+      protocol = await ownedStyleDeclarations(
+        editor,
+        /^\.ax-catalog-editor-modal\.ax-catalog-editor-protocol-bookmark-modal$/u,
+      ),
       actions = await ownedStyleDeclarations(
         editor,
-        /^\.protocol-bookmark-form > \.modal-actions$/u,
+        /^\.ax-catalog-editor-protocol-bookmark-form > \.ax-catalog-editor-modal-actions$/u,
       ),
       profiles = await ownedStyleDeclarations(
-        'packages/plugins/catalog/src/client/ui/profiles/profiles.module.css',
-        /\.connection-profile-basics input:focus$/u,
+        'packages/plugins/catalog/src/client/ui/profiles/profiles.css',
+        /\.ax-catalog-profiles-connection-profile-basics input:focus$/u,
       );
     expect(
       host.some(
@@ -81,7 +87,7 @@ describe('Axterm product-shell style provenance', () => {
   });
   it('keeps saturated blue out of product CSS and renderer utility classes', async () => {
     // ADR-173 replaces literal/utility styles with owned theme roles; the gate rejects every private color literal.
-    expect(checkStyleOwnership().styles).toBeGreaterThan(0);
+    expect((await checkStyleOwnership()).styles).toBeGreaterThan(0);
     const paths = globSync('packages/{api,infra,plugins}/*/src/client/**/*.{tsx,css}');
     expect(paths.length).toBeGreaterThan(0);
     for (const path of paths)

@@ -3,6 +3,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import postcss from 'postcss';
 import ts from 'typescript';
+import { compileClientStyle } from './client-css.mjs';
 import {
   inspectStyleSource,
   inspectInlineStyle,
@@ -11,9 +12,8 @@ import {
 } from './level3-style-policy.mjs';
 
 /** Domain/layout producers declare geometry; they do not acquire theme palette ownership. */
-export function inlineGeometryDefinitions(path, source) {
+function inlineGeometryDefinitions(tree) {
   const names = new Set();
-  const tree = ts.createSourceFile(path, source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
   function walk(node) {
     if (
       ts.isCallExpression(node) &&
@@ -35,7 +35,7 @@ export function inlineGeometryDefinitions(path, source) {
   walk(tree);
   return names;
 }
-export function checkStyleOwnership(root = resolve(import.meta.dirname, '..')) {
+export async function checkStyleOwnership(root = resolve(import.meta.dirname, '..')) {
   const styles = globSync(
     ['packages/{api,infra,plugins}/**/src/**/*.css', 'apps/web/src/**/*.css'],
     { cwd: root },
@@ -48,21 +48,47 @@ export function checkStyleOwnership(root = resolve(import.meta.dirname, '..')) {
   ).sort();
   const definitions = new Set();
   const errors = [];
+  const { devDependencies = {} } = JSON.parse(readFileSync(resolve(root, 'package.json'), 'utf8'));
+  const tailwind = devDependencies.tailwindcss;
+  if (
+    !/^4\.\d+\.\d+$/u.test(tailwind ?? '') ||
+    ['@tailwindcss/node', '@tailwindcss/vite'].some((name) => devDependencies[name] !== tailwind)
+  )
+    errors.push(
+      'The browser shell and Client style compiler must pin the same Tailwind CSS 4 version',
+    );
   for (const path of styles)
     postcss.parse(readFileSync(resolve(root, path), 'utf8'), { from: path }).walkDecls((decl) => {
       if (decl.prop.startsWith('--ax-')) definitions.add(decl.prop);
     });
-  for (const path of sources)
-    for (const name of inlineGeometryDefinitions(path, readFileSync(resolve(root, path), 'utf8')))
-      definitions.add(name);
-  for (const path of styles)
-    errors.push(
-      ...inspectStyleSource(path, readFileSync(resolve(root, path), 'utf8'), definitions),
-    );
-  for (const path of sources)
-    errors.push(
-      ...inspectInlineStyle(path, readFileSync(resolve(root, path), 'utf8'), definitions),
-    );
+  const trees = sources.map((path) =>
+    ts.createSourceFile(
+      path,
+      readFileSync(resolve(root, path), 'utf8'),
+      ts.ScriptTarget.Latest,
+      true,
+      ts.ScriptKind.TSX,
+    ),
+  );
+  for (const tree of trees)
+    for (const name of inlineGeometryDefinitions(tree)) definitions.add(name);
+  const styleErrors = await Promise.all(
+    styles.map(async (path) => {
+      const file = resolve(root, path);
+      const source = readFileSync(file, 'utf8');
+      const violations = inspectStyleSource(path, source, definitions);
+      if (/@apply\b/u.test(source)) {
+        const compiled = await compileClientStyle(
+          source.replace(/^@reference ['"]tailwindcss['"];\s*/u, ''),
+          file,
+        );
+        violations.push(...inspectStyleSource(path, compiled, definitions));
+      }
+      return violations;
+    }),
+  );
+  errors.push(...styleErrors.flat());
+  for (const tree of trees) errors.push(...inspectInlineStyle(tree.fileName, tree, definitions));
   // Theme roles may depend on each other, but never on missing or legacy palette entries.
   for (const path of styles.filter((path) => path.startsWith(themeDirectory))) {
     postcss.parse(readFileSync(resolve(root, path), 'utf8')).walkDecls((decl) => {
@@ -77,8 +103,8 @@ export function checkStyleOwnership(root = resolve(import.meta.dirname, '..')) {
   return { styles: styles.length, sourceFiles: sources.length, definitions: definitions.size };
 }
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const result = checkStyleOwnership();
+  const result = await checkStyleOwnership();
   console.info(
-    `Theme ownership passed: ${result.styles} CSS Modules and ${result.sourceFiles} sources.`,
+    `Theme ownership passed: ${result.styles} Tailwind stylesheets and ${result.sourceFiles} sources.`,
   );
 }

@@ -36,14 +36,14 @@ export interface RegionRect {
 
 /**
  * The attribute a chrome row puts on the element that owns its window drag.
- * ui-web `base.module.css` turns the mark into the one darwin drag rule, so the row's
+ * ui-web `base.css` turns the mark into the one darwin drag rule, so the row's
  * own box is the window's draggable geometry.
  */
 export const DRAG_MARK = 'data-window-drag';
 
 /**
  * The attribute the shell sets for one frame to make Electron recollect the
- * window's drag rects (electron#32341). While it is set, ui-web `base.module.css`
+ * window's drag rects (electron#32341). While it is set, ui-web `base.css`
  * subtracts the marked box; the row marks inside it still declare drag and win in
  * document order, so the mark's only effect is that app-region values changed.
  */
@@ -51,7 +51,7 @@ export const RECALL_MARK = 'data-window-drag-recall';
 
 /**
  * The interactive-element selector that subtracts a control from any drag row it
- * overlaps. ui-web `base.module.css` declares it for the darwin platform; this constant
+ * overlaps. ui-web `base.css` declares it for the darwin platform; this constant
  * is the single source both that sheet and its contract spec compare against, so
  * the two cannot drift.
  */

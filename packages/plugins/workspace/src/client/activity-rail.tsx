@@ -6,9 +6,8 @@ import type { WorkspaceSnapshot, WorkspaceUi } from '@axterm/ui/workspace';
 import { Tooltip, TooltipProvider, TooltipTrigger, TooltipContent } from '@axterm/ui/controls';
 import { orderedActivityRailItems } from './rail-policy.ts';
 import dictionaries from './rail-locales.json' with { type: 'json' };
-import styles from './workspace.module.css';
 const cls = (...names: string[]) =>
-  names.map((name) => name + ' ' + (styles[name] ?? '')).join(' ');
+  names.map((name) => name + ' ' + `ax-workspace-${name}`).join(' ');
 const icons = { newBookmark: BookmarkPlus, bookmarks: BookOpen, setting: Settings };
 export function ActivityRail({
   ctx,

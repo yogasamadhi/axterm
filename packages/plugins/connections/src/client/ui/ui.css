@@ -1,0 +1,415 @@
+.ax-connections-modal {
+}
+.ax-connections-modal button {
+  @apply inline-flex;
+  @apply items-center;
+  @apply justify-center;
+  gap: 6px;
+  min-height: 30px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-surface-raised);
+  padding: 6px 10px;
+  font-size: var(--ax-font-size-control);
+  color: var(--ax-color-text);
+}
+:where(.ax-connections-modal) button:hover {
+  background: var(--ax-color-surface-muted);
+}
+.ax-connections-modal :is(button, input):focus-visible {
+  outline: 1px solid var(--ax-color-primary);
+  outline-offset: 1px;
+}
+.ax-connections-modal input[type='checkbox'] {
+  accent-color: var(--ax-color-primary);
+}
+.ax-connections-modal {
+  @apply box-border;
+}
+.ax-connections-modal * {
+  @apply box-border;
+}
+.ax-connections-modal label {
+  @apply flex;
+  @apply flex-col;
+  gap: 6px;
+}
+.ax-connections-modal input {
+  @apply min-w-0;
+  @apply w-full;
+  padding: 8px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+  font: inherit;
+}
+.ax-connections-modal button {
+  font: inherit;
+  @apply cursor-pointer;
+}
+button.ax-connections-primary {
+  border-color: var(--ax-color-connections-ui-button-primary-border-color);
+  background: var(--ax-color-connections-ui-button-primary-background);
+  color: var(--ax-color-connections-ui-button-primary-color);
+}
+button.ax-connections-primary:hover {
+  background: var(--ax-color-connections-ui-button-primary-hover-background);
+}
+button.ax-connections-danger {
+  border-color: var(--ax-color-action-danger-border);
+  background: var(--ax-color-action-danger);
+  color: var(--ax-color-on-action-danger);
+}
+.ax-connections-modal {
+  width: min(580px, calc(100vw - 40px));
+  max-height: calc(100vh - 60px);
+  @apply overflow-auto;
+  border: var(--ax-border-connections-ui-modal-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-connections-ui-modal-background);
+  box-shadow: var(--ax-shadow-connections-ui-modal-box-shadow);
+}
+.ax-connections-modal > header {
+  height: 43px;
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  padding: 0 15px;
+  border-bottom: var(--ax-border-connections-ui-modal-header-border-bottom);
+}
+.ax-connections-modal > header h2 {
+  margin: 0;
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-emphasis);
+}
+.ax-connections-modal > header button {
+  border: 0;
+  background: transparent;
+  font-size: var(--ax-font-size-title-large);
+  color: var(--ax-color-connections-ui-modal-header-button-color);
+}
+.ax-connections-modal > form {
+  padding: 16px;
+}
+.ax-connections-form-grid label:has(textarea),
+.ax-connections-form-grid .ax-connections-full-field,
+.ax-connections-form-grid .ax-connections-modal-actions {
+  grid-column: 1 / -1;
+}
+.ax-connections-connection-options .ax-connections-check {
+  align-self: end;
+  min-height: 30px;
+}
+.ax-connections-stack {
+  @apply grid;
+  gap: 12px;
+}
+.ax-connections-check {
+  @apply flex;
+  @apply items-center;
+  grid-template: none;
+  gap: 7px;
+}
+.ax-connections-check input {
+  width: auto;
+}
+.ax-connections-modal-actions {
+  @apply flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 5px;
+}
+.ax-connections-form-error {
+  margin: -4px 0 0;
+  color: var(--ax-color-connections-ui-form-error-color);
+  font-size: var(--ax-font-size-body);
+}
+.ax-connections-danger-text {
+  @apply whitespace-pre-wrap;
+  color: var(--ax-color-connections-ui-danger-text-color);
+  background: var(--ax-color-connections-ui-danger-text-background);
+  padding: 10px;
+  border-radius: var(--ax-radius-field);
+}
+.ax-connections-ai-chat-delete-confirm .ax-connections-danger {
+  border-color: var(--ax-color-connections-ui-ai-chat-delete-confirm-danger-border-color);
+  color: var(--ax-color-connections-ui-ai-chat-delete-confirm-danger-color);
+}
+
+button.ax-connections-primary {
+  border-color: var(--ax-color-action-success-border);
+  background: var(--ax-color-action-success);
+  color: var(--ax-color-on-action-success);
+  transition: border-color var(--ax-motion-interaction) var(--ax-motion-easing-ease);
+}
+
+button.ax-connections-primary:hover {
+  border-color: var(--ax-color-connections-ui-button-primary-hover-border-color);
+  background: var(--ax-color-action-success-hover);
+}
+
+button:disabled,
+button.ax-connections-primary:disabled {
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text-muted);
+}
+
+.ax-connections-file-permission-editor .ax-connections-hint,
+.ax-connections-file-permission-editor .ax-connections-danger-text {
+  margin: 9px 0 0;
+}
+
+.ax-connections-modal {
+  border-color: var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-sheet);
+  background: var(--ax-color-connections-ui-modal-background);
+  box-shadow: var(--ax-shadow-connections-ui-modal-box-shadow);
+}
+
+.ax-connections-modal > header {
+  height: 48px;
+  padding: 0 17px;
+  border-color: var(--ax-color-border);
+}
+
+.ax-connections-modal > header h2 {
+  font-size: var(--ax-font-size-heading);
+}
+
+.ax-connections-modal > form {
+  padding: 18px;
+}
+
+@media (max-width: 820px) {
+  .ax-connections-host-manager-toolbar > .ax-connections-primary {
+    order: -1;
+  }
+}
+
+.ax-connections-no-session-actions button.ax-connections-primary {
+  border-color: var(--ax-color-surface-muted);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+}
+
+.ax-connections-settings-item-terminal
+  .ax-connections-terminal-profile-settings
+  > form
+  > .ax-connections-modal-actions {
+  order: 30;
+}
+
+.ax-connections-settings-privacy-panel .ax-connections-check {
+  min-height: 28px;
+}
+
+@media (max-width: 760px) {
+}
+
+.ax-connections-modal {
+  z-index: var(--ax-layer-connections-ui-modal-z-index);
+  max-width: calc(100vw - 32px);
+  max-height: calc(100dvh - 32px);
+  @apply overflow-auto;
+}
+.ax-connections-modal .ax-connections-check {
+  @apply flex;
+  @apply flex-row;
+  align-items: flex-start;
+}
+.ax-connections-modal .ax-connections-check input {
+  width: auto;
+  flex: none;
+  margin-top: 3px;
+}
+.ax-connections-modal button:disabled {
+  @apply cursor-default;
+  opacity: var(--ax-opacity-connections-ui-modal-button-disabled-opacity);
+}
+
+.ax-connections-modal.ax-connections-interaction-modal {
+  width: min(660px, calc(100vw - 32px));
+  @apply overflow-auto;
+}
+
+.ax-connections-modal.ax-connections-interaction-modal > header {
+  min-height: 52px;
+  height: auto;
+  background: color-mix(in srgb, var(--ax-color-primary) 5%, var(--ax-color-canvas));
+}
+
+.ax-connections-modal.ax-connections-host-key-interaction-modal.ax-connections-unknown {
+  border-color: color-mix(in srgb, var(--ax-color-warning) 52%, var(--ax-color-surface-muted));
+}
+
+.ax-connections-modal.ax-connections-host-key-interaction-modal.ax-connections-changed {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 68%, var(--ax-color-surface-muted));
+  box-shadow: var(--ax-shadow-connections-ui-modal-host-key-interaction-modal-changed-box-shadow);
+}
+
+.ax-connections-modal.ax-connections-host-key-interaction-modal.ax-connections-unknown > header {
+  border-color: color-mix(in srgb, var(--ax-color-warning) 26%, var(--ax-color-border));
+  background: color-mix(in srgb, var(--ax-color-warning) 7%, var(--ax-color-canvas));
+}
+
+.ax-connections-modal.ax-connections-host-key-interaction-modal.ax-connections-changed > header {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 34%, var(--ax-color-border));
+  background: color-mix(in srgb, var(--ax-color-danger) 9%, var(--ax-color-canvas));
+}
+
+.ax-connections-modal.ax-connections-interaction-modal > form {
+  gap: 16px;
+  padding: 20px;
+}
+
+.ax-connections-host-key-interaction-detail,
+.ax-connections-keyboard-interaction-detail {
+  @apply grid;
+  gap: 14px;
+}
+
+.ax-connections-host-key-interaction-summary {
+  @apply grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  @apply items-center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--ax-color-warning) 34%, var(--ax-color-border));
+  border-radius: var(--ax-radius-card-soft);
+  color: var(--ax-color-warning);
+  background: color-mix(in srgb, var(--ax-color-warning) 8%, var(--ax-color-canvas));
+}
+
+.ax-connections-host-key-interaction-modal.ax-connections-changed
+  .ax-connections-host-key-interaction-summary {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 46%, var(--ax-color-border));
+  color: var(--ax-color-danger);
+  background: color-mix(in srgb, var(--ax-color-danger) 10%, var(--ax-color-canvas));
+}
+
+.ax-connections-host-key-interaction-summary strong {
+  color: var(--ax-color-text-strong);
+  font-size: var(--ax-font-size-control);
+  line-height: var(--ax-line-height-code-compact);
+}
+
+.ax-connections-host-key-interaction-summary span {
+  padding: 3px 7px;
+  border: 1px solid currentColor;
+  border-radius: var(--ax-radius-pill);
+  font-size: var(--ax-font-size-caption);
+  font-weight: var(--ax-font-weight-bold);
+  letter-spacing: var(--ax-letter-spacing-caption);
+  text-transform: uppercase;
+}
+
+.ax-connections-host-key-interaction-detail dl {
+  @apply grid;
+  gap: 1px;
+  margin: 0;
+  @apply overflow-hidden;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-border);
+}
+
+.ax-connections-host-key-interaction-detail dl > div {
+  @apply grid;
+  grid-template-columns: minmax(120px, 0.34fr) minmax(0, 1fr);
+  @apply items-center;
+  gap: 14px;
+  padding: 10px 12px;
+  background: color-mix(in srgb, var(--ax-color-canvas) 94%, var(--ax-color-primary));
+}
+
+.ax-connections-host-key-interaction-detail dt {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-connections-host-key-interaction-detail dd {
+  @apply min-w-0;
+  margin: 0;
+}
+
+.ax-connections-host-key-interaction-detail code,
+.ax-connections-keyboard-interaction-detail > code {
+  @apply block;
+  @apply max-w-full;
+  overflow-wrap: anywhere;
+  color: var(--ax-color-text-strong);
+  font-size: var(--ax-font-size-body);
+  user-select: text;
+}
+
+.ax-connections-host-key-interaction-detail > p,
+.ax-connections-keyboard-interaction-detail > p {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+  line-height: var(--ax-line-height-relaxed);
+}
+
+.ax-connections-host-key-interaction-modal.ax-connections-changed
+  .ax-connections-host-key-interaction-detail
+  > p {
+  color: color-mix(in srgb, var(--ax-color-danger) 76%, var(--ax-color-text));
+}
+
+.ax-connections-host-key-interaction-modal .ax-connections-check {
+  align-items: flex-start;
+  padding: 11px 12px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card);
+  background: color-mix(in srgb, var(--ax-color-primary) 4%, var(--ax-color-canvas));
+  line-height: var(--ax-line-height-reading);
+}
+
+.ax-connections-host-key-interaction-modal.ax-connections-changed .ax-connections-check {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 30%, var(--ax-color-border));
+  background: color-mix(in srgb, var(--ax-color-danger) 5%, var(--ax-color-canvas));
+}
+
+.ax-connections-host-key-confirmation-error {
+  margin: -8px 0 0;
+  color: var(--ax-color-danger);
+  font-size: var(--ax-font-size-body);
+  line-height: var(--ax-line-height-reading);
+}
+
+.ax-connections-keyboard-interaction-detail {
+  padding: 12px 14px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: color-mix(in srgb, var(--ax-color-primary) 4%, var(--ax-color-canvas));
+}
+
+@media (max-width: 520px) {
+  .ax-connections-host-key-interaction-summary {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .ax-connections-host-key-interaction-summary span {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .ax-connections-host-key-interaction-detail dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+}
+
+.ax-connections-modal {
+  padding: 0;
+  gap: 0;
+  color: var(--ax-color-text);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ax-connections-modal * {
+    transition: none;
+    animation: none;
+  }
+}

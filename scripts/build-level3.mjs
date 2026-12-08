@@ -221,8 +221,8 @@ for (const packagePath of packages) {
   });
   if (name === 'ui-theme')
     await copyFile(
-      join(directory, 'src/client/bootstrap.module.css'),
-      join(directory, 'lib/bootstrap.module.css'),
+      join(directory, 'src/client/bootstrap.css'),
+      join(directory, 'lib/bootstrap.css'),
     );
 }
 console.info(`Built ${packages.length} strict application-owned SDK/infrastructure packages.`);

@@ -1,0 +1,659 @@
+.ax-catalog-profiles-connection-profile-panel {
+  @apply grid;
+  gap: 14px;
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card);
+  background: var(--ax-color-catalog-profiles-connection-profile-panel-background);
+}
+
+.ax-catalog-profiles-connection-profile-heading {
+  @apply flex;
+  align-items: flex-start;
+  @apply justify-between;
+  gap: 16px;
+}
+
+.ax-catalog-profiles-connection-profile-heading span {
+  color: var(--ax-color-primary);
+  font-size: var(--ax-font-size-small);
+  font-weight: var(--ax-font-weight-bold);
+  letter-spacing: var(--ax-letter-spacing-brand);
+}
+
+.ax-catalog-profiles-connection-profile-heading h1,
+.ax-catalog-profiles-connection-profile-heading p {
+  margin: 3px 0 0;
+}
+
+.ax-catalog-profiles-connection-profile-heading h1 {
+  font-size: var(--ax-font-size-heading-relative);
+}
+
+.ax-catalog-profiles-connection-profile-heading p,
+.ax-catalog-profiles-connection-profile-message,
+.ax-catalog-profiles-connection-profile-empty {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+}
+
+.ax-catalog-profiles-connection-profile-layout {
+  @apply grid;
+  grid-template-columns: minmax(180px, 0.34fr) minmax(360px, 1fr);
+  min-height: 410px;
+  @apply overflow-hidden;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-canvas);
+}
+
+.ax-catalog-profiles-connection-profile-list {
+  @apply flex;
+  @apply flex-col;
+  gap: 4px;
+  padding: 8px;
+  border-right: 1px solid var(--ax-color-border);
+  background: var(--ax-color-catalog-profiles-connection-profile-list-background);
+}
+
+.ax-catalog-profiles-connection-profile-search {
+  @apply grid;
+  grid-template-columns: minmax(0, 1fr) 31px;
+  @apply items-center;
+  height: 33px;
+  margin-bottom: 8px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-tiny);
+  color: var(--ax-color-text-muted);
+}
+
+.ax-catalog-profiles-connection-profile-transport {
+  @apply hidden;
+}
+
+.ax-catalog-profiles-connection-profile-search input {
+  @apply w-full;
+  height: 31px;
+  padding: 0 10px;
+  border: 0;
+  background: transparent;
+}
+
+.ax-catalog-profiles-connection-profile-search svg {
+  justify-self: center;
+}
+
+.ax-catalog-profiles-connection-profile-list > button {
+  @apply grid;
+  grid-template-columns: auto 1fr auto;
+  @apply items-center;
+  gap: 9px;
+  padding: 10px;
+  border-color: transparent;
+  @apply text-left;
+}
+
+.ax-catalog-profiles-connection-profile-list > button.ax-catalog-profiles-connection-profile-new {
+  grid-template-columns: 16px minmax(0, 1fr);
+}
+
+.ax-catalog-profiles-connection-profile-list > button.ax-catalog-profiles-active {
+  border-color: color-mix(in srgb, var(--ax-color-primary) 65%, transparent);
+  background: color-mix(in srgb, var(--ax-color-primary) 14%, var(--ax-color-canvas));
+}
+
+.ax-catalog-profiles-connection-profile-list span {
+  @apply grid;
+  @apply min-w-0;
+}
+
+.ax-catalog-profiles-connection-profile-list strong,
+.ax-catalog-profiles-connection-profile-list small {
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-profiles-connection-profile-list small {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-profiles-connection-profile-empty {
+  margin: auto 8px;
+  @apply text-center;
+}
+
+.ax-catalog-profiles-connection-profile-editor {
+  @apply flex;
+  @apply min-w-0;
+  @apply flex-col;
+  padding: 16px;
+}
+
+.ax-catalog-profiles-connection-profile-default {
+  @apply relative;
+  @apply grid;
+  width: max-content;
+  gap: 13px;
+}
+
+.ax-catalog-profiles-connection-profile-default > span {
+  @apply flex;
+  @apply items-center;
+  gap: 6px;
+}
+
+.ax-catalog-profiles-connection-profile-default > span span {
+  @apply inline-grid;
+  width: 14px;
+  height: 14px;
+  @apply place-items-center;
+  border: 1px solid currentColor;
+  border-radius: var(--ax-radius-circle);
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+}
+
+.ax-catalog-profiles-connection-profile-default input {
+  @apply absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.ax-catalog-profiles-connection-profile-default i {
+  @apply relative;
+  @apply block;
+  width: 44px;
+  height: 22px;
+  border-radius: var(--ax-radius-sheet);
+  background: var(--ax-color-catalog-profiles-connection-profile-default-i-background);
+}
+
+.ax-catalog-profiles-connection-profile-default i::after {
+  @apply absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--ax-radius-circle);
+  background: var(--ax-color-catalog-profiles-connection-profile-default-i-after-background);
+  content: '';
+  transition: transform var(--ax-motion-interaction) var(--ax-motion-easing-ease);
+}
+
+.ax-catalog-profiles-connection-profile-default input:checked + i {
+  background: var(--ax-color-primary);
+}
+
+.ax-catalog-profiles-connection-profile-default input:checked + i::after {
+  transform: translateX(22px);
+}
+
+.ax-catalog-profiles-connection-profile-default input:focus-visible + i {
+  outline: 2px solid var(--ax-color-primary);
+  outline-offset: 2px;
+}
+
+.ax-catalog-profiles-connection-profile-basics {
+  @apply grid;
+  grid-template-columns: minmax(200px, 1fr) auto;
+  align-items: end;
+  gap: 14px;
+}
+
+.ax-catalog-profiles-connection-profile-tabs {
+  @apply flex;
+  gap: 2px;
+  margin: 16px 0 12px;
+  border-bottom: 1px solid var(--ax-color-border);
+}
+
+.ax-catalog-profiles-connection-profile-tabs button {
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+}
+
+.ax-catalog-profiles-connection-profile-tabs button.ax-catalog-profiles-active {
+  border-bottom-color: var(--ax-color-primary);
+  color: var(--ax-color-primary);
+}
+
+.ax-catalog-profiles-connection-profile-fields {
+  @apply grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.ax-catalog-profiles-connection-profile-fields legend {
+  margin-bottom: 10px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+  font-weight: var(--ax-font-weight-bold);
+  letter-spacing: var(--ax-letter-spacing-eyebrow);
+}
+
+.ax-catalog-profiles-connection-profile-fields .ax-catalog-profiles-full-field {
+  grid-column: 1 / -1;
+}
+
+.ax-catalog-profiles-connection-profile-clear {
+  @apply flex;
+  @apply items-center;
+  gap: 6px;
+  margin-top: 4px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-profiles-connection-profile-clear input {
+  width: auto;
+}
+
+.ax-catalog-profiles-connection-profile-secret-input {
+  @apply relative;
+  @apply block;
+}
+
+.ax-catalog-profiles-connection-profile-secret-input input {
+  @apply w-full;
+  padding-right: 34px;
+}
+
+.ax-catalog-profiles-connection-profile-secret-input button {
+  @apply absolute;
+  top: 0;
+  right: 0;
+  @apply grid;
+  width: 34px;
+  @apply h-full;
+  @apply place-items-center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ax-color-text-muted);
+}
+
+.ax-catalog-profiles-connection-profile-file-import {
+  align-self: flex-start;
+}
+
+.ax-catalog-profiles-connection-profile-import-error {
+  color: var(--ax-color-danger);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-profiles-connection-profile-actions {
+  @apply grid;
+  grid-template-columns: auto 1fr auto auto;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+@media (max-width: 920px) {
+  .ax-catalog-profiles-connection-profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ax-catalog-profiles-connection-profile-list {
+    max-height: 180px;
+    border-right: 0;
+    border-bottom: 1px solid var(--ax-color-border);
+    @apply overflow-auto;
+  }
+
+  .ax-catalog-profiles-connection-profile-fields,
+  .ax-catalog-profiles-connection-profile-basics {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* The Settings workspace uses a full-width drawer geometry. */
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-panel {
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-heading {
+  @apply flex;
+  padding: 20px 0 0;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-heading
+  h1 {
+  margin-top: 5px;
+  font-size: var(--ax-font-size-display-small);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-heading
+  p {
+  max-width: 760px;
+  margin-top: 7px;
+  font-size: var(--ax-font-size-subheading);
+  line-height: var(--ax-line-height-code);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-layout {
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 36px;
+  min-height: calc(100vh - 220px);
+  @apply overflow-visible;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-list {
+  gap: 1px;
+  padding: 20px 0;
+  border: 0;
+  background: transparent;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-transport {
+  @apply flex;
+  height: 32px;
+  gap: 4px;
+  margin-bottom: 9px;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-transport
+  button {
+  @apply grid;
+  width: 32px;
+  height: 32px;
+  @apply place-items-center;
+  padding: 0;
+  border: var(
+    --ax-border-catalog-profiles-section-settings-surface-section-connection-profile-dc988a9
+  );
+  border-radius: var(--ax-radius-tiny);
+  background: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-1b8106b
+  );
+  color: var(--ax-color-settings-text);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-list
+  > button {
+  @apply grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 32px;
+  padding: 5px 16px;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-regular);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-list
+  strong {
+  font-weight: var(--ax-font-weight-regular);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-list
+  > button.ax-catalog-profiles-connection-profile-new {
+  grid-template-columns: 16px minmax(0, 1fr);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-list
+  > button.ax-catalog-profiles-active {
+  border: 0;
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-list
+  > button
+  span {
+  @apply block;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-search {
+  margin: 0 0 2px;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-editor {
+  min-height: calc(100vh - 220px);
+  padding: 20px 0;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-basics {
+  width: calc(66.6667% + 7.333px);
+  @apply max-w-full;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 23px;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-basics
+  > label:first-child {
+  height: 63px;
+  gap: 8px;
+  color: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-c85109a
+  );
+  font-size: var(--ax-font-size-heading);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-basics
+  input[type='text'],
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-basics
+  input:not([type]) {
+  @apply box-border;
+  min-height: 32px;
+  height: 32px;
+  border: 1px solid color-mix(in srgb, var(--ax-color-primary) 56%, var(--ax-color-border));
+  border-radius: var(--ax-radius-tiny);
+  background: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-8777985
+  );
+  color: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-6623c01
+  );
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-basics
+  input:focus {
+  border-color: var(--ax-color-primary);
+  outline: 0;
+  box-shadow: var(
+    --ax-shadow-catalog-profiles-section-settings-surface-section-connection-profile-af437cb
+  );
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-default
+  i {
+  transform: translateY(4px);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-default {
+  height: 62px;
+  color: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-ceb62c3
+  );
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-tabs {
+  @apply w-full;
+  margin: 24px 0 16px;
+  border-bottom-color: var(--ax-color-settings-border);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-tabs
+  button {
+  height: 45px;
+  min-width: 54px;
+  justify-content: flex-start;
+  padding: 7px 0;
+  text-transform: lowercase;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-fields {
+  width: calc(66.6667% + 7.333px);
+  @apply max-w-full;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-fields
+  legend {
+  @apply hidden;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-fields
+  > label {
+  gap: 9px;
+  color: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-7c01d89
+  );
+  font-size: var(--ax-font-size-heading);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-fields
+  > label.ax-catalog-profiles-full-field {
+  margin-bottom: -6px;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-fields
+  input,
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-fields
+  textarea {
+  @apply box-border;
+  min-height: 32px;
+  height: 32px;
+  border: var(
+    --ax-border-catalog-profiles-section-settings-surface-section-connection-profile-8b57f5c
+  );
+  border-radius: var(--ax-radius-tiny);
+  background: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-b1db674
+  );
+  color: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-7edb747
+  );
+  font-size: var(--ax-font-size-heading);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-file-import {
+  width: 132px;
+  height: 34px;
+  justify-self: start;
+  margin-top: -3px;
+  padding: 0 14px;
+  border: var(
+    --ax-border-catalog-profiles-section-settings-surface-section-connection-profile-f6da4db
+  );
+  border-radius: var(--ax-radius-tiny);
+  background: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-d129a63
+  );
+  color: var(
+    --ax-color-catalog-profiles-section-settings-surface-section-connection-profile-c20861e
+  );
+  font-size: var(--ax-font-size-heading);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-actions {
+  @apply block;
+  width: calc(66.6667% + 7.333px);
+  margin-top: 20px;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-actions
+  .ax-catalog-profiles-primary {
+  width: auto;
+  border-color: var(--ax-color-primary);
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-fields
+  textarea {
+  min-height: 32px;
+  height: 32px;
+  resize: none;
+  @apply overflow-hidden;
+}
+
+.ax-catalog-profiles-section-settings.ax-catalog-profiles-surface-section
+  .ax-catalog-profiles-connection-profile-actions {
+  width: calc(66.6667% + 7.333px);
+  @apply max-w-full;
+  margin-top: 24px;
+}
+
+.ax-catalog-profiles-formBody {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  @apply min-w-0;
+  @apply contents;
+}
+.ax-catalog-profiles-connection-profile-panel {
+  color: var(--ax-color-text);
+}
+.ax-catalog-profiles-connection-profile-panel,
+.ax-catalog-profiles-connection-profile-panel * {
+  @apply box-border;
+}
+
+:where(.ax-catalog-profiles-connection-profile-panel) label {
+  @apply flex;
+  @apply flex-col;
+  gap: 8px;
+}
+.ax-catalog-profiles-connection-profile-basics input:not([type='checkbox']):not([type='radio']),
+.ax-catalog-profiles-connection-profile-fields input:not([type='checkbox']):not([type='radio']),
+.ax-catalog-profiles-connection-profile-fields textarea {
+  @apply w-full;
+  @apply min-w-0;
+  font: inherit;
+}

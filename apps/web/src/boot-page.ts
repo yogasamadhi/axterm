@@ -6,7 +6,7 @@
  * @module @axterm/web/src/boot-page
  */
 import type { LoaderEntryState } from './loader-status.ts';
-import css from './boot-page.module.css';
+import './boot-page.css';
 
 /** Create a div with one module class and optional text. */
 function div(className: string | undefined, text?: string): HTMLDivElement {
@@ -33,13 +33,13 @@ export class BootPage {
    * @param container - Application mount point.
    */
   constructor(container: HTMLElement) {
-    this.root = div(css.boot);
+    this.root = div('ax-web-boot-page-boot');
     this.root.dataset.axtermBoot = '';
-    this.card = div(css.card);
-    this.wordmark = div(css.wordmark, 'AXTERM');
-    this.spinner = div(css.spinner);
+    this.card = div('ax-web-boot-page-card');
+    this.wordmark = div('ax-web-boot-page-wordmark', 'AXTERM');
+    this.spinner = div('ax-web-boot-page-spinner');
     this.spinner.dataset.axtermBootSpinner = '';
-    this.hint = div(css.hint, 'Loading plugins…');
+    this.hint = div('ax-web-boot-page-hint', 'Loading plugins…');
     this.card.append(this.wordmark, this.spinner, this.hint);
     this.root.append(this.card);
     container.append(this.root);
@@ -90,10 +90,10 @@ export class BootPage {
       }
       return;
     }
-    const report = div(css.failed);
-    report.append(div(css.failedTitle, 'Failed to load plugins'));
-    for (const id of failed) report.append(div(css.failedItem, id));
-    if (this.failure !== undefined) report.append(div(css.failedItem, this.failure));
+    const report = div('ax-web-boot-page-failed');
+    report.append(div('ax-web-boot-page-failedTitle', 'Failed to load plugins'));
+    for (const id of failed) report.append(div('ax-web-boot-page-failedItem', id));
+    if (this.failure !== undefined) report.append(div('ax-web-boot-page-failedItem', this.failure));
     this.card.replaceChildren(this.wordmark, report);
   }
 

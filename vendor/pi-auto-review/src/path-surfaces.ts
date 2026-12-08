@@ -29,4 +29,3 @@ export function pathSurfaceInfo(surface: unknown): PathSurfaceInfo | undefined {
 export function isPathSurface(surface: unknown): boolean {
   return pathSurfaceInfo(surface) !== undefined;
 }
-

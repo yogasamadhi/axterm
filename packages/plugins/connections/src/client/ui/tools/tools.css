@@ -1,0 +1,491 @@
+/* Retained Axterm tunnel and proxy declarations; Connections owns this CSS Module. */
+.ax-connections-tools-tools-root button,
+.ax-connections-tools-tools-root input,
+.ax-connections-tools-tools-root select,
+.ax-connections-tools-tools-root textarea {
+  font: inherit;
+}
+.ax-connections-tools-tools-root button {
+  color: inherit;
+}
+.ax-connections-tools-tools-root button:focus-visible,
+.ax-connections-tools-tools-root input:focus-visible,
+.ax-connections-tools-tools-root select:focus-visible,
+.ax-connections-tools-tools-root textarea:focus-visible {
+  outline: var(
+    --ax-border-connections-tools-tools-root-button-focus-visible-tools-root-input-f-434c5c2
+  );
+  outline-offset: 1px;
+}
+.ax-connections-tools-tools-root button:disabled {
+  opacity: 1;
+  @apply cursor-not-allowed;
+}
+.ax-connections-tools-tools-root input,
+.ax-connections-tools-tools-root select,
+.ax-connections-tools-tools-root textarea {
+  @apply w-full;
+  border: var(
+    --ax-border-connections-tools-tools-root-input-tools-root-select-tools-root-text-e9f79aa
+  );
+  background: var(
+    --ax-color-connections-tools-tools-root-input-tools-root-select-tools-root-text-72edc0d
+  );
+  color: var(
+    --ax-color-connections-tools-tools-root-input-tools-root-select-tools-root-text-ef683e4
+  );
+  border-radius: var(--ax-radius-control);
+  padding: 8px 9px;
+}
+.ax-connections-tools-tools-root textarea {
+  resize: vertical;
+  font-family: var(--ax-font-code-compact);
+}
+.ax-connections-tools-tools-root label {
+  @apply grid;
+  gap: 6px;
+  color: var(--ax-color-connections-tools-tools-root-label-color);
+  font-size: var(--ax-font-size-body);
+}
+.ax-connections-tools-panel-page {
+  width: min(1120px, 100%);
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 31px 34px 48px;
+}
+.ax-connections-tools-panel-heading {
+  @apply flex;
+  @apply justify-between;
+  gap: 20px;
+  align-items: end;
+  margin-bottom: 25px;
+}
+.ax-connections-tools-panel-heading small {
+  color: var(--ax-color-connections-tools-panel-heading-small-color);
+  font: var(--ax-font-connections-tools-panel-heading-small-font);
+  letter-spacing: var(--ax-letter-spacing-brand-fixed);
+}
+.ax-connections-tools-panel-heading h1 {
+  margin: 6px 0 5px;
+  font-size: var(--ax-font-size-icon-medium);
+  font-weight: var(--ax-font-weight-heading);
+  letter-spacing: var(--ax-letter-spacing-display-tight);
+}
+.ax-connections-tools-panel-heading p {
+  margin: 0;
+  color: var(--ax-color-connections-tools-panel-heading-p-color);
+  font-size: var(--ax-font-size-small);
+}
+.ax-connections-tools-tools-root button {
+  @apply cursor-pointer;
+  border: var(--ax-border-connections-tools-tools-root-button-border);
+  border-radius: var(--ax-radius-field);
+  background: var(--ax-color-connections-tools-tools-root-button-background);
+  padding: 6px 9px;
+  font-size: var(--ax-font-size-small);
+  @apply inline-flex;
+  gap: 6px;
+  @apply items-center;
+  @apply justify-center;
+}
+.ax-connections-tools-tools-root button:hover {
+  border-color: var(--ax-color-connections-tools-tools-root-button-hover-border-color);
+  background: var(--ax-color-connections-tools-tools-root-button-hover-background);
+}
+button.ax-connections-tools-primary {
+  border-color: var(--ax-color-connections-tools-button-primary-border-color);
+  background: var(--ax-color-connections-tools-button-primary-background);
+  color: var(--ax-color-connections-tools-button-primary-color);
+}
+button.ax-connections-tools-primary:hover {
+  background: var(--ax-color-connections-tools-button-primary-hover-background);
+}
+button.ax-connections-tools-danger {
+  border-color: var(--ax-color-action-danger-border);
+  background: var(--ax-color-action-danger);
+  color: var(--ax-color-on-action-danger);
+}
+.ax-connections-tools-form-grid {
+  @apply grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.ax-connections-tools-form-grid label:has(textarea),
+.ax-connections-tools-form-grid .ax-connections-tools-full-field,
+.ax-connections-tools-form-grid .ax-connections-tools-modal-actions {
+  grid-column: 1 / -1;
+}
+.ax-connections-tools-stack {
+  @apply grid;
+  gap: 12px;
+}
+.ax-connections-tools-inline {
+  @apply grid;
+  grid-template-columns: 1fr 110px;
+  gap: 8px;
+}
+.ax-connections-tools-check {
+  @apply flex;
+  @apply items-center;
+  grid-template: none;
+  gap: 7px;
+}
+.ax-connections-tools-check input {
+  width: auto;
+}
+.ax-connections-tools-modal-actions {
+  @apply flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 5px;
+}
+.ax-connections-tools-hint {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+  line-height: var(--ax-line-height-relaxed);
+}
+.ax-connections-tools-danger-text {
+  @apply whitespace-pre-wrap;
+  color: var(--ax-color-connections-tools-danger-text-color);
+  background: var(--ax-color-connections-tools-danger-text-background);
+  padding: 10px;
+  border-radius: var(--ax-radius-field);
+}
+.ax-connections-tools-error-banner {
+  @apply flex;
+  @apply items-center;
+  gap: 7px;
+  margin: -12px 0 14px;
+  padding: 8px 10px;
+  color: var(--ax-color-connections-tools-error-banner-color);
+  border: var(--ax-border-connections-tools-error-banner-border);
+  background: var(--ax-color-connections-tools-error-banner-background);
+  border-radius: var(--ax-radius-field);
+  font-size: var(--ax-font-size-caption);
+}
+.ax-connections-tools-surface h3 {
+  margin: 0 0 10px;
+  font-size: var(--ax-font-size-small);
+  font-weight: var(--ax-font-weight-emphasis-soft);
+  color: var(--ax-color-connections-tools-surface-h3-color);
+}
+.ax-connections-tools-two-column {
+  @apply grid;
+  grid-template-columns: minmax(270px, 0.85fr) minmax(320px, 1.15fr);
+  gap: 13px;
+  align-items: start;
+}
+.ax-connections-tools-surface {
+  padding: 14px;
+  border: var(--ax-border-connections-tools-surface-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-connections-tools-surface-background);
+}
+.ax-connections-tools-list {
+  @apply grid;
+  gap: 6px;
+}
+.ax-connections-tools-list-row {
+  min-height: 46px;
+  @apply grid;
+  grid-template-columns: 25px 1fr auto;
+  @apply items-center;
+  gap: 8px;
+  padding: 6px 8px;
+  border: var(--ax-border-connections-tools-list-row-border);
+  border-radius: var(--ax-radius-field);
+}
+.ax-connections-tools-list-row div {
+  @apply grid;
+  gap: 3px;
+}
+.ax-connections-tools-list-row strong {
+  font-size: var(--ax-font-size-small);
+}
+.ax-connections-tools-list-row small {
+  color: var(--ax-color-connections-tools-list-row-small-color);
+  font-size: var(--ax-font-size-tiny);
+}
+.ax-connections-tools-tunnel-manager .ax-connections-tools-panel-heading-inline {
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  gap: 10px;
+}
+.ax-connections-tools-tunnel-manager .ax-connections-tools-panel-heading-inline h3 {
+  margin: 0;
+}
+.ax-connections-tools-tunnel-profile-row {
+  grid-template-columns: 25px minmax(0, 1fr) auto;
+}
+.ax-connections-tools-tunnel-profile-row.ax-connections-tools-active {
+  border-color: var(--ax-color-connections-tools-tunnel-profile-row-active-border-color);
+  color: var(--ax-color-connections-tools-tunnel-profile-row-active-color);
+}
+.ax-connections-tools-tunnel-profile-row.ax-connections-tools-failed {
+  border-color: var(--ax-color-connections-tools-tunnel-profile-row-failed-border-color);
+}
+.ax-connections-tools-tunnel-profile-row .ax-connections-tools-row-actions {
+  @apply flex;
+  grid-auto-flow: initial;
+  gap: 5px;
+}
+.ax-connections-tools-tunnel-profile-row .ax-connections-tools-tunnel-status {
+  color: var(--ax-color-connections-tools-tunnel-profile-row-tunnel-status-color);
+}
+.ax-connections-tools-known-host-keys-panel {
+  @apply grid;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 13px;
+}
+.ax-connections-tools-known-host-keys-panel > header {
+  @apply flex;
+  align-items: flex-start;
+  @apply justify-between;
+  gap: 16px;
+}
+.ax-connections-tools-known-host-keys-panel h3 {
+  @apply flex;
+  @apply items-center;
+  gap: 6px;
+  margin: 0;
+}
+.ax-connections-tools-known-host-keys-panel header p,
+.ax-connections-tools-known-host-key-empty {
+  margin: 4px 0 0;
+  color: var(
+    --ax-color-connections-tools-known-host-keys-panel-header-p-known-host-key-empty-color
+  );
+  font-size: var(--ax-font-size-small);
+}
+.ax-connections-tools-known-host-key-list {
+  @apply grid;
+  max-height: 280px;
+  @apply overflow-auto;
+  border: var(--ax-border-connections-tools-known-host-key-list-border);
+  border-radius: var(--ax-radius-field);
+}
+.ax-connections-tools-known-host-key-list article {
+  @apply grid;
+  grid-template-columns: minmax(160px, 0.65fr) minmax(240px, 1.35fr) minmax(220px, 1fr) auto;
+  @apply items-center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 8px 10px;
+  border-bottom: var(--ax-border-connections-tools-known-host-key-list-article-border-bottom);
+  background: var(--ax-color-connections-tools-known-host-key-list-article-background);
+}
+.ax-connections-tools-known-host-key-list article:last-child {
+  border-bottom: 0;
+}
+.ax-connections-tools-known-host-key-target {
+  @apply grid;
+  gap: 3px;
+  @apply min-w-0;
+}
+.ax-connections-tools-known-host-key-target strong,
+.ax-connections-tools-known-host-key-target span,
+.ax-connections-tools-known-host-key-list code,
+.ax-connections-tools-known-host-key-list small {
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+.ax-connections-tools-known-host-key-target span,
+.ax-connections-tools-known-host-key-list small {
+  color: var(
+    --ax-color-connections-tools-known-host-key-target-span-known-host-key-list-small-color
+  );
+  font-size: var(--ax-font-size-caption);
+}
+.ax-connections-tools-known-host-key-list code {
+  color: var(--ax-color-connections-tools-known-host-key-list-code-color);
+  font-size: var(--ax-font-size-small);
+}
+@media (max-width: 1000px) {
+  .ax-connections-tools-known-host-key-list article {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .ax-connections-tools-known-host-key-list code,
+  .ax-connections-tools-known-host-key-list small {
+    grid-column: 1 / -1;
+  }
+}
+.ax-connections-tools-spin {
+  animation: ax-connections-tools-spin var(--ax-motion-spin) var(--ax-motion-easing-linear) infinite;
+}
+@keyframes ax-connections-tools-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 900px) {
+  .ax-connections-tools-two-column {
+    grid-template-columns: 1fr;
+  }
+}
+.ax-connections-tools-tools-root button,
+.ax-connections-tools-tools-root input,
+.ax-connections-tools-tools-root select,
+.ax-connections-tools-tools-root textarea {
+  color: var(--ax-color-text);
+}
+.ax-connections-tools-tools-root input,
+.ax-connections-tools-tools-root select,
+.ax-connections-tools-tools-root textarea {
+  min-height: 34px;
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-surface-sunken);
+  padding: 7px 10px;
+  font-size: var(--ax-font-size-control);
+}
+.ax-connections-tools-tools-root input[type='checkbox'],
+.ax-connections-tools-tools-root input[type='radio'] {
+  accent-color: var(--ax-color-primary);
+}
+.ax-connections-tools-tools-root input::placeholder,
+.ax-connections-tools-tools-root textarea::placeholder {
+  color: var(
+    --ax-color-connections-tools-tools-root-input-placeholder-tools-root-textarea-p-13df625
+  );
+}
+.ax-connections-tools-tools-root button {
+  min-height: 30px;
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-surface-raised);
+  padding: 6px 10px;
+  font-size: var(--ax-font-size-control);
+  transition:
+    color var(--ax-motion-interaction) var(--ax-motion-easing-ease),
+    background var(--ax-motion-interaction) var(--ax-motion-easing-ease),
+    border-color var(--ax-motion-interaction) var(--ax-motion-easing-ease),
+    opacity var(--ax-motion-interaction) var(--ax-motion-easing-ease);
+}
+.ax-connections-tools-tools-root button:hover {
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-control-hover);
+}
+button.ax-connections-tools-primary {
+  border-color: var(--ax-color-action-success-border);
+  background: var(--ax-color-action-success);
+  color: var(--ax-color-on-action-success);
+  transition: border-color var(--ax-motion-interaction) var(--ax-motion-easing-ease);
+}
+button.ax-connections-tools-primary:hover {
+  border-color: var(--ax-color-connections-tools-button-primary-hover-border-color);
+  background: var(--ax-color-action-success-hover);
+}
+.ax-connections-tools-tools-root button:disabled,
+button.ax-connections-tools-primary:disabled {
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text-muted);
+}
+.ax-connections-tools-tools-root label {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+}
+.ax-connections-tools-panel-page {
+  width: min(1240px, 100%);
+  padding: 30px 34px 52px;
+}
+.ax-connections-tools-panel-heading {
+  @apply items-center;
+  margin-bottom: 24px;
+}
+.ax-connections-tools-panel-heading small {
+  color: var(--ax-color-connections-tools-panel-heading-small-color);
+  font-size: var(--ax-font-size-caption);
+}
+.ax-connections-tools-panel-heading h1 {
+  margin: 7px 0 6px;
+  font-size: var(--ax-font-size-icon-large);
+  font-weight: var(--ax-font-weight-semibold);
+  letter-spacing: var(--ax-letter-spacing-heading-tight);
+}
+.ax-connections-tools-panel-heading p {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+}
+.ax-connections-tools-surface {
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-surface-sunken);
+  box-shadow: var(--ax-shadow-connections-tools-surface-box-shadow);
+}
+.ax-connections-tools-surface {
+  padding: 16px;
+}
+.ax-connections-tools-surface h3 {
+  color: var(--ax-color-connections-tools-surface-h3-color);
+  font-size: var(--ax-font-size-control);
+}
+.ax-connections-tools-two-column {
+  gap: 16px;
+}
+.ax-connections-tools-list {
+  gap: 7px;
+}
+.ax-connections-tools-list-row {
+  min-height: 52px;
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+}
+.ax-connections-tools-list-row strong {
+  font-size: var(--ax-font-size-control);
+}
+.ax-connections-tools-list-row small {
+  font-size: var(--ax-font-size-small);
+}
+.ax-connections-tools-hint,
+.ax-connections-tools-error-banner {
+  font-size: var(--ax-font-size-body);
+}
+@media (max-width: 820px) {
+  .ax-connections-tools-panel-page {
+    padding: 24px 22px 44px;
+  }
+  .ax-connections-tools-panel-heading {
+    align-items: flex-start;
+    @apply flex-col;
+  }
+  .ax-connections-tools-two-column {
+    grid-template-columns: 1fr;
+  }
+}
+.ax-connections-tools-tools-root {
+  color: var(--ax-color-text);
+  @apply min-w-0;
+}
+.ax-connections-tools-tools-workspace {
+  @apply h-full;
+  @apply overflow-auto;
+}
+.ax-connections-tools-tools-fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  @apply min-w-0;
+}
+.ax-connections-tools-tools-sidebar {
+  padding: 12px;
+}
+.ax-connections-tools-tools-outcome {
+  @apply fixed;
+  bottom: 32px;
+  right: 16px;
+  max-width: 440px;
+  padding: 12px;
+  background: var(--ax-color-surface-sunken);
+  border: 1px solid var(--ax-color-border);
+  z-index: var(--ax-layer-connections-tools-tools-outcome-z-index);
+}
+
+/* The original General group supplied a 16px gap in addition to this panel's 12px margin. */
+.ax-connections-tools-tools-root > .ax-connections-tools-known-host-keys-panel {
+  margin-top: 28px;
+}

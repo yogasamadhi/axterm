@@ -1,0 +1,121 @@
+.ax-terminals-interactions-terminal-search {
+  top: 6px;
+  right: 8px;
+  width: min(560px, calc(100% - 16px));
+  height: 34px;
+  gap: 3px;
+  padding: 0 5px 0 8px;
+  border: 1px solid var(--ax-color-text-muted);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-canvas);
+  box-shadow: var(--ax-shadow-terminals-interactions-terminal-search-box-shadow);
+}
+
+.ax-terminals-interactions-terminal-search-icon {
+  flex: 0 0 auto;
+  color: var(--ax-color-text-muted);
+}
+
+.ax-terminals-interactions-terminal-search input {
+  min-width: 86px;
+  height: 28px;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-terminals-interactions-terminal-search-result,
+.ax-terminals-interactions-terminal-search-count {
+  flex: 0 0 auto;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+  @apply whitespace-nowrap;
+}
+
+.ax-terminals-interactions-terminal-search-result.ax-terminals-interactions-error {
+  max-width: 132px;
+  @apply overflow-hidden;
+  color: var(--ax-color-danger);
+  @apply text-ellipsis;
+}
+
+.ax-terminals-interactions-terminal-search button {
+  width: 24px;
+  min-width: 24px;
+  height: 24px;
+  min-height: 24px;
+  @apply grid;
+  @apply place-items-center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ax-radius-tiny);
+  background: transparent;
+  color: var(--ax-color-text-muted);
+}
+
+.ax-terminals-interactions-terminal-search button:hover,
+.ax-terminals-interactions-terminal-search button:focus-visible {
+  background: var(--ax-color-canvas-deep);
+  color: var(--ax-color-text);
+}
+
+.ax-terminals-interactions-terminal-search button.ax-terminals-interactions-active {
+  background: var(--ax-color-primary);
+  color: var(--ax-color-canvas);
+}
+
+.ax-terminals-interactions-terminal-search {
+  @apply absolute;
+  z-index: var(--ax-layer-terminals-interactions-terminal-search-z-index);
+  @apply flex;
+  @apply items-center;
+}
+.ax-terminals-interactions-interaction-feedback {
+  @apply absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: var(--ax-layer-terminals-interactions-interaction-feedback-z-index);
+  max-width: calc(100% - 24px);
+  padding: 6px;
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+}
+
+.ax-terminals-interactions-terminal-normal-buffer {
+  @apply absolute;
+  inset: 0;
+  z-index: var(--ax-layer-terminals-interactions-terminal-normal-buffer-z-index);
+  @apply grid;
+  grid-template-rows: minmax(0, 1fr) 30px;
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+}
+
+.ax-terminals-interactions-terminal-normal-buffer pre {
+  min-width: max-content;
+  margin: 0;
+  padding: 12px 14px;
+  @apply overflow-auto;
+  @apply whitespace-pre;
+  font: var(--ax-font-terminals-interactions-terminal-normal-buffer-pre-font);
+}
+
+.ax-terminals-interactions-terminal-normal-buffer footer {
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  padding: 0 8px 0 12px;
+  border-top: 1px solid var(--ax-color-border);
+  background: var(--ax-color-canvas-deep);
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-terminals-interactions-terminal-normal-buffer footer button {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: var(--ax-font-size-dialog-title);
+}

@@ -1,0 +1,252 @@
+.ax-catalog-session-popover-surface {
+  @apply fixed;
+  z-index: var(--ax-layer-catalog-session-popover-surface-z-index);
+  @apply overflow-hidden;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-surface-raised);
+  box-shadow: var(--ax-shadow-catalog-session-popover-surface-box-shadow);
+  color: var(--ax-color-text);
+  app-region: no-drag;
+  -webkit-app-region: no-drag;
+}
+
+.ax-catalog-session-session-menu {
+  top: calc(var(--ax-size-tab-height) + 31px);
+  left: auto;
+  right: calc(var(--ax-size-overlay-rail-offset) + 4px);
+  width: min(370px, calc(100vw - var(--ax-size-overlay-rail-offset) - 12px));
+  max-height: min(610px, calc(100vh - var(--ax-size-footer-height) - 80px));
+  @apply flex;
+  @apply flex-col;
+  padding: 4px 14px 10px;
+}
+
+.ax-catalog-session-session-menu > header {
+  height: 42px;
+  flex: 0 0 auto;
+  @apply flex;
+  @apply items-center;
+  gap: 8px;
+  border-bottom: 1px solid var(--ax-color-border);
+}
+
+.ax-catalog-session-session-menu > header strong {
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-medium);
+}
+
+.ax-catalog-session-session-menu > header small {
+  margin-left: auto;
+  color: var(--ax-color-text-disabled);
+  font-size: var(--ax-font-size-caption);
+  letter-spacing: var(--ax-letter-spacing-eyebrow);
+}
+
+.ax-catalog-session-session-menu button {
+  border-radius: var(--ax-radius-small);
+}
+
+.ax-catalog-session-menu-primary-row {
+  @apply w-full;
+  min-height: 48px;
+  @apply grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  @apply items-center;
+  gap: 8px;
+  padding: 5px 8px;
+  border: 0;
+  background: transparent;
+  @apply text-left;
+}
+
+.ax-catalog-session-menu-primary-row:hover,
+.ax-catalog-session-session-menu-hosts > button:hover {
+  border: 0;
+  background: var(--ax-color-surface-raised);
+}
+
+.ax-catalog-session-menu-primary-row > span,
+.ax-catalog-session-session-menu-hosts > button > span:nth-child(2) {
+  @apply min-w-0;
+  @apply grid;
+  gap: 2px;
+}
+
+.ax-catalog-session-menu-primary-row strong,
+.ax-catalog-session-session-menu-hosts strong {
+  @apply overflow-hidden;
+  font-size: var(--ax-font-size-control);
+  font-weight: var(--ax-font-weight-medium);
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-session-menu-primary-row small,
+.ax-catalog-session-session-menu-hosts small {
+  @apply overflow-hidden;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-session-menu-primary-row kbd {
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-border);
+}
+
+.ax-catalog-session-quick-connect-box {
+  padding: 8px 0 9px;
+  border-block: 1px solid var(--ax-color-border);
+}
+
+.ax-catalog-session-quick-connect-box > label {
+  margin: 0 0 6px 2px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-session-quick-connect-box > div {
+  height: 34px;
+  @apply flex;
+  @apply items-center;
+  gap: 7px;
+  padding-left: 8px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-border);
+  color: var(--ax-color-text-muted);
+}
+
+.ax-catalog-session-quick-connect-box > div:focus-within {
+  border-color: var(--ax-color-primary);
+}
+
+.ax-catalog-session-quick-connect-box .ax-catalog-session-session-profile-row {
+  margin-bottom: 7px;
+}
+
+.ax-catalog-session-session-profile-row select {
+  @apply min-w-0;
+  height: 32px;
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-session-quick-connect-box input {
+  @apply min-w-0;
+  height: 32px;
+  min-height: 32px;
+  flex: 1;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-session-quick-connect-box button {
+  width: 32px;
+  min-width: 32px;
+  height: 32px;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  border-left: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+}
+
+.ax-catalog-session-quick-connect-box button:hover {
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text-strong);
+}
+
+.ax-catalog-session-menu-error {
+  @apply block;
+  margin-top: 5px;
+  color: var(--ax-color-danger);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-session-menu-section-label {
+  height: 31px;
+  @apply flex;
+  @apply items-center;
+  padding: 0 2px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-session-menu-section-label button {
+  min-height: 24px;
+  margin-left: auto;
+  padding: 0 5px;
+  border: 0;
+  background: transparent;
+  color: var(--ax-color-primary);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-session-session-menu-hosts {
+  @apply min-h-0;
+  @apply flex;
+  @apply flex-col;
+  @apply overflow-auto;
+}
+
+.ax-catalog-session-session-menu-hosts > button {
+  @apply w-full;
+  min-height: 44px;
+  @apply grid;
+  grid-template-columns: 34px minmax(0, 1fr) 16px;
+  @apply items-center;
+  gap: 7px;
+  padding: 5px 7px;
+  border: 0;
+  background: transparent;
+  @apply text-left;
+}
+
+.ax-catalog-session-host-protocol {
+  @apply inline-grid;
+  @apply place-items-center;
+  height: 21px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-tiny);
+  color: var(--ax-color-success);
+  font-size: var(--ax-font-size-tiny);
+  font-weight: var(--ax-font-weight-semibold);
+}
+
+.ax-catalog-session-session-menu-hosts .ax-catalog-session-empty-bookmark-row {
+  grid-template-columns: 18px minmax(0, 1fr);
+  color: var(--ax-color-text-muted);
+}
+
+.ax-catalog-session-session-menu {
+  @apply fixed;
+  top: 72px;
+  right: 44px;
+  left: auto;
+  transform: none;
+  max-height: calc(100vh - 104px);
+  @apply overflow-y-auto;
+  z-index: var(--ax-layer-catalog-session-session-menu-z-index);
+}
+.ax-catalog-session-session-menu,
+.ax-catalog-session-session-menu * {
+  @apply box-border;
+}
+.ax-catalog-session-session-menu button {
+  @apply cursor-pointer;
+}
+.ax-catalog-session-session-menu select {
+  @apply min-w-0;
+}

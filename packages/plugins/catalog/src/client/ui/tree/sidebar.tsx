@@ -1,4 +1,3 @@
-import managerStyles from '../manager/manager.module.css';
 import { CatalogManager, type CatalogManagerProps } from '../manager/panel.tsx';
 import { useState, useSyncExternalStore } from 'react';
 import type { CatalogModel } from '../../index.ts';
@@ -6,7 +5,6 @@ import type { CatalogTreeActions } from './tree-actions.ts';
 import type { CatalogEditorOwner } from '../editor/owner.ts';
 import type { WorkspaceUi } from '@axterm/ui/workspace';
 import { BookmarkTree } from './bookmark-tree-panel.tsx';
-import treeStyles from './bookmark-tree.module.css';
 import { BookmarkGroupDialog } from './bookmark-group-dialog.tsx';
 import { BookmarkTreeUi, type BookmarkTreeUiStore } from './tree-ui.tsx';
 import { useI18n } from '../i18n.tsx';
@@ -45,8 +43,8 @@ export function CatalogSidebar({
   const tree = facts.baseline.bookmarks;
   return (
     <>
-      <div className={treeStyles['bookmark-sidebar-tree']} hidden={ui.managerOpen}>
-        <div data-catalog-explorer-title className={managerStyles.explorerTitle}>
+      <div className={'ax-catalog-bookmark-tree-bookmark-sidebar-tree'} hidden={ui.managerOpen}>
+        <div data-catalog-explorer-title className={'ax-catalog-manager-explorerTitle'}>
           <span>{x('app.bookmarks')}</span>
           <button type="button" data-catalog-manager-open onClick={() => ui.setManagerOpen(true)}>
             {x('shell.manage')}

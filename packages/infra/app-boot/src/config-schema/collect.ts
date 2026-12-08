@@ -209,7 +209,11 @@ export async function collectConfigSchemas(
       const rows = entryList(source);
       let children: EntryOptions[];
       try {
-        children = applyEntryPatches(rows as EntryOptions[], patches, warn(path));
+        children = applyEntryPatches(
+          rows as EntryOptions[],
+          structuredClone(patches),
+          warn(path),
+        ).data;
       } catch (error) {
         throw new Error(
           `include patches could not be composed for ${filename}; child declarations are unavailable`,

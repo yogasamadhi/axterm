@@ -1,0 +1,126 @@
+/* Retained first-party startup/behavior styles, scoped without utility CSS. */
+.terminal-security-settings .ax-workspace-startup-hint {
+  grid-column: 1 / -1;
+}
+
+.ax-workspace-startup-stack {
+  @apply grid;
+  gap: 12px;
+}
+
+.ax-workspace-startup-hint {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+  line-height: var(--ax-line-height-relaxed);
+}
+
+.ax-workspace-startup-surface h3,
+.approval-list h3,
+.inspector-body h2 {
+  margin: 0 0 10px;
+  font-size: var(--ax-font-size-small);
+  font-weight: var(--ax-font-weight-emphasis-soft);
+  color: var(
+    --ax-color-workspace-startup-surface-h3-global-approval-list-h3-global-inspecto-64e0376
+  );
+}
+
+.ax-workspace-startup-surface {
+  padding: 14px;
+  border: var(--ax-border-workspace-startup-surface-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-workspace-startup-surface-background);
+}
+
+.ai-chat-workspace > .ax-workspace-startup-surface {
+  margin: 0;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+}
+
+.ax-workspace-startup-surface,
+.metric {
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-surface-sunken);
+  box-shadow: var(--ax-shadow-workspace-startup-surface-global-metric-box-shadow);
+}
+
+.ax-workspace-startup-surface {
+  padding: 16px;
+}
+
+.ax-workspace-startup-surface h3,
+.approval-list h3,
+.inspector-body h2 {
+  color: var(
+    --ax-color-workspace-startup-surface-h3-global-approval-list-h3-global-inspecto-64e0376
+  );
+  font-size: var(--ax-font-size-control);
+}
+
+.file-permission-editor .ax-workspace-startup-hint,
+.file-permission-editor .danger-text {
+  margin: 9px 0 0;
+}
+
+.ax-workspace-startup-hint,
+.error-banner {
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-workspace-startup-monitor-settings-group {
+  @apply min-w-0;
+  @apply grid;
+  gap: 9px;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--ax-color-border);
+}
+
+.ax-workspace-startup-monitor-settings-group legend {
+  padding: 0 5px;
+  color: var(--ax-color-text);
+  font-weight: var(--ax-font-weight-semibold);
+}
+
+.ax-workspace-startup-monitor-settings-group {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ax-workspace-startup-monitor-settings-group > * {
+  @apply min-w-0;
+}
+.ax-workspace-startup-segmented {
+  @apply flex;
+  @apply flex-wrap;
+  gap: 4px;
+}
+.ax-workspace-startup-segmented button {
+  flex: 1 1 100px;
+  @apply min-w-0;
+  min-height: 30px;
+  padding: 5px 8px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-surface-raised);
+}
+.ax-workspace-startup-segmented button[aria-selected='true'] {
+  border-color: var(--ax-color-primary);
+  color: var(--ax-color-primary);
+}
+.ax-workspace-startup-field {
+  @apply flex;
+  @apply flex-col;
+  gap: 6px;
+}
+.ax-workspace-startup-field select {
+  @apply w-full;
+  @apply min-w-0;
+  @apply max-w-full;
+  padding: 6px 8px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+}

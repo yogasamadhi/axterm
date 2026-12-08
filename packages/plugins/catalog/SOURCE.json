@@ -30,13 +30,13 @@
         "scope": "Selected retained four-language import text; additional uncertainty/report recovery strings remain pending owner localization review."
       },
       {
-        "path": "src/client/ui/import.module.css",
+        "path": "src/client/ui/import.css",
         "source": "apps/desktop/src/renderer/src/app/ssh-config-import/ssh-config-import.css",
         "sourceSha256": "39943461968d9b2763547cc231f9ca37ac2dfe38806b4464e370abafc679aaae",
         "scope": "Retained scoped styles with viewport clipping and action-selector corrections; no replacement screenshot goldens."
       },
       {
-        "path": "src/client/ui/import.module.css",
+        "path": "src/client/ui/import.css",
         "source": "apps/desktop/src/renderer/src/styles/globals.css",
         "sourceSha256": "e1c0c9df0f5b84c78b09281533f4046660178427c3f44ae6bb15a399b60e170a",
         "scope": "Selected first-party modal foundations adapted to scoped token/controls integration."
@@ -60,7 +60,7 @@
         "scope": "Retained bounded pure target/time/frequency formatting with selected public locale types."
       },
       {
-        "path": "src/client/ui/history.module.css",
+        "path": "src/client/ui/history.css",
         "source": "apps/desktop/src/renderer/src/app/history/history-panel.css",
         "sourceSha256": "3bce3cc667f7fbfe62a85f4f689c100045c6a2acc6504888ab407b80448fb2ed",
         "scope": "Retained history geometry and scoped token integration; no replacement screenshot goldens."

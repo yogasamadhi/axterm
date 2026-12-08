@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
-import { access, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { access, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { resolve } from 'node:path';
 import { createRequire } from 'node:module';
@@ -50,10 +50,13 @@ for (const configured of [false, true]) {
           });
         }
         await writeFile(history, originalHistory);
-        await writeFile(resolve(home, '.bashrc'), 'export AXTERM_BASH_RC=loaded\n');
+        await writeFile(
+          resolve(home, '.bashrc'),
+          'AXTERM_BASH_RC="${AXTERM_BASH_PROFILE_SCOPE:-unset}-then-rc"\nHISTFILE="$HOME/.bash_history"\nalias axterm-rc=\'printf "AXTERM_%s\\n" RC_ALIAS\'\n',
+        );
         await writeFile(
           resolve(home, '.bash_profile'),
-          `export BASH_LOGIN_FIXTURE=loaded\nexport SHELL=${configured ? '/bin/zsh' : '/opt/homebrew/bin/bash'}\n`,
+          `export BASH_LOGIN_FIXTURE=loaded\nexport SHELL=${configured ? '/bin/zsh' : '/opt/homebrew/bin/bash'}\nAXTERM_BASH_PROFILE_SCOPE=profile\nalias axterm-profile='printf "AXTERM_%s\\n" PROFILE_ALIAS'\n`,
         );
         await writeFile(resolve(home, '.zshenv'), 'touch "$HOME/zsh-started"\n');
         await writeFile(resolve(home, '.blerc'), 'touch "$HOME/user-blerc-started"\n');
@@ -77,11 +80,17 @@ for (const configured of [false, true]) {
         await input.press('Enter');
         await expect(rows).toContainText('AXTERM_PATH_OK');
         await input.pressSequentially(
-          'printf \'AXTERM_%s=%s|%s|%s|%s\\n\' BASH "$BASH_VERSION" "$HISTFILE" "$BASH_LOGIN_FIXTURE" "${AXTERM_BASH_RC:-unset}"',
+          'printf \'AXTERM_%s=%s|%s|%s|%s\\n\' BASH "$BASH_VERSION" "${HISTFILE#"$AXTERM_HOME"/}" "$BASH_LOGIN_FIXTURE" "${AXTERM_BASH_RC:-unset}"',
           { delay: 4 },
         );
         await input.press('Enter');
-        await expect(rows).toContainText('AXTERM_BASH=5.3.20(1)-release|/dev/null|loaded|unset');
+        await expect(rows).toContainText(
+          'AXTERM_BASH=5.3.20(1)-release|bash-interactive/bash-history.txt|loaded|profile-then-rc',
+        );
+        await input.pressSequentially('axterm-profile; axterm-rc');
+        await input.press('Enter');
+        await expect(rows).toContainText('AXTERM_PROFILE_ALIAS');
+        await expect(rows).toContainText('AXTERM_RC_ALIAS');
         await expect(access(resolve(home, 'zsh-started'))).rejects.toMatchObject({
           code: 'ENOENT',
         });
@@ -119,6 +128,87 @@ for (const configured of [false, true]) {
     },
   );
 }
+
+test('macOS bundled Bash loads shell aliases and suggests saved commands after restarting Axterm', async ({
+  browserName: _browserName,
+}, info) => {
+  test.skip(
+    process.platform !== 'darwin' || info.project.name !== 'packaged',
+    'Requires a macOS desktop package.',
+  );
+  test.setTimeout(90_000);
+  const home = await mkdtemp(resolve(tmpdir(), 'axterm bash history '));
+  const history = resolve(home, 'bash-interactive/bash-history.txt');
+  const prefix = "printf 'AXTERM_%s\\n' HISTORY_REO";
+  const command = `${prefix}PENED`;
+  const checkpoint = "printf 'AXTERM_%s\\n' HISTORY_CHECKED";
+  let app: Awaited<ReturnType<typeof launchLevel3Desktop>> | undefined;
+  const openTerminal = async () => {
+    app = await launchLevel3Desktop({
+      executablePath: createRequire(resolve('apps/desktop/package.json'))('electron') as string,
+      args: [`--user-data-dir=${home}`],
+      env: { ...process.env },
+    });
+    const page = await app.firstWindow();
+    const terminal = page.locator('[data-terminal-channel=ready]:visible');
+    await expect(terminal).toHaveAttribute('data-terminal-capabilities', 'ready');
+    return {
+      app,
+      input: terminal.locator('.xterm-helper-textarea'),
+      rows: terminal.locator('.xterm-rows'),
+    };
+  };
+
+  try {
+    await writeFile(
+      resolve(home, '.bash_profile'),
+      'alias axterm-profile=\'printf "AXTERM_%s\\n" RESTART_PROFILE_ALIAS\'\n',
+    );
+    await writeFile(
+      resolve(home, '.bashrc'),
+      'alias axterm-rc=\'printf "AXTERM_%s\\n" RESTART_RC_ALIAS\'\n',
+    );
+    const first = await openTerminal();
+    await first.input.pressSequentially(command, { delay: 4 });
+    await first.input.press('Enter');
+    await expect(first.rows).toContainText('AXTERM_HISTORY_REOPENED');
+    await first.input.pressSequentially(" printf 'AXTERM_%s\\n' HISTORY_PRIVATE", { delay: 4 });
+    await first.input.press('Enter');
+    await expect(first.rows).toContainText('AXTERM_HISTORY_PRIVATE');
+    await first.input.pressSequentially(checkpoint, { delay: 4 });
+    await first.input.press('Enter');
+    await expect
+      .poll(() => readFile(history, 'utf8').catch(() => ''), { timeout: 5_000 })
+      .toContain(checkpoint);
+    expect((await stat(history)).mode & 0o777).toBe(0o600);
+    const saved = await readFile(history, 'utf8');
+    expect(saved).toContain(command);
+    expect(saved).not.toMatch(/HISTORY_PRIVATE|__ax_|AXTERM_HISTORY_REOPENED/);
+
+    await closeLevel3Desktop(first.app);
+    app = undefined;
+    const second = await openTerminal();
+    await second.input.press('ArrowUp');
+    await expect(second.rows).toContainText(checkpoint);
+    await second.input.press('Control+c');
+    await second.input.pressSequentially(prefix, { delay: 4 });
+    await expect(second.rows).toContainText(command);
+    await second.input.press('ArrowRight');
+    await second.input.press('Enter');
+    await expect(second.rows).toContainText('AXTERM_HISTORY_REOPENED');
+    await second.input.pressSequentially('axterm-profile; axterm-rc');
+    await second.input.press('Enter');
+    await expect(second.rows).toContainText('AXTERM_RESTART_PROFILE_ALIAS');
+    await expect(second.rows).toContainText('AXTERM_RESTART_RC_ALIAS');
+    await expect(access(resolve(home, '.bash_history'))).rejects.toMatchObject({ code: 'ENOENT' });
+  } finally {
+    try {
+      if (app) await closeLevel3Desktop(app);
+    } finally {
+      await rm(home, { recursive: true, force: true, maxRetries: 3 });
+    }
+  }
+});
 
 test('macOS package routes a terminal Pi command to the bundled Bash', async ({
   browserName: _browserName,

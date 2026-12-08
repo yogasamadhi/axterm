@@ -21,15 +21,14 @@ import {
   type TerminalCommandSuggestionsState,
 } from './suggestions/panel.tsx';
 import { terminalCommandSuggestionPosition } from './suggestions/position.ts';
-import { cssText as suggestionCss } from './suggestions/suggestions.module.css';
-import toolStyles from './tools/tools.module.css';
+import { cssText as suggestionCss } from './suggestions/suggestions.css';
 import { installTerminalTools } from './tools/index.tsx';
 import {
   TerminalReconnectTransitionTracker,
   terminalReconnectPresentation,
 } from './session/reconnect.ts';
 import { TerminalReconnectOverlay } from './session/reconnect-overlay.tsx';
-import { cssText as reconnectCss } from './session/reconnect.module.css';
+import { cssText as reconnectCss } from './session/reconnect.css';
 import { SerializeAddon } from '@xterm/addon-serialize';
 import { TerminalSessionActions } from './session/actions.ts';
 import { installSessionMenus } from './session/menus.tsx';
@@ -61,7 +60,7 @@ import {
   type TerminalPointerPosition,
 } from './rendering/timestamp.ts';
 import { TerminalTimestampTooltip } from './rendering/timestamp-tooltip.tsx';
-import { cssText as renderingCss } from './rendering/rendering.module.css';
+import { cssText as renderingCss } from './rendering/rendering.css';
 import { installTerminalKeyBar } from './keybar/index.tsx';
 import { resolveTerminalShortcutCursorMode } from './keybar/model.ts';
 import { readNormalBuffer } from './interactions/normal-buffer.ts';
@@ -79,9 +78,7 @@ import {
   type TerminalSearchOptions,
   type TerminalSearchResults,
 } from './interactions/policy.ts';
-import interactionStyles, {
-  cssText as interactionCss,
-} from './interactions/interactions.module.css';
+import { cssText as interactionCss } from './interactions/interactions.css';
 import { directoryFromOsc633 } from './active-directory.ts';
 import { TerminalWorkspaceAdmissions } from './workspace-owner.ts';
 import { LocalTerminalTitles } from './local-titles.ts';
@@ -118,8 +115,8 @@ import type {} from '@axterm/ui';
 import type { TerminalsModel } from './index.ts';
 import { TerminalStream } from './stream.ts';
 import { cssText as terminalCss } from '@xterm/xterm/css/xterm.css';
-import styles, { cssText } from './ui.module.css';
-const cx = (...names: string[]) => names.map((name) => `${name} ${styles[name] ?? ''}`).join(' ');
+import { cssText } from './ui.css';
+const cx = (...names: string[]) => names.map((name) => `${name} ax-terminals-${name}`).join(' ');
 /** Terminals owns its UI contributions, model commands and byte renderer. */
 export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
   ctx.effect(() => ctx.locale.register('terminals', dictionaries));
@@ -764,7 +761,7 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
         const encoding = encodingOverrides.get(tabId) ?? session?.behavior.encoding;
         const appearance = useTerminalAppearance(ctx, visuals, tabId, track, lifetime.signal);
         const container = useRef<HTMLDivElement>(null);
-        const view = useRef<{ terminal: Terminal; fit: () => void; search: SearchAddon }>();
+        const view = useRef<{ terminal: Terminal; fit: () => void; search: SearchAddon }>(undefined);
         const [filesOpen, setFilesOpen] = useState(false),
           [filesPrepared, setFilesPrepared] = useState(false),
           [filesBusy, setFilesBusy] = useState(false),
@@ -851,7 +848,7 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
         const [failed, setFailed] = useState(false);
         const [attempt, setAttempt] = useState(0);
         const [channelReady, setChannelReady] = useState(false);
-        const pendingPaste = useRef<{ text: string; review: TerminalPasteReview }>();
+        const pendingPaste = useRef<{ text: string; review: TerminalPasteReview }>(undefined);
         const [reviewPaste, setReviewPaste] = useState(false);
         const [inputRejected, setInputRejected] = useState(false);
         const searchInput = useRef<HTMLInputElement>(null);
@@ -873,8 +870,8 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
           return () => clearTimeout(timer);
         }, [interactionFeedback]);
         const [suggestionState, setSuggestionState] = useState<TerminalCommandSuggestionsState>();
-        const suggestions = useRef<TerminalSuggestionOwner>();
-        const dropOwner = useRef<TerminalFileDropOwner>();
+        const suggestions = useRef<TerminalSuggestionOwner>(undefined);
+        const dropOwner = useRef<TerminalFileDropOwner>(undefined);
         const dragDepth = useRef(0);
         const [dropActive, setDropActive] = useState(false);
         const [dropState, setDropState] = useState<TerminalDropState>({
@@ -901,7 +898,7 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
           pointer: TerminalPointerPosition;
         }>();
         const [normalOpen, setNormalOpen] = useState(false);
-        const normalSnapshot = useRef<string>();
+        const normalSnapshot = useRef<string>(undefined);
         const normalElement = useRef<HTMLPreElement>(null);
         const normalClose = useRef<HTMLButtonElement>(null);
         const releaseNormalContent = useCallback(() => {
@@ -2083,7 +2080,7 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
               {normalOpen && (
                 <section
                   className={
-                    'terminal-normal-buffer ' + (interactionStyles['terminal-normal-buffer'] ?? '')
+                    'terminal-normal-buffer ' + 'ax-terminals-interactions-terminal-normal-buffer'
                   }
                   aria-label={props.t('terminal.normalBuffer')}
                 >
@@ -2106,7 +2103,7 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
                   type="button"
                   className={
                     'terminal-recording-indicator ' +
-                    (toolStyles['terminal-recording-indicator'] ?? '')
+                    'ax-terminals-tools-terminal-recording-indicator'
                   }
                   aria-label={props.t('terminal.stopRecordingLog', {
                     fileName: session.recording.fileName,
@@ -2162,7 +2159,7 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
                 <div
                   className={
                     'terminal-action-feedback interaction-feedback ' +
-                    (interactionStyles['interaction-feedback'] ?? '')
+                    'ax-terminals-interactions-interaction-feedback'
                   }
                   role="status"
                 >
@@ -2172,7 +2169,7 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
               {interactionMessage && (
                 <div
                   className={
-                    'interaction-feedback ' + (interactionStyles['interaction-feedback'] ?? '')
+                    'interaction-feedback ' + 'ax-terminals-interactions-interaction-feedback'
                   }
                   role="alert"
                 >
@@ -2306,7 +2303,7 @@ export function installTerminalUi(ctx: Context, model: TerminalsModel): void {
               {session.kind === 'local' ? 'Local PTY' : session.kind.toUpperCase()}
             </span>
             {session.state === 'ready' && (
-              <label className={styles['status-encoding']}>
+              <label className={'ax-terminals-status-encoding'}>
                 <span>{t('status.encoding')}</span>
                 <select
                   aria-label={t('status.currentEncoding')}

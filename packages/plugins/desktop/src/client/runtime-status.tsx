@@ -13,7 +13,7 @@ import {
 } from '@axterm/ui/controls';
 import type { DesktopRuntimeModel, DesktopRuntimeState } from './index.ts';
 import { dictionaries } from './runtime-status-locales.ts';
-import styles, { cssText } from './runtime-status.module.css';
+import { cssText } from './runtime-status.css';
 export function runtimePresentation(
   facts: DesktopRuntimeState,
   connection: ConnectionState | undefined,
@@ -58,7 +58,9 @@ function installRuntimeStatus(ctx: Context, model: DesktopRuntimeModel): void {
       <Dialog>
         <DialogTrigger asChild>
           <button
-            className={toolbar ? styles.control : styles.summary}
+            className={
+              toolbar ? 'ax-desktop-runtime-status-control' : 'ax-desktop-runtime-status-summary'
+            }
             aria-label={t('details')}
             data-runtime-details-trigger=""
           >
@@ -108,7 +110,7 @@ function installRuntimeStatus(ctx: Context, model: DesktopRuntimeModel): void {
         return (
           <>
             <button
-              className={styles.control}
+              className={'ax-desktop-runtime-status-control'}
               data-runtime-reconnect=""
               aria-label={props.t('reconnect')}
               title={props.t('reconnect')}
@@ -128,8 +130,12 @@ function installRuntimeStatus(ctx: Context, model: DesktopRuntimeModel): void {
       function Health({ t }: PropsLocale<'runtimeStatus'>) {
         const { status } = useRuntime();
         return (
-          <span className={styles.health}>
-            <span className={styles.led} data-runtime-led={status} aria-hidden="true" />
+          <span className={'ax-desktop-runtime-status-health'}>
+            <span
+              className={'ax-desktop-runtime-status-led'}
+              data-runtime-led={status}
+              aria-hidden="true"
+            />
             {t(
               status === 'ready'
                 ? 'connected'
@@ -153,13 +159,18 @@ function installRuntimeStatus(ctx: Context, model: DesktopRuntimeModel): void {
         const { status } = useRuntime();
         return (
           <>
-            <div className={styles.identity} role="status" aria-live="polite" aria-atomic="true">
+            <div
+              className={'ax-desktop-runtime-status-identity'}
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+            >
               <h2 data-testid="runtime-state" data-state={status}>
                 {t(status)}
               </h2>
             </div>
             {status === 'degraded' && (
-              <div className={'runtime-wait ' + styles.runtimeWait}>
+              <div className={'runtime-wait ' + 'ax-desktop-runtime-status-runtimeWait'}>
                 <RefreshCw size={24} aria-hidden="true" />
                 <h2>{t('degraded')}</h2>
                 <button type="button" onClick={reconnect}>
@@ -167,7 +178,11 @@ function installRuntimeStatus(ctx: Context, model: DesktopRuntimeModel): void {
                 </button>
               </div>
             )}
-            <span className={styles.railLed} data-runtime-led={status} aria-hidden="true" />
+            <span
+              className={'ax-desktop-runtime-status-railLed'}
+              data-runtime-led={status}
+              aria-hidden="true"
+            />
           </>
         );
       },

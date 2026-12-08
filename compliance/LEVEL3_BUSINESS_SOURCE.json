@@ -598,7 +598,7 @@
       "sourceSha256": "45921fbba833db98692d64ecaca36506bddbd0edd866de38e873a62b38ed0345"
     },
     {
-      "path": "packages/plugins/workspace/src/client/workspace.module.css",
+      "path": "packages/plugins/workspace/src/client/workspace.css",
       "source": "apps/desktop/src/renderer/src/styles/axterm-shell.css",
       "sourceSha256": "898303272b36b5c7d09836e3e135e04a26898342d9cdaaf068f21f162f982dab"
     },
@@ -653,7 +653,7 @@
       "sourceSha256": "297d8939515b735a0fa7508ea7d7f35214ec98ee6826fe43cd05155ad041a96e"
     },
     {
-      "path": "packages/infra/ui-theme/src/client/tokens.module.css",
+      "path": "packages/infra/ui-theme/src/client/tokens.css",
       "source": "apps/desktop/src/renderer/src/styles/axterm.tokens.css",
       "sourceSha256": "f389e296a38374a4f5f4d29d0a86cc8e89cbb9a5bc8ddddb06588a7ca58a5cb0"
     },

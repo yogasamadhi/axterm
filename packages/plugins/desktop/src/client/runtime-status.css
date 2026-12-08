@@ -1,0 +1,75 @@
+.ax-desktop-runtime-status-led,
+.ax-desktop-runtime-status-railLed {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 6px;
+  border-radius: var(--ax-radius-circle);
+  background: var(--ax-color-warning);
+}
+.ax-desktop-runtime-status-led[data-runtime-led='ready'],
+.ax-desktop-runtime-status-railLed[data-runtime-led='ready'] {
+  background: var(--ax-color-success);
+}
+.ax-desktop-runtime-status-led[data-runtime-led='degraded'],
+.ax-desktop-runtime-status-railLed[data-runtime-led='degraded'] {
+  background: var(--ax-color-danger);
+}
+.ax-desktop-runtime-status-railLed {
+  @apply fixed;
+  z-index: var(--ax-layer-desktop-runtime-status-railled-z-index);
+  right: 16px;
+  bottom: 9px;
+  @apply pointer-events-none;
+}
+.ax-desktop-runtime-status-identity {
+  @apply absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  @apply overflow-hidden;
+  clip: rect(0, 0, 0, 0);
+  @apply whitespace-nowrap;
+  border: 0;
+}
+.ax-desktop-runtime-status-summary {
+  margin-inline-start: auto;
+  color: var(--ax-color-text-muted);
+  font: inherit;
+  @apply whitespace-nowrap;
+}
+
+.ax-desktop-runtime-status-health {
+  @apply inline-flex;
+  @apply items-center;
+  gap: 6px;
+  @apply whitespace-nowrap;
+}
+
+.ax-desktop-runtime-status-control {
+  width: 32px;
+  height: 38px;
+  @apply min-h-0;
+  padding: 0;
+  @apply inline-grid;
+  @apply place-items-center;
+  flex: 0 0 32px;
+  -webkit-app-region: no-drag;
+}
+
+.ax-desktop-runtime-status-runtimeWait {
+  @apply absolute;
+  z-index: var(--ax-layer-desktop-runtime-status-runtimewait-z-index);
+  inset: max(38px, var(--ax-native-controls-height, 0px)) 0 24px 40px;
+  @apply grid;
+  @apply place-items-center;
+  align-content: center;
+  gap: 9px;
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text-muted);
+}
+.ax-desktop-runtime-status-runtimeWait h2 {
+  margin: 0;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-title);
+}

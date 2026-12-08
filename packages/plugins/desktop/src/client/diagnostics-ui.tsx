@@ -4,11 +4,11 @@ import type { PropsLocale } from '@axterm/ui';
 import type { DesktopDiagnosticsModel } from './diagnostics-model.ts';
 import type { DiagnosticExportCommands } from './diagnostics-commands.ts';
 import { dictionaries } from './diagnostics-locales.ts';
-import styles, { cssText } from './diagnostics.module.css';
+import { cssText } from './diagnostics.css';
 const cx = (value: string) =>
   value
     .split(/\s+/u)
-    .map((name) => `${name} ${styles[name] ?? ''}`)
+    .map((name) => `${name} ax-desktop-diagnostics-${name}`)
     .join(' ');
 type Translate = PropsLocale<'desktopDiagnostics'>['t'];
 function DiagnosticsPanel({

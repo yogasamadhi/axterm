@@ -12,6 +12,6 @@
   "firstParty": {
     "license": "Apache-2.0",
     "licenseFile": "LICENSE.AXTERM",
-    "scope": "Axterm-authored workspace contracts and browser controls; no upstream or Radix source was copied into the controls. Radix remains a declared dependency with its own notices."
+    "scope": "Axterm-authored workspace contracts and browser controls built on React and standard browser APIs."
   }
 }

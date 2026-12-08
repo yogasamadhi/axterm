@@ -15,12 +15,11 @@ import {
   type ProfileDraft,
   type ProfileCredentialField,
 } from './commands.ts';
-import styles from './profiles.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-profiles-${name}`)
     .join(' ');
 type Protocol = 'ssh' | 'telnet' | 'vnc' | 'rdp' | 'ftp' | 'spice';
 type SecretKind = 'password' | 'privateKey' | 'passphrase' | 'certificate';
@@ -266,7 +265,7 @@ export function ConnectionProfilesPanel({
           onSubmit={(event) => void save(event)}
           data-testid="connection-profile-form"
         >
-          <fieldset className={styles.formBody} disabled={saving}>
+          <fieldset className={'ax-catalog-profiles-formBody'} disabled={saving}>
             <div className={classes('connection-profile-basics')}>
               <label>
                 {x('connectionProfiles.name')}

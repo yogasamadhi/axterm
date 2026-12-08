@@ -31,12 +31,11 @@ import {
   type BookmarkTreeSort,
   type BookmarkTreeRow,
 } from './tree-model';
-import styles from './bookmark-tree.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-bookmark-tree-${name}`)
     .join(' ');
 import { calculateVirtualWindow } from './virtual-window.ts';
 const rowHeight = 26;

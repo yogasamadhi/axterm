@@ -3,7 +3,7 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "axterm production dependency inventory",
-  "documentNamespace": "https://axterm.dev/sbom/0.10.0/005a3adb3c0ad955f2836f1f4cee4ffac921a843691dd12464c40212b000099a",
+  "documentNamespace": "https://axterm.dev/sbom/0.10.0/b6728499dcf751e271dc5c2aa58a4c33b9b2905dfa81c650b1c45eaf48f80ef2",
   "creationInfo": {
     "created": "2026-09-21T00:00:00Z",
     "creators": ["Tool: Axterm production SBOM generator"],
@@ -18,6 +18,7 @@
     "SPDXRef-Package-8604e5efa096aedf9efd3b6a766f71f36a2e7321a77aba7bc9f4d76f1646ce7a",
     "SPDXRef-Package-8f247232e52f006d52bf3fff45248bba9adf166801a4dd9e584f8040f7c8c0e8",
     "SPDXRef-Package-e07e2d3ab1630b2498feee2abbb2bb5ef56f2ac947a3a92509d3457fec5227fd",
+    "SPDXRef-Package-164bdc16c86e101e5e6da98fe597b3e8642de730f585694ba5957becb0343723",
     "SPDXRef-Package-7e1e367b3987a899900fa03e7e362070bad29ec0f74f1a7ee503e1ede74f3a4a",
     "SPDXRef-Package-3eee979dd5848c2c84f6035a563a14d4ff5163ae18e73a6dda20702371842bf9",
     "SPDXRef-Package-46e9ad675b867538aab9c0348cf9a1f53b3cb11633758b5075e58740ab96e731",
@@ -40,23 +41,19 @@
     "SPDXRef-Package-ef59a56bff9ca91b248a4845f31338b958e6edcad582daa1f458d0106aa5464b",
     "SPDXRef-Package-2830f736fd866104b51455b9a8a299b71dac5916286d33e24dcf23bf7b3e3d98",
     "SPDXRef-Package-56e4856f39289c06a8eca235fea9b19067622201145d41afc2230e01b0dd48af",
-    "SPDXRef-Package-4f945bfb80f1d5bb6c4df4a1c97be938ba0fa3e71dfd6a4a39b8ac7b5bd2f11e",
-    "SPDXRef-Package-0d6e6a82678767d351f7977d69bbda24981b170672861091fbfb0110e5f072bc",
-    "SPDXRef-Package-0b3c74ce1af9d4eb685bdd17b8fd4e0f8c0cd57268157cca6a95d8a13d7ed987",
-    "SPDXRef-Package-f8bd81027d2f611d31a73fc4a2fc877e2834dc7f4ca31fc520add6a73d8a5545",
-    "SPDXRef-Package-689de6e51c7aa5f06a8c4e7b5bc57ad10b336b84e8c58e99ddf9734dbb941f00",
-    "SPDXRef-Package-17f34dc9ea1b392dc4d485111549d538fd2a7bbc0fbcd69f8b7b8e2f0f49c4cf",
-    "SPDXRef-Package-5bee92a8b6b86dea294c6ba2c417468325f02b8fc88d977c67acdfdf5a838a9a",
-    "SPDXRef-Package-30992fcec3109f94fe523d5592979b08ee050accc105d24edb81ce94ecf55fda",
-    "SPDXRef-Package-e88f15707e94c6ad0d44764601712380c6e326feebdcb061ba863d2734a1507c",
+    "SPDXRef-Package-89d72a30adc31ac9e899e8c137702b7bbe42d6811f9e3f5414f7e0a4140aedd0",
+    "SPDXRef-Package-e1d62f7d99bdb6a6e59488fa7853ac00647c387048ec7f213f65400b39ff3b36",
+    "SPDXRef-Package-ba568e37bebeaf56317e6082c074167ba9e3e3c708d3e30a69525fd8cfea3c48",
+    "SPDXRef-Package-a4696db4e79e8e5bb22a2435ff3b88fd2b93238fe3498b09ded34475dd9b0331",
+    "SPDXRef-Package-e765d0b21997b57e45571d7ea2dec28c010468277d6668a0ae03580fbce24c83",
+    "SPDXRef-Package-25afcd195a3dcc4e71082d74854fd2a4fbe653199113234384d665bc0f176684",
+    "SPDXRef-Package-997c4eed1999bbb39d93333fd9cb87be421848efb55867c2ab27ea06cc17de9e",
+    "SPDXRef-Package-156ef05a811591b6167766d7305bba7a57e700f1e6474fab6b019172a38dbbe0",
+    "SPDXRef-Package-cdca2ecc8bfa18606a971a7cde48ede98245526d9cd880bc4e9638fa5fac20c8",
     "SPDXRef-Package-a699e12abee3895fa6a8a00880d0e2ad9d64d1429399de6ef767ca41732903af",
     "SPDXRef-Package-c9bce2468d6ed419956fa525c6d786eaf57cc3c1a4d33acfcee7d3a1007ab4f8",
-    "SPDXRef-Package-257a8d56629aa22ac1fd1c6e8d4317c69583f3172eb5387e8c22b80cd842bc8f",
-    "SPDXRef-Package-3bed8ce01ad4c46ac84aadf06dc42e0de2daee9155220649faff1a318b897004",
-    "SPDXRef-Package-718b9e217e22e4f410fe81fcc96fb2edbe2624aa2298f2a8c1b3dc22de982445",
-    "SPDXRef-Package-6545ccf2ad2b434076d95785fd1a27944adeeb2a38d69c67b91e2f6636abd470",
     "SPDXRef-Package-35bf8cee0dbfb8420832e59a70bae7042cc74d7b0425d9780a71f8b855d00a8c",
-    "SPDXRef-Package-7895ab876422bb30a1e093851fe87b568d5a28a2d8073931f9d176a805f6656d",
+    "SPDXRef-Package-b0f134660f5643dc2a82d3e7efbddb8fbb9474e768b1b578fab8711f55c6aa55",
     "SPDXRef-Package-f7ea002629801079d102539e0b881cdfc345d084d272f2578708938220f3cd44",
     "SPDXRef-Package-86b6f637f666f7a40a3421ba33f0ccef1af8ea788ae75085c8b39b7210f882e0",
     "SPDXRef-Package-d3e4f1e85c6fcf978f220cd1ef3d2ae4c1d11168dd74afc77b5c0d3e785b5e99",
@@ -79,66 +76,6 @@
     "SPDXRef-Package-9955d3e8d9b18ccf5166daa7a2c10ffefc6b29eb910d672f036e1fe6410a1e40",
     "SPDXRef-Package-0086ada86bacc4e7c7c35668737547d45617789435354a2a22c75d8bbca87a92",
     "SPDXRef-Package-cdd222248eec138ca530c837e23531e88972756e84c92be4bbcaba28511e00ce",
-    "SPDXRef-Package-5949a3d47c90403a3a14825fd7dbe3ca6b63966866055ff9c2c4591357022715",
-    "SPDXRef-Package-b713719da3a841cf723d6a507876549af643c44dc5b7f32e4a07f2201e73a4b4",
-    "SPDXRef-Package-d11513f222a52aa4cbed2c12cab3a6a58637be26fb2aa24794038f79babd8a92",
-    "SPDXRef-Package-21ad5bfabdf9fe3637098a5e8acf256e355fea1aeff87c5ed638e1d51b9b2371",
-    "SPDXRef-Package-a2a24a15e4a0be0db37aecb4c3b3e053908ce362d54029a099c294060c7f48e6",
-    "SPDXRef-Package-d0cdf59b1b005eed29227142a745099c2d653fc5e1ba0ea1a3b5ea74271346b5",
-    "SPDXRef-Package-13a73790c1697285cf45db6b3bbb8b0c6845b0048f09cf8b01a6620ed69507b0",
-    "SPDXRef-Package-a95b96134fefc46c656236680dfe80c91c9fa3554db71092b81c42d9d4e3b899",
-    "SPDXRef-Package-e200a87b3acc480675da0c6ab175f94e90b503644fa9a6ebff91bf8614126b85",
-    "SPDXRef-Package-00ffe6aa0088c38cc91bc97f5e3c32ade2eeb5a3a341e083e9bc40d58a625b3a",
-    "SPDXRef-Package-d7ab53d04be67e37c4b1f0757c737f6fc44aa833d2a0f17ae66325d930388af2",
-    "SPDXRef-Package-7acc2cda3424f85853169414fea2d960e18d8b8231c5b76c75913cb60030db39",
-    "SPDXRef-Package-17f279d94bcddd560b5b065e3a56347a999522e6129e2767e0c3f09d8b1c711c",
-    "SPDXRef-Package-9b627a2855854cf7e8b223649d13b7c73f3b793c0eb9cab52b2b1ecc17bed580",
-    "SPDXRef-Package-ecc47eb237e6f0ff4e16241c9c49721336c0308ca17dc7d1cbbdd4d636393528",
-    "SPDXRef-Package-0db1bbcaf68a22712f53e8d2eca50551053c36e92b28657345a1b5ca5ba32598",
-    "SPDXRef-Package-bbe2c82098f7df60e53fc4483f84c1369dead3ea84880a03fa11b5462d966b07",
-    "SPDXRef-Package-f85858924390fb34af01df79ff77b1280f14bfa4ba71bf35c8075ed5ca93e09a",
-    "SPDXRef-Package-22dc3613f07b57f8ec9e0107c6a9ac1949c8f0943a7e45a56a504f773ac73259",
-    "SPDXRef-Package-e921809567894306c9a706ff2cd850adefbf54e8580bb54233261f93ddfa3b3d",
-    "SPDXRef-Package-1ad818c0bef70bb245811d6e7e62fbf84899090f90f8fcc3e68a8251eb942355",
-    "SPDXRef-Package-6ffc1a39f8c6b55ebaf91ce66013c598c14d4dc0513a11ada88a6fa106901cba",
-    "SPDXRef-Package-8609eee5282b6921c46736597f45ae47fe09f9471d8e729b04afab9ce82c573c",
-    "SPDXRef-Package-9bfb7beffb980249c20516fc3982ea083a1988ba73cd54337718bf8b4a20b78c",
-    "SPDXRef-Package-e672fa248d3b56c2cd405d1c948fc67da3c1f0d6a5a8aaad14b864795e4917ca",
-    "SPDXRef-Package-e0cb467b75d267ac965f1071e6a1c6f986edb6846cda72b1628dd210a1adac22",
-    "SPDXRef-Package-47671ef005cff451799dddde69e1f04647fc1517c5f973abd357e6b91d35e078",
-    "SPDXRef-Package-d0443d817228704820181f8a89961242461ad57b2058eb6b8bca760b407fe7f7",
-    "SPDXRef-Package-be49c99fd747bdce7c33bf10602bb48833affa43df8477981aaeb497f2a8cb3c",
-    "SPDXRef-Package-c954f5e8e55a1ffff23030fc8bc7b043599bd4cac3616e816c6860bafec1ee88",
-    "SPDXRef-Package-96d5f5e6500fb5de897dab98e20770637ad96ed2bd28489de152eb6b59af2116",
-    "SPDXRef-Package-020d749284fe4f842fe19d26e80647e52b071f8863e5a861026aef9032f601d8",
-    "SPDXRef-Package-906972032f9893867d9769429d5fc385628fdf2300aef78b4cc984e976b10951",
-    "SPDXRef-Package-b1e3ca8306a48cb09457a1326dd1d41d16a7e8b50f3bf7e0307ec69d7f388920",
-    "SPDXRef-Package-abb7e1d437a8d96f6c731acde1946d633f13635ef2a5f981fe85bd23cce25b63",
-    "SPDXRef-Package-6803e21f0f37de9d594228301fa9984497b14c47270c9879fa02d832f54108c3",
-    "SPDXRef-Package-59c101666ab3ce367eabc53bc748ac8e2e283c59bdc4f886e56102ef2159bfb7",
-    "SPDXRef-Package-c6f0246d3921a43c695ba464ca7c7337640c3cd40c6de86f5a473d1e70f897b6",
-    "SPDXRef-Package-068ce99b2fdaf415534a350a0b075c6debdb140f8ca5c159046b22066edbe2dd",
-    "SPDXRef-Package-2f2d3443134cd91fd59402c2cf65809aa20418a834b8c672a9f98b0567c2a839",
-    "SPDXRef-Package-c757b4467e28d2489bcdffdd135b71be476bdca42f35902e2828b4bcc85ded54",
-    "SPDXRef-Package-fc78408e3c7b9c46489a1af02932e1d25a63d5d9a97ee2c07a17ec1b97883b94",
-    "SPDXRef-Package-a9366a1d5be239ea66180bcf2506b2bd92812a622448962784fa9d77d45ef9bb",
-    "SPDXRef-Package-03df2058306bdba3949e3144a27c7e7993791cdaed0c64c74d17c6540eac5102",
-    "SPDXRef-Package-61be863616828d40e20384e8ead31a8758ee3d155700c3950e582f726f0ec76b",
-    "SPDXRef-Package-f77910b2ef231879d8064b19fa34016de037ea858d85682e39ef46f5d7a18fab",
-    "SPDXRef-Package-dcd5cc6a6ba35578cde991b2d1b40b7e811334d83cc8fe79cd8cfeba98beb190",
-    "SPDXRef-Package-97ad125db0a74c61d813f1ff23150de7123ff06a23dc716c621690ae06667100",
-    "SPDXRef-Package-8dc87592453f0bf1f985db211b991f47bba37ace908ab392314afbc326e808fc",
-    "SPDXRef-Package-f8b19d2f0fbae75fd9d7916b855f364be3a9cbd26cd4af27160840bdfcf80823",
-    "SPDXRef-Package-47c4c8bbbc741b09a3278e2da7f8d6e5572e86078a928bb5df1bf86650438ee8",
-    "SPDXRef-Package-7c8c850b9404e11e0f74bb295c561ed2ac3c6202c2f8bc6c2f88396e55585416",
-    "SPDXRef-Package-018508efa82197001ec00b02471f3cf415b1a1f94727cfd197507a2ca7ad57d1",
-    "SPDXRef-Package-b7e5f5e0edcdc2cac82e5d7f5c4b62e84e804e0f1ea360077097fca6667e0255",
-    "SPDXRef-Package-52b0a89da821b5ab2e37d8cc0b31dab868a18cacff53cea3c1bc0ed84914d522",
-    "SPDXRef-Package-81bf724c5790bfba66ff3ba587ff5a496c93d129803f358f9eef00151ff3fe84",
-    "SPDXRef-Package-ef8d755c421f6f5d58340431363d60c92128dcaf72e6bca828bea52b9824b0a2",
-    "SPDXRef-Package-d4b382028868669bf0889db78d6970cf64affe488ac11651878b2c96af083271",
-    "SPDXRef-Package-493f79bfb3a5e4b9addfae7b66210768a93d28d90b5808c3254b468f93831f69",
-    "SPDXRef-Package-10627f0a40f831dcb063ac2c1d51995009718c489c6f07aa6ee61d2e9c3347c3",
     "SPDXRef-Package-175390103198099f26e105050ad79c1b61cbfcc61777d28ecaa68ae6bf339313",
     "SPDXRef-Package-4f64dd4dda0a486994ad8cba7f12d12a3fecb9ab50eb48fea332f124b687ecba",
     "SPDXRef-Package-b6563e61cff08029782b0562b03a84eb0ebc2f2ca4d4533b01167b073c84edeb",
@@ -178,8 +115,6 @@
     "SPDXRef-Package-9c1c207b7da0ab9a911692db6f15d3ca84762f0747e8441b68dc9a89750187a8",
     "SPDXRef-Package-1606ae6d2317b9fcf5ae156551255e33a8a3eaf766c6862a8821c133f38aa2e0",
     "SPDXRef-Package-040364c456f598bac0732a14ff35df84d4c513b505ae5f1775c7c622600f4970",
-    "SPDXRef-Package-86a0fa9e00e5202bfb2ef2f7e6db59820c7fbdee886e84eaa458c1d76c7b5c4b",
-    "SPDXRef-Package-8225627ad2ca62cb67acb932295f9b22ca455a431a306009c57e1fd9f18e9e7b",
     "SPDXRef-Package-22473241b6b82df91b0833cb8ce6b4807647439df63e99a84e7e1b5bef5183fd",
     "SPDXRef-Package-050e7ad5863a5590f2cfae738a6f1a209c7bca57335afc12c9cb52006c350a7f",
     "SPDXRef-Package-7995785d51f4c4ea933d3ee4d90a66ae4f8c5d68cc12d4a849bf746f7aee2f6a",
@@ -192,20 +127,18 @@
     "SPDXRef-Package-87ce48f4182d9fb9c7514ffa4f677dc74e3ce49e775d6e9f111f29e717f66f58",
     "SPDXRef-Package-58d149d0f980fbb5172da0bad2a7dee5b5c4d750b6d131246b27729d4fb9e7ac",
     "SPDXRef-Package-da25558e3554bee4442a70fef24ebc3325b0dd72df856c53a71b0134beb607ea",
-    "SPDXRef-Package-2457e03ba749ae443f3109cd567d25c4d66c15bf8d6aa49559d183a2aa5224dc",
-    "SPDXRef-Package-df8e45af2f333c8b23211e520c4a1fae449a7a3d0d1e4db532e6307891c09a06",
     "SPDXRef-Package-bd21554f1f85aefbe2d76211fab6663c13109f02cf14ee8f0e6a6e9f7bac7ef2",
     "SPDXRef-Package-55f1e8249dc15bc5a8bd1a3ed9ee4ab8ce777dbb65be4d20e760132424fed44d",
     "SPDXRef-Package-6316ac108f942d5dcbe382e4cc745a93b6eaad10fe95aac6986a65076849b71a",
     "SPDXRef-Package-426044d1563afaf217f0f32548a7886c1391fd8c3ff941ee5b8e6443f67c75f4",
     "SPDXRef-Package-655acae1a6efbd91a535c0a38e89379b438927a72b5ff090bce08e3b4a9a4c1f",
     "SPDXRef-Package-81bb18e2df87993b64b65c1aad1e8c2c62d75809d3bd1587f35e39b22134702a",
+    "SPDXRef-Package-b42181993a3cf0f4dcd4820096db83696ed374a7a8d2eb0900d94886d74ace86",
     "SPDXRef-Package-8b7bccd42ba13dd295e16524b013d13600ffe0aa2ffd02c0c0ded74a357a548c",
     "SPDXRef-Package-48f9fdeff5adcfb4cd787af9789059affd06ca077be066feec115fb5b0573012",
     "SPDXRef-Package-eb635f795b1651a714fe03da1e6bc54ff0fb75aa9a0b1f6c9750fe4012491f52",
     "SPDXRef-Package-534581962e4a203fe50884ead0b94bc87e6b41f501d0523b5d1ea9de16ff0f54",
     "SPDXRef-Package-302cece6e915e5e7b33ea05962c42369e368c8b4966fe1c10706ce6b7b1a2df4",
-    "SPDXRef-Package-67d35163c02c39e01152b67a542b26fd0a0858bb21eb1fa41dc17e071eff49c7",
     "SPDXRef-Package-34c5456d550ce73a690e77919b4bffa31b511df89e47a829a2d1f14825995ef4",
     "SPDXRef-Package-a254eaff18a32a60f3759db4a22d8658c30d84239c5f8928f01e4ad604d50609",
     "SPDXRef-Package-cba77b9455057a03df5e24c469856bfc5a8d9e23c504e7ca2c250cc8652e2f70",
@@ -218,7 +151,6 @@
     "SPDXRef-Package-b0534896a4890a557de88e6bcbe8deece62de331580c2926a6323ca464162363",
     "SPDXRef-Package-fc0c54344f42f2aa192ca54d3232796951bd9493a4e18b45420f7fcf075fb41b",
     "SPDXRef-Package-e51bf0b3312dc536a8318a0f69ed7b698b393020689ee7be8e8f5ed4ba93f984",
-    "SPDXRef-Package-8f2524656ba3776e2b95a81220319bcf559b9811785c15e7a88d11ed7b623991",
     "SPDXRef-Package-7bce87f5b70c7c7bbbd142e5b15734e21bae3fb4493eded9da10c5199226bff6",
     "SPDXRef-Package-bc525f112c6322d9b2039e72572c332c3c82ee3d36f6ab21572f30b9ab41a85b",
     "SPDXRef-Package-70d2ad40c83dc837eba5b6d0161b10ae381b953c2d9b8b97106c571a4283c3ee",
@@ -230,8 +162,8 @@
     "SPDXRef-Package-c234e16f6b8f5f76fe6d7704a39396ae4d856d8f095350613c0729e3b920d252",
     "SPDXRef-Package-7fa21df63da78c4af5fe44f23a14b1f3f808f170fa9d69e7714be865957803bc",
     "SPDXRef-Package-0fb011080e5ad9ad69ead5087d60bc3713e0d561339fd322f5c680df1a70935b",
+    "SPDXRef-Package-4475801aadd1c0b4ca67c228c472e052eb4ed8a7d2f45109b8d5fefdee6f42e8",
     "SPDXRef-Package-8828828017c2f14e0900f6b8a984d1141ff9b43a00d71ebec68af5b7292d6caa",
-    "SPDXRef-Package-3caa3ddc5f03591fb39575abed0c69af1988a97dc2578830d0cc39bee1a8de6a",
     "SPDXRef-Package-438b0a88f4235e71e56f0f80163e569cece143bdc50ca91ccc81ae40b4de6d01",
     "SPDXRef-Package-b754ea5da2692342cad35b56f31119aaaea0b9c8af3650b2505ed95a161583f1",
     "SPDXRef-Package-8e71e85979e4de4994e6cb761e7deaa7c751f145c486e747f20920ce6c84efbb",
@@ -241,7 +173,6 @@
     "SPDXRef-Package-58c3994230bf5e5ab51fe7651cf40962e20478fd4bdd5971d299b6b5196365d0",
     "SPDXRef-Package-ecba708c59c5ced77ea52281739e393cdcc1e5fadcc81454d218ed08cce637ae",
     "SPDXRef-Package-81c29de44a74e9b20e7b2ecefce8cb8ca096cc0b61b9f54a988907bb7a93cd7a",
-    "SPDXRef-Package-44fd2d42b88d4d09c53d320d040eee8efb70623bc92a4abf72783610b8a004e7",
     "SPDXRef-Package-81762118ba6c276661322342497e2709064b88f365ec84a3961c5bc4821b43ec",
     "SPDXRef-Package-9cc1f764ca47f63d7dde12712115c38f11bf56935175600fa0e7a01d449463bc",
     "SPDXRef-Package-665e213260d2090cb72b216f716e60b2e5675404998535fe19f155fc30ccee8e",
@@ -254,21 +185,22 @@
     "SPDXRef-Package-290df539cc67e273bb327703384196d0624d8be685f72175648b1294f16492ce",
     "SPDXRef-Package-16a9659a3d6cf3bf2eccc5a3c3b88c6167b9b8ef188a3f3bb54f0c3357797dcb",
     "SPDXRef-Package-eb36a8c17f61a8d86c47bb7605a62bf9af3f0cc1d0de63de7ee005dfd0c9b443",
-    "SPDXRef-Package-f85c5ad69825bf7df80681ee439343a7511c85396406e9b1b1102ef2277e5845",
-    "SPDXRef-Package-fc1c712cfd03815edfd93af7bc04a227fad068deb51a2d0ba6a121153d8365c4",
-    "SPDXRef-Package-f4c08acfdee0cf398aa9213c825fa789a17f2c7b243c0150d60eeac0ed251337",
+    "SPDXRef-Package-09779c9c6b4749f820889082b0f24ab4eb741ccafd842063e37f3d3198528c72",
+    "SPDXRef-Package-82a9177fe5003217b78a076f9498b8283b5cfe35af266778258a7bbcf33ae770",
+    "SPDXRef-Package-36df4efb978b4b8aea2085659043a2e35658f61eacea1b71b49746028b703934",
     "SPDXRef-Package-51ccf6dc5aee01438ee43a5be8d13f78d0870eb6961576b225ad86b78ea99bae",
     "SPDXRef-Package-590e287148c386077aacc8034484650007f28834f7a229fedfad613143f24d65",
     "SPDXRef-Package-2274221b1ce88cd1de764695b28cf908b738b396e453071374f9e1f57518598a",
     "SPDXRef-Package-079c6e75496aa495b2cc4056da218028a81b0b78ce46fa44b4385251d4c711f6",
     "SPDXRef-Package-082c4ad9e77055842bff675ebe134c0b7962505e073130a47fae712589b206ea",
-    "SPDXRef-Package-52851a07d1c0116b68f819869c4b6f0f514e7ba6f11fb624e172da93e2203cb7",
+    "SPDXRef-Package-af1c625bcbc9b9de182537f948aed32a1dc243ab1c1901d883bc0c0c0c2eb324",
     "SPDXRef-Package-a7c45e17ffc0597ed82affce041bc2cbe0548daa242d70b2b17809419b276c8d",
     "SPDXRef-Package-58e489939ed2372ddd67001241c207c974230bec9e4489b575b99cb81d6717d3",
     "SPDXRef-Package-2a35a504462365195f2135c9265373d3f7db0f458673a196264308d759730a0e",
     "SPDXRef-Package-90817b8636d6dcdbedf4096925144961d00be16db2f8b02824bb88711d8a5641",
     "SPDXRef-Package-bdd9bfa00e4cd9ab715b2a14071a6b60773cc538989a429fc5d98770cac98cd8",
     "SPDXRef-Package-05c77157180a912362113a95d764a0c0e6ec9f49429712de3063a60a382e6acc",
+    "SPDXRef-Package-6c5a9f0d653c4061a08fbe3e3eb2cd27a024294c29ef89beb75b3a31fb1f4b47",
     "SPDXRef-Package-d2e39849d28b837f14e2f83f1846ef4f2e50ec806fd77ea67f7ec14880dcdea5",
     "SPDXRef-Package-41d2f13dff630f88618e2d3ecfe20abab0183d6514dc871ab5c236e844a6869f",
     "SPDXRef-Package-2de728052d511f3fb28e6dc9e5c3d71fdad0ec89509a444256a07f82abb4ab8a",
@@ -276,12 +208,8 @@
     "SPDXRef-Package-de55aeccc76d8225d40bb3ca510c0b12b3832f6eb60030d5a1fa2be35682e7e5",
     "SPDXRef-Package-608f56890b901674b05d7cefa7b84c3129edada62474181906413e435411cd99",
     "SPDXRef-Package-b596d289915a877cb482f55bca6363c473feeeb9a4c45d07675f20f37373c14c",
-    "SPDXRef-Package-7b6b9e3227121bafc7fedec861b6fb81b33ccb5619075bfe024c8078a81ab0cb",
-    "SPDXRef-Package-90a63c749b4ea4a8ac5aaf2e9fd50b41588787275eaac9967fbf8f1607bcf2a8",
-    "SPDXRef-Package-23763cf4b338df1e61a149619825d09b531fe955d0e3f89ed83d2581f4591f84",
-    "SPDXRef-Package-b4a29fc0e22b357d676ba1853b9c2e77ab8071aab398aa2ecc2dba569e7eca40",
-    "SPDXRef-Package-37ba414dc579b7979fa8cbe733b0b02449580b7c527f44a3fc2d2d99962f4dd4",
-    "SPDXRef-Package-929855996dbd0c4755f784fb83cbd09e6f5373d95b87899a24c2dc588b89473c",
+    "SPDXRef-Package-e6383477cf2ff3d1d5e7cb848c02194425da3302602dfba97ef90317842277f1",
+    "SPDXRef-Package-5e9e8651fcc51937aba45a5cef1f2924e1cc87e709dfb4b812a8609467968951",
     "SPDXRef-Package-70f5f547322c7542a45fe8b32840c896d0d588c8eec9f6159b2a33d614c65fce",
     "SPDXRef-Package-03acd807ab2ee09f3873875ebd95b5d287023ea5d10e4325c40c51b7716562e4",
     "SPDXRef-Package-9409b61d1fd168311d0935df91ccb138f5afbdff755eca17a95db845b13ec4a4",
@@ -291,10 +219,12 @@
     "SPDXRef-Package-faf4bdd29e0015099b620abe44e930f3d0ce5bf26a9377c3d8a7c4a6cd87722e",
     "SPDXRef-Package-7f445c64616a87bbf4e265bc86b75ae3d00546ee731f62a1a9d4cc5c6869173f",
     "SPDXRef-Package-e88e9412f6f2a0d7c8a2674ea8b80377f439fcd4e5824909f52283d0b92c94d4",
-    "SPDXRef-Package-fa2184e2ee79bdf290ef81d961f30e1898ab3a5b950805521b96b67d163eac31",
+    "SPDXRef-Package-c6ac9b47afcc5bb7c990684332cc13e7c437e068c8dca28ec59a602fc27f8ab0",
     "SPDXRef-Package-4edb9f6bd1562693fab105c3c6d9005b2c0d8a164df33635d060af2e1cdb2e34",
     "SPDXRef-Package-6222ef68554a3308357154b64ea0f6983f04c08d0d429e9fe4edd174fe18707c",
     "SPDXRef-Package-db92cf754f3348a0de88be1a653bf970bf34bec2a97e2263631e9a661e84ca01",
+    "SPDXRef-Package-1382f51b3142e3d74938f9cd1bde13b4c45f2c2aeaf1df38dcc06411ea7d9886",
+    "SPDXRef-Package-7ba8eed6bd5f2830039216036d4ea58418e92b571397978ae7c650821d09e7b4",
     "SPDXRef-Package-1b48def6440a7a2094acea8812d6025f87716c8e6bfab7b793095957964f9653",
     "SPDXRef-Package-99d8087116fb9279d009061c009d5ca201ee273f7ac3578665ad3696236ff50f",
     "SPDXRef-Package-73a97186d0573df35d356e87eb06e9547a65f3712e49b7d4230b0560f6121cfa",
@@ -312,13 +242,12 @@
     "SPDXRef-Package-88dd93b2f504010684f8a9fc795bcf16b7aba364a8ec0454586af21f3aa91ae3",
     "SPDXRef-Package-cf2f071453d6b5707ff21f4186020955eeb3322b6c311e20668a2918e7489fef",
     "SPDXRef-Package-7c5ac99215b1f124f38f95fcf9b2ab20c8464b38d75ccdd172aefc484137f168",
-    "SPDXRef-Package-071f593f5150517f6ce0538e40c891ee17122dca3776e8479837720afcd13c1b",
-    "SPDXRef-Package-b6cbbc73a5f3b59911a009ac2be352027ee4f4495f23a471acd69320ea032fe3",
     "SPDXRef-Package-88244ccb37751331f8cbf253722e499a5a9f869faffc7a72606293752b8e8185",
     "SPDXRef-Package-4fec724a0c922f467a595609dc7584ffa892f8b0c1f66469d69c8bc3e7ea9548",
     "SPDXRef-Package-b46bf642a63f3c27b5675fbe90ad2190befdd3f6810e7aad0e1c8bf379e6c10a",
     "SPDXRef-Package-68ab265a03ada0b0fbaea4d0846400afd5cdd88377c2741af0f95431a8e4e45f",
     "SPDXRef-Package-6a127d7dbc4e9829a99ca7990609964d480877eb06568cec0f2f8c8f0b388037",
+    "SPDXRef-Package-0d7e28a3616448252ddad30a0022d8f7231d3c1f0f58b58b5ef19fad30d486ba",
     "SPDXRef-Package-f559a3bb69fe37cea41c289d013be6fa7d9f6cbd50eb715cdd4cdd3fb0935a47",
     "SPDXRef-Package-b88674c1b5852fa9d5222630b4e7d09d5ac84f27e4772b6e86e76c40b45a7853",
     "SPDXRef-Package-9849523fa633d6bbd96a4e6c2ee0b9d0f7441d9f3313162f138d658cab338b97",
@@ -451,6 +380,24 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/%40aws-sdk/credential-provider-login@3.972.83"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-164bdc16c86e101e5e6da98fe597b3e8642de730f585694ba5957becb0343723",
+      "name": "@aws-sdk/credential-provider-node",
+      "versionInfo": "3.972.82",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseComments": "Manifest declaration: Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40aws-sdk/credential-provider-node@3.972.82"
         }
       ]
     },
@@ -851,9 +798,9 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-4f945bfb80f1d5bb6c4df4a1c97be938ba0fa3e71dfd6a4a39b8ac7b5bd2f11e",
+      "SPDXID": "SPDXRef-Package-89d72a30adc31ac9e899e8c137702b7bbe42d6811f9e3f5414f7e0a4140aedd0",
       "name": "@deepseek-ai/cordis",
-      "versionInfo": "4.1.0",
+      "versionInfo": "4.2.0-alpha.3",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -864,14 +811,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis@4.1.0"
+          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis@4.2.0-alpha.3"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-0d6e6a82678767d351f7977d69bbda24981b170672861091fbfb0110e5f072bc",
+      "SPDXID": "SPDXRef-Package-e1d62f7d99bdb6a6e59488fa7853ac00647c387048ec7f213f65400b39ff3b36",
       "name": "@deepseek-ai/cordis-plugin-group",
-      "versionInfo": "1.1.0",
+      "versionInfo": "1.2.0-alpha.3",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -882,14 +829,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-group@1.1.0"
+          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-group@1.2.0-alpha.3"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-0b3c74ce1af9d4eb685bdd17b8fd4e0f8c0cd57268157cca6a95d8a13d7ed987",
+      "SPDXID": "SPDXRef-Package-ba568e37bebeaf56317e6082c074167ba9e3e3c708d3e30a69525fd8cfea3c48",
       "name": "@deepseek-ai/cordis-plugin-hmr",
-      "versionInfo": "1.1.0",
+      "versionInfo": "1.2.0-alpha.3",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -900,14 +847,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-hmr@1.1.0"
+          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-hmr@1.2.0-alpha.3"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-f8bd81027d2f611d31a73fc4a2fc877e2834dc7f4ca31fc520add6a73d8a5545",
+      "SPDXID": "SPDXRef-Package-a4696db4e79e8e5bb22a2435ff3b88fd2b93238fe3498b09ded34475dd9b0331",
       "name": "@deepseek-ai/cordis-plugin-include",
-      "versionInfo": "1.1.0",
+      "versionInfo": "1.2.0-alpha.3",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -918,14 +865,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-include@1.1.0"
+          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-include@1.2.0-alpha.3"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-689de6e51c7aa5f06a8c4e7b5bc57ad10b336b84e8c58e99ddf9734dbb941f00",
+      "SPDXID": "SPDXRef-Package-e765d0b21997b57e45571d7ea2dec28c010468277d6668a0ae03580fbce24c83",
       "name": "@deepseek-ai/cordis-plugin-loader",
-      "versionInfo": "1.1.0",
+      "versionInfo": "1.2.0-alpha.3",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -936,14 +883,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-loader@1.1.0"
+          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-loader@1.2.0-alpha.3"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-17f34dc9ea1b392dc4d485111549d538fd2a7bbc0fbcd69f8b7b8e2f0f49c4cf",
+      "SPDXID": "SPDXRef-Package-25afcd195a3dcc4e71082d74854fd2a4fbe653199113234384d665bc0f176684",
       "name": "@deepseek-ai/cordis-plugin-logger-console",
-      "versionInfo": "1.1.0",
+      "versionInfo": "1.2.0-alpha.3",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -954,14 +901,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-logger-console@1.1.0"
+          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-logger-console@1.2.0-alpha.3"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-5bee92a8b6b86dea294c6ba2c417468325f02b8fc88d977c67acdfdf5a838a9a",
+      "SPDXID": "SPDXRef-Package-997c4eed1999bbb39d93333fd9cb87be421848efb55867c2ab27ea06cc17de9e",
       "name": "@deepseek-ai/cordis-plugin-timer",
-      "versionInfo": "1.2.0",
+      "versionInfo": "1.3.0-alpha.3",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -972,14 +919,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-timer@1.2.0"
+          "referenceLocator": "pkg:npm/%40deepseek-ai/cordis-plugin-timer@1.3.0-alpha.3"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-30992fcec3109f94fe523d5592979b08ee050accc105d24edb81ce94ecf55fda",
+      "SPDXID": "SPDXRef-Package-156ef05a811591b6167766d7305bba7a57e700f1e6474fab6b019172a38dbbe0",
       "name": "@deepseek-ai/cosmokit",
-      "versionInfo": "1.9.0",
+      "versionInfo": "1.10.0-alpha.3",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -990,14 +937,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40deepseek-ai/cosmokit@1.9.0"
+          "referenceLocator": "pkg:npm/%40deepseek-ai/cosmokit@1.10.0-alpha.3"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-e88f15707e94c6ad0d44764601712380c6e326feebdcb061ba863d2734a1507c",
+      "SPDXID": "SPDXRef-Package-cdca2ecc8bfa18606a971a7cde48ede98245526d9cd880bc4e9638fa5fac20c8",
       "name": "@deepseek-ai/schemastery",
-      "versionInfo": "3.19.0",
+      "versionInfo": "3.20.0-alpha.3",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -1008,7 +955,7 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40deepseek-ai/schemastery@3.19.0"
+          "referenceLocator": "pkg:npm/%40deepseek-ai/schemastery@3.20.0-alpha.3"
         }
       ]
     },
@@ -1049,78 +996,6 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-257a8d56629aa22ac1fd1c6e8d4317c69583f3172eb5387e8c22b80cd842bc8f",
-      "name": "@floating-ui/core",
-      "versionInfo": "1.8.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40floating-ui/core@1.8.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-3bed8ce01ad4c46ac84aadf06dc42e0de2daee9155220649faff1a318b897004",
-      "name": "@floating-ui/dom",
-      "versionInfo": "1.8.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40floating-ui/dom@1.8.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-718b9e217e22e4f410fe81fcc96fb2edbe2624aa2298f2a8c1b3dc22de982445",
-      "name": "@floating-ui/react-dom",
-      "versionInfo": "2.1.9",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40floating-ui/react-dom@2.1.9"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-6545ccf2ad2b434076d95785fd1a27944adeeb2a38d69c67b91e2f6636abd470",
-      "name": "@floating-ui/utils",
-      "versionInfo": "0.2.12",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40floating-ui/utils@0.2.12"
-        }
-      ]
-    },
-    {
       "SPDXID": "SPDXRef-Package-35bf8cee0dbfb8420832e59a70bae7042cc74d7b0425d9780a71f8b855d00a8c",
       "name": "@fontsource/maple-mono",
       "versionInfo": "5.3.0",
@@ -1139,9 +1014,9 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-7895ab876422bb30a1e093851fe87b568d5a28a2d8073931f9d176a805f6656d",
+      "SPDXID": "SPDXRef-Package-b0f134660f5643dc2a82d3e7efbddb8fbb9474e768b1b578fab8711f55c6aa55",
       "name": "@google/genai",
-      "versionInfo": "2.32.0",
+      "versionInfo": "3.6.1",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -1152,7 +1027,7 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40google/genai@2.32.0"
+          "referenceLocator": "pkg:npm/%40google/genai@3.6.1"
         }
       ]
     },
@@ -1549,1086 +1424,6 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/%40protobufjs/utf8@1.1.2"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-5949a3d47c90403a3a14825fd7dbe3ca6b63966866055ff9c2c4591357022715",
-      "name": "@radix-ui/number",
-      "versionInfo": "1.1.3",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/number@1.1.3"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-b713719da3a841cf723d6a507876549af643c44dc5b7f32e4a07f2201e73a4b4",
-      "name": "@radix-ui/primitive",
-      "versionInfo": "1.2.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/primitive@1.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-d11513f222a52aa4cbed2c12cab3a6a58637be26fb2aa24794038f79babd8a92",
-      "name": "@radix-ui/react-accessible-icon",
-      "versionInfo": "1.2.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-accessible-icon@1.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-21ad5bfabdf9fe3637098a5e8acf256e355fea1aeff87c5ed638e1d51b9b2371",
-      "name": "@radix-ui/react-accordion",
-      "versionInfo": "1.3.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-accordion@1.3.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-a2a24a15e4a0be0db37aecb4c3b3e053908ce362d54029a099c294060c7f48e6",
-      "name": "@radix-ui/react-alert-dialog",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-alert-dialog@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-d0cdf59b1b005eed29227142a745099c2d653fc5e1ba0ea1a3b5ea74271346b5",
-      "name": "@radix-ui/react-arrow",
-      "versionInfo": "1.1.17",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-arrow@1.1.17"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-13a73790c1697285cf45db6b3bbb8b0c6845b0048f09cf8b01a6620ed69507b0",
-      "name": "@radix-ui/react-aspect-ratio",
-      "versionInfo": "1.2.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-aspect-ratio@1.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-a95b96134fefc46c656236680dfe80c91c9fa3554db71092b81c42d9d4e3b899",
-      "name": "@radix-ui/react-avatar",
-      "versionInfo": "1.3.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-avatar@1.3.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-e200a87b3acc480675da0c6ab175f94e90b503644fa9a6ebff91bf8614126b85",
-      "name": "@radix-ui/react-checkbox",
-      "versionInfo": "1.4.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-checkbox@1.4.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-00ffe6aa0088c38cc91bc97f5e3c32ade2eeb5a3a341e083e9bc40d58a625b3a",
-      "name": "@radix-ui/react-collapsible",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-collapsible@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-d7ab53d04be67e37c4b1f0757c737f6fc44aa833d2a0f17ae66325d930388af2",
-      "name": "@radix-ui/react-collection",
-      "versionInfo": "1.2.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-collection@1.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-7acc2cda3424f85853169414fea2d960e18d8b8231c5b76c75913cb60030db39",
-      "name": "@radix-ui/react-compose-refs",
-      "versionInfo": "1.1.5",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-compose-refs@1.1.5"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-17f279d94bcddd560b5b065e3a56347a999522e6129e2767e0c3f09d8b1c711c",
-      "name": "@radix-ui/react-context",
-      "versionInfo": "1.3.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-context@1.3.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-9b627a2855854cf7e8b223649d13b7c73f3b793c0eb9cab52b2b1ecc17bed580",
-      "name": "@radix-ui/react-context-menu",
-      "versionInfo": "2.4.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-context-menu@2.4.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-ecc47eb237e6f0ff4e16241c9c49721336c0308ca17dc7d1cbbdd4d636393528",
-      "name": "@radix-ui/react-dialog",
-      "versionInfo": "1.3.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-dialog@1.3.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-0db1bbcaf68a22712f53e8d2eca50551053c36e92b28657345a1b5ca5ba32598",
-      "name": "@radix-ui/react-direction",
-      "versionInfo": "1.2.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-direction@1.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-bbe2c82098f7df60e53fc4483f84c1369dead3ea84880a03fa11b5462d966b07",
-      "name": "@radix-ui/react-dismissable-layer",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-dismissable-layer@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-f85858924390fb34af01df79ff77b1280f14bfa4ba71bf35c8075ed5ca93e09a",
-      "name": "@radix-ui/react-dropdown-menu",
-      "versionInfo": "2.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-dropdown-menu@2.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-22dc3613f07b57f8ec9e0107c6a9ac1949c8f0943a7e45a56a504f773ac73259",
-      "name": "@radix-ui/react-focus-guards",
-      "versionInfo": "1.2.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-focus-guards@1.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-e921809567894306c9a706ff2cd850adefbf54e8580bb54233261f93ddfa3b3d",
-      "name": "@radix-ui/react-focus-scope",
-      "versionInfo": "1.3.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-focus-scope@1.3.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-1ad818c0bef70bb245811d6e7e62fbf84899090f90f8fcc3e68a8251eb942355",
-      "name": "@radix-ui/react-form",
-      "versionInfo": "0.3.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-form@0.3.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-6ffc1a39f8c6b55ebaf91ce66013c598c14d4dc0513a11ada88a6fa106901cba",
-      "name": "@radix-ui/react-hover-card",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-hover-card@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-8609eee5282b6921c46736597f45ae47fe09f9471d8e729b04afab9ce82c573c",
-      "name": "@radix-ui/react-id",
-      "versionInfo": "1.1.4",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-id@1.1.4"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-9bfb7beffb980249c20516fc3982ea083a1988ba73cd54337718bf8b4a20b78c",
-      "name": "@radix-ui/react-label",
-      "versionInfo": "2.1.17",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-label@2.1.17"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-e672fa248d3b56c2cd405d1c948fc67da3c1f0d6a5a8aaad14b864795e4917ca",
-      "name": "@radix-ui/react-menu",
-      "versionInfo": "2.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-menu@2.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-e0cb467b75d267ac965f1071e6a1c6f986edb6846cda72b1628dd210a1adac22",
-      "name": "@radix-ui/react-menubar",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-menubar@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-47671ef005cff451799dddde69e1f04647fc1517c5f973abd357e6b91d35e078",
-      "name": "@radix-ui/react-navigation-menu",
-      "versionInfo": "1.4.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-navigation-menu@1.4.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-d0443d817228704820181f8a89961242461ad57b2058eb6b8bca760b407fe7f7",
-      "name": "@radix-ui/react-one-time-password-field",
-      "versionInfo": "0.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-one-time-password-field@0.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-be49c99fd747bdce7c33bf10602bb48833affa43df8477981aaeb497f2a8cb3c",
-      "name": "@radix-ui/react-password-toggle-field",
-      "versionInfo": "0.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-password-toggle-field@0.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-c954f5e8e55a1ffff23030fc8bc7b043599bd4cac3616e816c6860bafec1ee88",
-      "name": "@radix-ui/react-popover",
-      "versionInfo": "1.3.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-popover@1.3.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-96d5f5e6500fb5de897dab98e20770637ad96ed2bd28489de152eb6b59af2116",
-      "name": "@radix-ui/react-popper",
-      "versionInfo": "1.4.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-popper@1.4.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-020d749284fe4f842fe19d26e80647e52b071f8863e5a861026aef9032f601d8",
-      "name": "@radix-ui/react-portal",
-      "versionInfo": "1.2.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-portal@1.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-906972032f9893867d9769429d5fc385628fdf2300aef78b4cc984e976b10951",
-      "name": "@radix-ui/react-presence",
-      "versionInfo": "1.1.11",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-presence@1.1.11"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-b1e3ca8306a48cb09457a1326dd1d41d16a7e8b50f3bf7e0307ec69d7f388920",
-      "name": "@radix-ui/react-primitive",
-      "versionInfo": "2.2.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-primitive@2.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-abb7e1d437a8d96f6c731acde1946d633f13635ef2a5f981fe85bd23cce25b63",
-      "name": "@radix-ui/react-progress",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-progress@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-6803e21f0f37de9d594228301fa9984497b14c47270c9879fa02d832f54108c3",
-      "name": "@radix-ui/react-radio-group",
-      "versionInfo": "1.5.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-radio-group@1.5.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-59c101666ab3ce367eabc53bc748ac8e2e283c59bdc4f886e56102ef2159bfb7",
-      "name": "@radix-ui/react-roving-focus",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-roving-focus@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-c6f0246d3921a43c695ba464ca7c7337640c3cd40c6de86f5a473d1e70f897b6",
-      "name": "@radix-ui/react-scroll-area",
-      "versionInfo": "1.4.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-scroll-area@1.4.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-068ce99b2fdaf415534a350a0b075c6debdb140f8ca5c159046b22066edbe2dd",
-      "name": "@radix-ui/react-select",
-      "versionInfo": "2.4.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-select@2.4.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-2f2d3443134cd91fd59402c2cf65809aa20418a834b8c672a9f98b0567c2a839",
-      "name": "@radix-ui/react-separator",
-      "versionInfo": "1.2.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-separator@1.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-c757b4467e28d2489bcdffdd135b71be476bdca42f35902e2828b4bcc85ded54",
-      "name": "@radix-ui/react-slider",
-      "versionInfo": "1.6.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-slider@1.6.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-fc78408e3c7b9c46489a1af02932e1d25a63d5d9a97ee2c07a17ec1b97883b94",
-      "name": "@radix-ui/react-slot",
-      "versionInfo": "1.5.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-slot@1.5.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-a9366a1d5be239ea66180bcf2506b2bd92812a622448962784fa9d77d45ef9bb",
-      "name": "@radix-ui/react-switch",
-      "versionInfo": "1.4.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-switch@1.4.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-03df2058306bdba3949e3144a27c7e7993791cdaed0c64c74d17c6540eac5102",
-      "name": "@radix-ui/react-tabs",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-tabs@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-61be863616828d40e20384e8ead31a8758ee3d155700c3950e582f726f0ec76b",
-      "name": "@radix-ui/react-toast",
-      "versionInfo": "1.3.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-toast@1.3.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-f77910b2ef231879d8064b19fa34016de037ea858d85682e39ef46f5d7a18fab",
-      "name": "@radix-ui/react-toggle",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-toggle@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-dcd5cc6a6ba35578cde991b2d1b40b7e811334d83cc8fe79cd8cfeba98beb190",
-      "name": "@radix-ui/react-toggle-group",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-toggle-group@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-97ad125db0a74c61d813f1ff23150de7123ff06a23dc716c621690ae06667100",
-      "name": "@radix-ui/react-toolbar",
-      "versionInfo": "1.2.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-toolbar@1.2.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-8dc87592453f0bf1f985db211b991f47bba37ace908ab392314afbc326e808fc",
-      "name": "@radix-ui/react-tooltip",
-      "versionInfo": "1.4.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-tooltip@1.4.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-f8b19d2f0fbae75fd9d7916b855f364be3a9cbd26cd4af27160840bdfcf80823",
-      "name": "@radix-ui/react-use-callback-ref",
-      "versionInfo": "1.1.5",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-use-callback-ref@1.1.5"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-47c4c8bbbc741b09a3278e2da7f8d6e5572e86078a928bb5df1bf86650438ee8",
-      "name": "@radix-ui/react-use-controllable-state",
-      "versionInfo": "1.3.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-use-controllable-state@1.3.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-7c8c850b9404e11e0f74bb295c561ed2ac3c6202c2f8bc6c2f88396e55585416",
-      "name": "@radix-ui/react-use-effect-event",
-      "versionInfo": "0.0.5",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-use-effect-event@0.0.5"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-018508efa82197001ec00b02471f3cf415b1a1f94727cfd197507a2ca7ad57d1",
-      "name": "@radix-ui/react-use-escape-keydown",
-      "versionInfo": "1.1.6",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-use-escape-keydown@1.1.6"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-b7e5f5e0edcdc2cac82e5d7f5c4b62e84e804e0f1ea360077097fca6667e0255",
-      "name": "@radix-ui/react-use-is-hydrated",
-      "versionInfo": "0.1.3",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-use-is-hydrated@0.1.3"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-52b0a89da821b5ab2e37d8cc0b31dab868a18cacff53cea3c1bc0ed84914d522",
-      "name": "@radix-ui/react-use-layout-effect",
-      "versionInfo": "1.1.4",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-use-layout-effect@1.1.4"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-81bf724c5790bfba66ff3ba587ff5a496c93d129803f358f9eef00151ff3fe84",
-      "name": "@radix-ui/react-use-previous",
-      "versionInfo": "1.1.4",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-use-previous@1.1.4"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-ef8d755c421f6f5d58340431363d60c92128dcaf72e6bca828bea52b9824b0a2",
-      "name": "@radix-ui/react-use-rect",
-      "versionInfo": "1.1.4",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-use-rect@1.1.4"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-d4b382028868669bf0889db78d6970cf64affe488ac11651878b2c96af083271",
-      "name": "@radix-ui/react-use-size",
-      "versionInfo": "1.1.5",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-use-size@1.1.5"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-493f79bfb3a5e4b9addfae7b66210768a93d28d90b5808c3254b468f93831f69",
-      "name": "@radix-ui/react-visually-hidden",
-      "versionInfo": "1.2.13",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/react-visually-hidden@1.2.13"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-10627f0a40f831dcb063ac2c1d51995009718c489c6f07aa6ee61d2e9c3347c3",
-      "name": "@radix-ui/rect",
-      "versionInfo": "1.1.3",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/%40radix-ui/rect@1.1.3"
         }
       ]
     },
@@ -3335,42 +2130,6 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-86a0fa9e00e5202bfb2ef2f7e6db59820c7fbdee886e84eaa458c1d76c7b5c4b",
-      "name": "argparse",
-      "versionInfo": "2.0.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: Python-2.0",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/argparse@2.0.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-8225627ad2ca62cb67acb932295f9b22ca455a431a306009c57e1fd9f18e9e7b",
-      "name": "aria-hidden",
-      "versionInfo": "1.2.6",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/aria-hidden@1.2.6"
-        }
-      ]
-    },
-    {
       "SPDXID": "SPDXRef-Package-22473241b6b82df91b0833cb8ce6b4807647439df63e99a84e7e1b5bef5183fd",
       "name": "asn1",
       "versionInfo": "0.2.6",
@@ -3587,42 +2346,6 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-2457e03ba749ae443f3109cd567d25c4d66c15bf8d6aa49559d183a2aa5224dc",
-      "name": "class-variance-authority",
-      "versionInfo": "0.7.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: Apache-2.0",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/class-variance-authority@0.7.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-df8e45af2f333c8b23211e520c4a1fae449a7a3d0d1e4db532e6307891c09a06",
-      "name": "clsx",
-      "versionInfo": "2.1.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/clsx@2.1.1"
-        }
-      ]
-    },
-    {
       "SPDXID": "SPDXRef-Package-bd21554f1f85aefbe2d76211fab6663c13109f02cf14ee8f0e6a6e9f7bac7ef2",
       "name": "compressible",
       "versionInfo": "2.0.18",
@@ -3731,6 +2454,24 @@
       ]
     },
     {
+      "SPDXID": "SPDXRef-Package-b42181993a3cf0f4dcd4820096db83696ed374a7a8d2eb0900d94886d74ace86",
+      "name": "cross-spawn",
+      "versionInfo": "7.1.2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseComments": "Manifest declaration: MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/cross-spawn@7.1.2"
+        }
+      ]
+    },
+    {
       "SPDXID": "SPDXRef-Package-8b7bccd42ba13dd295e16524b013d13600ffe0aa2ffd02c0c0ded74a357a548c",
       "name": "data-uri-to-buffer",
       "versionInfo": "4.0.1",
@@ -3817,24 +2558,6 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/destroy@1.2.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-67d35163c02c39e01152b67a542b26fd0a0858bb21eb1fa41dc17e071eff49c7",
-      "name": "detect-node-es",
-      "versionInfo": "1.1.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/detect-node-es@1.1.0"
         }
       ]
     },
@@ -4055,24 +2778,6 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-8f2524656ba3776e2b95a81220319bcf559b9811785c15e7a88d11ed7b623991",
-      "name": "get-nonce",
-      "versionInfo": "1.0.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/get-nonce@1.0.1"
-        }
-      ]
-    },
-    {
       "SPDXID": "SPDXRef-Package-7bce87f5b70c7c7bbbd142e5b15734e21bae3fb4493eded9da10c5199226bff6",
       "name": "get-system-fonts",
       "versionInfo": "2.0.2",
@@ -4271,6 +2976,24 @@
       ]
     },
     {
+      "SPDXID": "SPDXRef-Package-4475801aadd1c0b4ca67c228c472e052eb4ed8a7d2f45109b8d5fefdee6f42e8",
+      "name": "isexe",
+      "versionInfo": "2.0.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseComments": "Manifest declaration: ISC",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/isexe@2.0.0"
+        }
+      ]
+    },
+    {
       "SPDXID": "SPDXRef-Package-8828828017c2f14e0900f6b8a984d1141ff9b43a00d71ebec68af5b7292d6caa",
       "name": "js-tokens",
       "versionInfo": "4.0.0",
@@ -4285,24 +3008,6 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/js-tokens@4.0.0"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-3caa3ddc5f03591fb39575abed0c69af1988a97dc2578830d0cc39bee1a8de6a",
-      "name": "js-yaml",
-      "versionInfo": "4.3.2",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/js-yaml@4.3.2"
         }
       ]
     },
@@ -4465,24 +3170,6 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/long@5.3.2"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-44fd2d42b88d4d09c53d320d040eee8efb70623bc92a4abf72783610b8a004e7",
-      "name": "loose-envify",
-      "versionInfo": "1.4.0",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/loose-envify@1.4.0"
         }
       ]
     },
@@ -4703,9 +3390,9 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-f85c5ad69825bf7df80681ee439343a7511c85396406e9b1b1102ef2277e5845",
+      "SPDXID": "SPDXRef-Package-09779c9c6b4749f820889082b0f24ab4eb741ccafd842063e37f3d3198528c72",
       "name": "node-addon-native-custom-loader",
-      "versionInfo": "0.1.9",
+      "versionInfo": "0.1.10",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -4716,14 +3403,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/node-addon-native-custom-loader@0.1.9"
+          "referenceLocator": "pkg:npm/node-addon-native-custom-loader@0.1.10"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-fc1c712cfd03815edfd93af7bc04a227fad068deb51a2d0ba6a121153d8365c4",
+      "SPDXID": "SPDXRef-Package-82a9177fe5003217b78a076f9498b8283b5cfe35af266778258a7bbcf33ae770",
       "name": "node-addon-require-builtin",
-      "versionInfo": "0.1.9",
+      "versionInfo": "0.1.10",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -4734,14 +3421,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/node-addon-require-builtin@0.1.9"
+          "referenceLocator": "pkg:npm/node-addon-require-builtin@0.1.10"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-f4c08acfdee0cf398aa9213c825fa789a17f2c7b243c0150d60eeac0ed251337",
+      "SPDXID": "SPDXRef-Package-36df4efb978b4b8aea2085659043a2e35658f61eacea1b71b49746028b703934",
       "name": "node-addon-require-builtin-darwin-arm64",
-      "versionInfo": "0.1.9",
+      "versionInfo": "0.1.10",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -4752,7 +3439,7 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/node-addon-require-builtin-darwin-arm64@0.1.9"
+          "referenceLocator": "pkg:npm/node-addon-require-builtin-darwin-arm64@0.1.10"
         }
       ]
     },
@@ -4847,9 +3534,9 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-52851a07d1c0116b68f819869c4b6f0f514e7ba6f11fb624e172da93e2203cb7",
+      "SPDXID": "SPDXRef-Package-af1c625bcbc9b9de182537f948aed32a1dc243ab1c1901d883bc0c0c0c2eb324",
       "name": "openai",
-      "versionInfo": "7.19.0",
+      "versionInfo": "7.59.0",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -4860,7 +3547,7 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/openai@7.19.0"
+          "referenceLocator": "pkg:npm/openai@7.59.0"
         }
       ]
     },
@@ -4969,6 +3656,24 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/partial-json@0.1.7"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-6c5a9f0d653c4061a08fbe3e3eb2cd27a024294c29ef89beb75b3a31fb1f4b47",
+      "name": "path-key",
+      "versionInfo": "3.1.1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseComments": "Manifest declaration: MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/path-key@3.1.1"
         }
       ]
     },
@@ -5099,27 +3804,9 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-7b6b9e3227121bafc7fedec861b6fb81b33ccb5619075bfe024c8078a81ab0cb",
-      "name": "radix-ui",
-      "versionInfo": "1.8.1",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/radix-ui@1.8.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-90a63c749b4ea4a8ac5aaf2e9fd50b41588787275eaac9967fbf8f1607bcf2a8",
+      "SPDXID": "SPDXRef-Package-e6383477cf2ff3d1d5e7cb848c02194425da3302602dfba97ef90317842277f1",
       "name": "react",
-      "versionInfo": "18.3.1",
+      "versionInfo": "19.3.1",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -5130,14 +3817,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/react@18.3.1"
+          "referenceLocator": "pkg:npm/react@19.3.1"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-23763cf4b338df1e61a149619825d09b531fe955d0e3f89ed83d2581f4591f84",
+      "SPDXID": "SPDXRef-Package-5e9e8651fcc51937aba45a5cef1f2924e1cc87e709dfb4b812a8609467968951",
       "name": "react-dom",
-      "versionInfo": "18.3.1",
+      "versionInfo": "19.3.1",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -5148,61 +3835,7 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/react-dom@18.3.1"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-b4a29fc0e22b357d676ba1853b9c2e77ab8071aab398aa2ecc2dba569e7eca40",
-      "name": "react-remove-scroll",
-      "versionInfo": "2.7.2",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/react-remove-scroll@2.7.2"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-37ba414dc579b7979fa8cbe733b0b02449580b7c527f44a3fc2d2d99962f4dd4",
-      "name": "react-remove-scroll-bar",
-      "versionInfo": "2.3.8",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/react-remove-scroll-bar@2.3.8"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-929855996dbd0c4755f784fb83cbd09e6f5373d95b87899a24c2dc588b89473c",
-      "name": "react-style-singleton",
-      "versionInfo": "2.2.3",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/react-style-singleton@2.2.3"
+          "referenceLocator": "pkg:npm/react-dom@19.3.1"
         }
       ]
     },
@@ -5369,9 +4002,9 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-fa2184e2ee79bdf290ef81d961f30e1898ab3a5b950805521b96b67d163eac31",
+      "SPDXID": "SPDXRef-Package-c6ac9b47afcc5bb7c990684332cc13e7c437e068c8dca28ec59a602fc27f8ab0",
       "name": "scheduler",
-      "versionInfo": "0.23.2",
+      "versionInfo": "0.28.0",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -5382,7 +4015,7 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/scheduler@0.23.2"
+          "referenceLocator": "pkg:npm/scheduler@0.28.0"
         }
       ]
     },
@@ -5437,6 +4070,42 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/setimmediate@1.0.5"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-1382f51b3142e3d74938f9cd1bde13b4c45f2c2aeaf1df38dcc06411ea7d9886",
+      "name": "shebang-command",
+      "versionInfo": "2.0.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseComments": "Manifest declaration: MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/shebang-command@2.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-7ba8eed6bd5f2830039216036d4ea58418e92b571397978ae7c650821d09e7b4",
+      "name": "shebang-regex",
+      "versionInfo": "3.0.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseComments": "Manifest declaration: MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/shebang-regex@3.0.0"
         }
       ]
     },
@@ -5747,42 +4416,6 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-071f593f5150517f6ce0538e40c891ee17122dca3776e8479837720afcd13c1b",
-      "name": "use-callback-ref",
-      "versionInfo": "1.3.3",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/use-callback-ref@1.3.3"
-        }
-      ]
-    },
-    {
-      "SPDXID": "SPDXRef-Package-b6cbbc73a5f3b59911a009ac2be352027ee4f4495f23a471acd69320ea032fe3",
-      "name": "use-sidecar",
-      "versionInfo": "1.1.3",
-      "downloadLocation": "NOASSERTION",
-      "filesAnalyzed": false,
-      "licenseConcluded": "NOASSERTION",
-      "licenseDeclared": "NOASSERTION",
-      "licenseComments": "Manifest declaration: MIT",
-      "copyrightText": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceType": "purl",
-          "referenceLocator": "pkg:npm/use-sidecar@1.1.3"
-        }
-      ]
-    },
-    {
       "SPDXID": "SPDXRef-Package-88244ccb37751331f8cbf253722e499a5a9f869faffc7a72606293752b8e8185",
       "name": "use-sync-external-store",
       "versionInfo": "1.6.0",
@@ -5869,6 +4502,24 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
           "referenceLocator": "pkg:npm/web-streams-polyfill@3.3.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-0d7e28a3616448252ddad30a0022d8f7231d3c1f0f58b58b5ef19fad30d486ba",
+      "name": "which",
+      "versionInfo": "2.0.2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseComments": "Manifest declaration: ISC",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/which@2.0.2"
         }
       ]
     },

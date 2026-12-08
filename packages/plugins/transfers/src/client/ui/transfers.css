@@ -1,0 +1,256 @@
+.ax-transfers-status-transfer {
+  height: 28px;
+  min-height: 28px;
+  gap: 5px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: var(--ax-radius-tiny);
+  background: transparent;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+.ax-transfers-status-transfer:hover,
+.ax-transfers-status-transfer.ax-transfers-active {
+  border: 0;
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+}
+
+.ax-transfers-status-transfer b {
+  min-width: 14px;
+  padding: 1px 4px;
+  border-radius: var(--ax-radius-soft);
+  color: var(--ax-color-transfers-transfers-status-transfer-b-color);
+  background: var(--ax-color-transfers-transfers-status-transfer-b-background);
+  font-size: var(--ax-font-size-tiny);
+}
+
+.ax-transfers-transfer-center {
+  @apply fixed;
+  z-index: var(--ax-layer-transfers-transfers-transfer-center-z-index);
+  right: 12px;
+  bottom: 36px;
+  width: min(470px, calc(100vw - 24px));
+  max-height: min(560px, calc(100vh - var(--ax-size-footer-height, 32px) - 24px));
+  @apply grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  @apply overflow-hidden;
+  border: 1px solid var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-sheet);
+  background: var(--ax-color-transfers-transfers-transfer-center-background);
+  box-shadow: var(--ax-shadow-transfers-transfers-transfer-center-box-shadow);
+  backdrop-filter: blur(18px);
+}
+
+.ax-transfers-transfer-center > header {
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  @apply min-w-0;
+  min-height: 52px;
+  gap: 8px;
+  padding: 8px 10px 8px 15px;
+  border-bottom: 1px solid var(--ax-color-border);
+}
+
+.ax-transfers-transfer-center > header div {
+  @apply min-w-0;
+  @apply grid;
+  gap: 2px;
+}
+
+.ax-transfers-transfer-center > header strong {
+  font-size: var(--ax-font-size-subheading);
+}
+
+.ax-transfers-transfer-center > header small {
+  color: var(--ax-color-text-disabled);
+  font-size: var(--ax-font-size-caption);
+  overflow-wrap: anywhere;
+}
+
+.ax-transfers-transfer-center > header button {
+  flex: 0 0 auto;
+  width: 27px;
+  min-height: 27px;
+  height: 27px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.ax-transfers-transfer-center-list {
+  @apply min-w-0;
+  @apply min-h-0;
+  @apply overflow-x-hidden;
+  @apply overflow-y-auto;
+  padding: 7px;
+}
+
+.ax-transfers-transfer-center-list article {
+  min-height: 62px;
+  @apply grid;
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  @apply items-center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: var(--ax-radius-card);
+}
+
+.ax-transfers-transfer-center-list article:hover {
+  background: var(--ax-color-control-hover);
+}
+
+.ax-transfers-transfer-icon {
+  width: 32px;
+  height: 32px;
+  @apply grid;
+  @apply place-items-center;
+  border-radius: var(--ax-radius-card);
+  color: var(--ax-color-transfers-transfers-transfer-icon-color);
+  background: var(--ax-color-transfers-transfers-transfer-icon-background);
+}
+
+.ax-transfers-transfer-icon.ax-transfers-download {
+  color: var(--ax-color-transfers-transfers-transfer-icon-download-color);
+  background: var(--ax-color-transfers-transfers-transfer-icon-download-background);
+}
+
+.ax-transfers-transfer-center-list article > div {
+  @apply min-w-0;
+  @apply grid;
+  gap: 5px;
+}
+
+.ax-transfers-transfer-center-list article strong {
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-transfers-transfer-center-list article div > span {
+  height: 3px;
+  @apply overflow-hidden;
+  border-radius: var(--ax-radius-tiny);
+  background: var(--ax-color-transfers-transfers-transfer-center-list-article-div-span-background);
+}
+
+.ax-transfers-transfer-center-list article div > span i {
+  @apply block;
+  @apply h-full;
+  border-radius: inherit;
+  background: var(--ax-color-primary);
+}
+
+.ax-transfers-transfer-center-list article small {
+  color: var(--ax-color-text-disabled);
+  font-size: var(--ax-font-size-caption);
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-transfers-transfer-center-list article button {
+  width: 27px;
+  min-height: 27px;
+  height: 27px;
+  padding: 0;
+}
+
+.ax-transfers-transfer-center-list article small.ax-transfers-transfer-recovery-note {
+  @apply whitespace-normal;
+  overflow-wrap: anywhere;
+  line-height: var(--ax-line-height-reading);
+}
+
+.ax-transfers-transfer-complete {
+  color: var(--ax-color-primary);
+}
+
+.ax-transfers-transfer-actions {
+  @apply flex;
+  @apply items-center;
+  gap: 4px;
+}
+
+.ax-transfers-transfer-center-empty {
+  min-height: 150px;
+  @apply grid;
+  @apply place-items-center;
+  align-content: center;
+  gap: 10px;
+  color: var(--ax-color-text-disabled);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-transfers-transfer-center-more {
+  align-self: center;
+  justify-self: center;
+  margin: 4px 0 8px;
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-transfers-transfer-center-error {
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  gap: 8px;
+  @apply min-w-0;
+  padding: 8px;
+  border: 1px solid var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-card);
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-transfers-transfer-center-error span {
+  @apply min-w-0;
+  overflow-wrap: anywhere;
+}
+
+.ax-transfers-transfer-center-error button {
+  flex: 0 0 auto;
+}
+
+.ax-transfers-transfer-center > footer {
+  @apply flex;
+  @apply flex-wrap;
+  @apply items-center;
+  justify-content: flex-end;
+  @apply min-w-0;
+  min-height: 41px;
+  gap: 4px 8px;
+  padding: 6px 9px;
+  border-top: 1px solid var(--ax-color-border);
+}
+
+.ax-transfers-transfer-center > footer button {
+  @apply max-w-full;
+  @apply whitespace-normal;
+  overflow-wrap: anywhere;
+  border: 0;
+  color: var(--ax-color-transfers-transfers-transfer-center-footer-button-color);
+  background: transparent;
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-transfers-transfer-center {
+  bottom: calc(var(--ax-size-footer-height, 24px) + 5px);
+  border-color: var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-canvas);
+  box-shadow: var(--ax-shadow-menu);
+  backdrop-filter: none;
+}
+
+.ax-transfers-transfer-center > header small,
+.ax-transfers-transfer-center-empty {
+  color: var(--ax-color-text-muted);
+}
+
+/* Public nonmodal Dialog keeps the retained floating center geometry. */
+.ax-transfers-transfer-center[role='dialog'] {
+  top: auto;
+  left: auto;
+  transform: none;
+  padding: 0;
+}

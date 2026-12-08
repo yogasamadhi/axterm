@@ -26,14 +26,13 @@ import {
 } from './model.ts';
 import type { TranslateNS } from '@axterm/ui';
 import { Dialog, DialogContent, DialogTitle } from '@axterm/ui/controls';
-import styles from './keybar.module.css';
 const cx = (...names: string[]) =>
   names
     .flatMap((name) =>
       name
         .split(/\s+/)
         .filter(Boolean)
-        .map((name) => name + ' ' + (styles[name] ?? '')),
+        .map((name) => name + ' ' + `ax-terminals-keybar-${name}`),
     )
     .join(' ');
 

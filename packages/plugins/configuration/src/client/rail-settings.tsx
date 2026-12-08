@@ -12,9 +12,8 @@ import {
   VISIBLE_ACTIVITY_RAIL_ITEM_IDS,
   type VisibleActivityRailItem,
 } from './rail-policy.ts';
-import styles from './behavior.module.css';
 const cls = (...names: string[]) =>
-  names.map((name) => name + ' ' + (styles[name] ?? '')).join(' ');
+  names.map((name) => name + ' ' + `ax-configuration-behavior-${name}`).join(' ');
 
 const translationKeys: Record<VisibleActivityRailItem, 'newBookmark' | 'bookmarks' | 'setting'> = {
   newBookmark: 'newBookmark',

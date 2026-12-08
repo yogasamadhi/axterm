@@ -4,7 +4,14 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-export const piCommit = '8636e211e7834e4ca46a22aec1d65dfd2eac8677';
+export const piCommit = 'ff930c4e06aa12ce9ea51579440244cbdbbed584';
+const reviewFiles = [
+  'LICENSE',
+  'src/path-surfaces.ts',
+  'src/permission-facts.ts',
+  'src/policy.ts',
+  'src/review/shell-text.ts',
+];
 const output = path.join(root, 'packages/pi-engine/source-manifest.json');
 function digest(file) {
   return createHash('sha256')
@@ -21,15 +28,9 @@ export function checkPiSource() {
   const review = JSON.parse(
     readFileSync(path.join(root, 'vendor/pi-auto-review/PROVENANCE.json'), 'utf8'),
   );
-  const reviewFiles = [
-    'LICENSE',
-    'src/path-surfaces.ts',
-    'src/policy.ts',
-    'src/review/shell-text.ts',
-  ];
   if (
     review.repository !== 'https://github.com/erichll/pi-packages' ||
-    review.revision !== '6eb4d9668f6d23fb6793029d5d145b8ae0fcd0ad' ||
+    review.revision !== '75d8abc6c6f6675be29edf2006f2879041ae5427' ||
     review.license !== 'MIT' ||
     JSON.stringify(review.files?.map((file) => file.path)) !== JSON.stringify(reviewFiles)
   )
@@ -39,6 +40,8 @@ export function checkPiSource() {
       throw new Error(`Pinned auto-review source differs: ${file.path}`);
   if (digest('licenses/pi-auto-review-LICENSE.txt') !== digest('vendor/pi-auto-review/LICENSE'))
     throw new Error('Packaged auto-review license differs');
+  if (digest('licenses/pi-LICENSE.txt') !== digest('vendor/pi/LICENSE'))
+    throw new Error('Packaged Pi license differs');
   if (
     digest('licenses/pi-schema-typebox-LICENSE.txt') !==
     digest('vendor/pi/packages/schema/THIRD_PARTY_NOTICES/typebox-LICENSE')
@@ -66,12 +69,11 @@ export function checkPiSource() {
 if (process.argv[2] === '--generate-auto-review') {
   const file = path.join(root, 'vendor/pi-auto-review/PROVENANCE.json');
   const manifest = JSON.parse(readFileSync(file, 'utf8'));
-  manifest.files = [
-    'LICENSE',
-    'src/path-surfaces.ts',
-    'src/policy.ts',
-    'src/review/shell-text.ts',
-  ].map((file) => ({ path: file, sha256: digest(`vendor/pi-auto-review/${file}`) }));
+  manifest.scope = reviewFiles.filter((file) => file !== 'LICENSE').concat('LICENSE');
+  manifest.files = reviewFiles.map((file) => ({
+    path: file,
+    sha256: digest(`vendor/pi-auto-review/${file}`),
+  }));
   writeFileSync(file, JSON.stringify(manifest, null, 2) + '\n');
 }
 if (process.argv[2] === '--generate') {

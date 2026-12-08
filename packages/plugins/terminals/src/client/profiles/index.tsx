@@ -3,7 +3,7 @@ import type { PropsLocale } from '@axterm/ui';
 import type { TerminalFactsModel } from '../facts.ts';
 import { TerminalProfileCommands } from './commands.ts';
 import { TerminalProfilesPanel } from './panel.tsx';
-import { cssText } from './profiles.module.css';
+import { cssText } from './profiles.css';
 export function installTerminalProfilesUi(ctx: Context, model: TerminalFactsModel): void {
   ctx.inject(['configurationActions'], (owner) => {
     const commands = new TerminalProfileCommands(model, owner.configurationActions);

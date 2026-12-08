@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Prepared independent source snapshot, excluding this review ledger",
-  "sourceScopeSha256": "667c47ccc12896f8237133a261687ab7435b45874eee370e7d27288683415d3e",
+  "sourceScopeSha256": "5d36bac1deb852291e843c04acd4b2125e50878ef14599e554cd4632ecb0a2e2",
   "limitations": [
     "A path and byte hash identify review scope; they do not establish authorship, license, rights or package inclusion.",
     "Git author metadata and prospective contribution rules do not grant retrospective permission for these bytes.",
@@ -232,8 +232,8 @@
     {
       "file": {
         "path": "ARCHITECTURE.md",
-        "bytes": 4104,
-        "sha256": "22f6ecfb3a3b36e9f8802b15c479bef9c071123b6bb4a85ee1ac1830c0594458"
+        "bytes": 4188,
+        "sha256": "c31475ee43517c66cc8710a8618f173dd63f1a9e5fc11bbafc2961ffabdb3c27"
       },
       "review": {
         "status": "pending",
@@ -312,8 +312,8 @@
     {
       "file": {
         "path": "README.md",
-        "bytes": 2657,
-        "sha256": "19eed4c0a88b6c7dcc5c3195fc1e70a578102756ca2c57061b32fdb190f32018"
+        "bytes": 2838,
+        "sha256": "5e196d3e126bcbb3ffbf2e2a9372730a5aaab0daf632f32302a525e15951ae3a"
       },
       "review": {
         "status": "pending",
@@ -372,8 +372,8 @@
     {
       "file": {
         "path": "THIRD_PARTY_NOTICES.txt",
-        "bytes": 29576,
-        "sha256": "c19a0ffeb3031a1af211b898993f3674d273e54f2bb6c0d3e259992cbc8f1af8"
+        "bytes": 29754,
+        "sha256": "e154885c38a96e88e104a09fd2e51a687b15ee27639699629dc3f0da2dce1b3d"
       },
       "review": {
         "status": "pending",
@@ -1612,8 +1612,8 @@
     {
       "file": {
         "path": "apps/web/package.json",
-        "bytes": 978,
-        "sha256": "c97385a43068c1df54e7fce9b8f859939fe95bae1aced43ba9e546d03c5e74bb"
+        "bytes": 977,
+        "sha256": "5e8edc3e986beac2a9e70233729089c45db77d83187623ae642b98bf8ac0d4b6"
       },
       "review": {
         "status": "pending",
@@ -1651,9 +1651,9 @@
     },
     {
       "file": {
-        "path": "apps/web/src/auth.module.css",
-        "bytes": 782,
-        "sha256": "90a0f0ff5398265053458f00b65e0e59e4443912291c4bde7a69571917b65d1b"
+        "path": "apps/web/src/auth.css",
+        "bytes": 814,
+        "sha256": "216c7c88e8e388009be3b47c249e713bac2641d55e5ef553075212812c18c6ca"
       },
       "review": {
         "status": "pending",
@@ -1672,8 +1672,8 @@
     {
       "file": {
         "path": "apps/web/src/auth.ts",
-        "bytes": 1088,
-        "sha256": "62c99d15d85663dec3c1a821b1c1e308f86ed4ea18b2d5b5b126c6dab204603f"
+        "bytes": 1074,
+        "sha256": "8026b95420dac8d4998e39d9fa87d508964c6d9ef30a72ca52a2e92c7641b901"
       },
       "review": {
         "status": "pending",
@@ -1691,9 +1691,9 @@
     },
     {
       "file": {
-        "path": "apps/web/src/base.module.css",
-        "bytes": 628,
-        "sha256": "e90f56f802726b66370b1db5faa57d9db427fad42fddc31f93413229eac97b6f"
+        "path": "apps/web/src/base.css",
+        "bytes": 629,
+        "sha256": "4f27906f991fd2d53a2aabcc1c18b6df3fbb2a2d07ec46eb296ac40d45998931"
       },
       "review": {
         "status": "pending",
@@ -1731,9 +1731,9 @@
     },
     {
       "file": {
-        "path": "apps/web/src/boot-page.module.css",
-        "bytes": 2146,
-        "sha256": "9fcdc1e2f09e323d9d1207a6c1bafa24c8a5d96a62f58fd542df3735b9224f28"
+        "path": "apps/web/src/boot-page.css",
+        "bytes": 2350,
+        "sha256": "ce7568236ad61b05357c6b363a2ac2ef2242d099ff181de3a81aee67744eb0b6"
       },
       "review": {
         "status": "pending",
@@ -1752,8 +1752,8 @@
     {
       "file": {
         "path": "apps/web/src/boot-page.ts",
-        "bytes": 3704,
-        "sha256": "f1843fbe2207da997d49c2ef1ab679f4f5f07ff8bab3b6d135060e355e160b0d"
+        "bytes": 3823,
+        "sha256": "04dc0e4a9a257691372f540a887d105eb6451b9b63a20dd5fbe084ed93bd578e"
       },
       "review": {
         "status": "pending",
@@ -1772,8 +1772,8 @@
     {
       "file": {
         "path": "apps/web/src/boot.ts",
-        "bytes": 4224,
-        "sha256": "ebb6dfb85455235843b4cfd411baa6a60982b067ae2f03a88aa6081f005fb222"
+        "bytes": 4210,
+        "sha256": "afabb4f5fb52be818ff8adde9be13864ba6190c3f69e8238593904c7721c9864"
       },
       "review": {
         "status": "pending",
@@ -1794,26 +1794,6 @@
         "path": "apps/web/src/bootstrap.ts",
         "bytes": 670,
         "sha256": "c5b887494ba7e81200b16dc480ce0f0269578358b72ba27fc4d4dff5985d0120"
-      },
-      "review": {
-        "status": "pending",
-        "originKind": null,
-        "source": null,
-        "license": null,
-        "rightsHolder": null,
-        "distribution": null,
-        "disposition": null,
-        "reviewer": null,
-        "reviewedAt": null,
-        "evidence": [],
-        "conclusion": null
-      }
-    },
-    {
-      "file": {
-        "path": "apps/web/src/css-modules.d.ts",
-        "bytes": 289,
-        "sha256": "61262eb541d9d4768b0e20a7ddc27a2cace3ce48451410aaf33e0cb6cbe7a8eb"
       },
       "review": {
         "status": "pending",
@@ -1951,6 +1931,26 @@
     },
     {
       "file": {
+        "path": "apps/web/src/styles.d.ts",
+        "bytes": 187,
+        "sha256": "48ca181fd09a6d531090fe83f4d97ee0fac86c6483da18c756c20372bea2049f"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
         "path": "apps/web/src/terminal-font.ts",
         "bytes": 1009,
         "sha256": "27f6bf22cacf9800927d57b145bebaf4b43f1ff9be39b1445f6ee18965bedce6"
@@ -1992,8 +1992,8 @@
     {
       "file": {
         "path": "apps/web/src/window-drag/regions.ts",
-        "bytes": 4159,
-        "sha256": "e09fb996cdd1469ae6e22fc33bef113f52b1d6c36364e3633cddc38946f6adae"
+        "bytes": 4138,
+        "sha256": "e4861120e437361c2f9f9c1832b126482bc5e5d1a2fd2453cab44d400acc2004"
       },
       "review": {
         "status": "pending",
@@ -2052,8 +2052,8 @@
     {
       "file": {
         "path": "apps/web/vite.config.mjs",
-        "bytes": 1408,
-        "sha256": "a232690ec0d075670b52563ec724f2e156e30b81c7f384fea16cf92b3c4d4bd2"
+        "bytes": 1599,
+        "sha256": "5915fa887d4e97d20f03dd03bd9986039ea0aef87837290c4b4001219af40ab8"
       },
       "review": {
         "status": "pending",
@@ -2112,8 +2112,8 @@
     {
       "file": {
         "path": "compliance/AXTERM_PRODUCTION_DEPENDENCIES.spdx.json",
-        "bytes": 225818,
-        "sha256": "0e5ade2d7a9571e99dcbf37ed59a369ff975771f3f879d54fab4b46fdbbf2bef"
+        "bytes": 174352,
+        "sha256": "d5efc1c9d15d5685948626a6c94060564cfd257ddd6b47321f33df0bb58b8130"
       },
       "review": {
         "status": "pending",
@@ -2152,8 +2152,8 @@
     {
       "file": {
         "path": "compliance/DSH_FRAMEWORK_SOURCE.json",
-        "bytes": 10937,
-        "sha256": "c49a8f6850e34d29e3cddf2660d66d62698003d8fe2b1b4a387b4dcdfe8349a1"
+        "bytes": 10939,
+        "sha256": "a18251d2b8453d2a8714a1bc9ff4184934568c4982b8949176f68024bc98c2a1"
       },
       "review": {
         "status": "pending",
@@ -2172,8 +2172,8 @@
     {
       "file": {
         "path": "compliance/DSH_INFRASTRUCTURE_SOURCE.json",
-        "bytes": 59523,
-        "sha256": "094c990fa8db7d4b65fe092ea0fb1017404208e57b98395e8ef1c6eb26cf2f4f"
+        "bytes": 59511,
+        "sha256": "bb5cfb21ba787846738cce48b5887d148f15460950b902277cbc9dda9b8b9106"
       },
       "review": {
         "status": "pending",
@@ -2212,8 +2212,8 @@
     {
       "file": {
         "path": "compliance/LEVEL3_BUSINESS_SOURCE.json",
-        "bytes": 40241,
-        "sha256": "6809d107fddecb5459c4acc80bd3cf84d7f10f39e50ebb93b22040108fa2350f"
+        "bytes": 40227,
+        "sha256": "b27f9a268cfa380d2ceffff91e8ee5f77a75de346a863973af9263bda183e418"
       },
       "review": {
         "status": "pending",
@@ -2352,8 +2352,8 @@
     {
       "file": {
         "path": "compliance/THIRD_PARTY_COMPONENTS.json",
-        "bytes": 31903,
-        "sha256": "6bdbf836ee3e5b62d0caabd9faea8f8a81ee9e8cb0cc86fae1fab0a7e77fb8c9"
+        "bytes": 24583,
+        "sha256": "2ab08186e1f01221c41335043f4614999030216b5f0d99c817811cd0ae0d1796"
       },
       "review": {
         "status": "pending",
@@ -2372,8 +2372,8 @@
     {
       "file": {
         "path": "compliance/THIRD_PARTY_LICENSE_TEXTS.json",
-        "bytes": 1000719,
-        "sha256": "8ca366acaed083852896193611f8017d50584d82e3e24b616e9683d40c687362"
+        "bytes": 876423,
+        "sha256": "4dccaa4f7881ae96613c7ce916eb627ea48f5e483b7b136e855468b908ee00cb"
       },
       "review": {
         "status": "pending",
@@ -2913,7 +2913,7 @@
       "file": {
         "path": "licenses/pi-LICENSE.txt",
         "bytes": 1069,
-        "sha256": "0457f5bcec3b3b211605dfb5d1a49042fd638f3686a410fe099c24a25af13c48"
+        "sha256": "4780a6e9d4b2213784027092b8f305d49059728495fab1ddb93f3c6fb8b283c7"
       },
       "review": {
         "status": "pending",
@@ -2932,8 +2932,8 @@
     {
       "file": {
         "path": "licenses/pi-auto-review-LICENSE.txt",
-        "bytes": 1057,
-        "sha256": "75054b6a08e1008c86b6045ab99add2c8fa571987880951a9929f11ee56a7d64"
+        "bytes": 1056,
+        "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
       },
       "review": {
         "status": "pending",
@@ -3034,6 +3034,26 @@
         "path": "licenses/spice-client-SOURCE-README.txt",
         "bytes": 2179,
         "sha256": "44ab5e018fea23733530eca3d0cfa9a4b1bb47e1a5bf0b7e87bf84d93b723674"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "licenses/tailwindcss-LICENSE.txt",
+        "bytes": 1071,
+        "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
       },
       "review": {
         "status": "pending",
@@ -3192,8 +3212,8 @@
     {
       "file": {
         "path": "package.json",
-        "bytes": 16285,
-        "sha256": "b75e5a870070dedef1447c581fdda86746892bb74a3c074b5696f37a0753b172"
+        "bytes": 16381,
+        "sha256": "fcbd3a3444a746d4afa6f63d799f135d24a1b127718d5fdc0587debbc4be08c0"
       },
       "review": {
         "status": "pending",
@@ -5452,8 +5472,8 @@
     {
       "file": {
         "path": "packages/api/ui/README.md",
-        "bytes": 14154,
-        "sha256": "cc08c5592dd6b23426a6eff5d711e6974b76a9ed4b02788f3c91ba2664ed63e1"
+        "bytes": 14308,
+        "sha256": "c5af1a6500eec5778258f14f7d96953d36227d635d83c64394d7ac40e676ed94"
       },
       "review": {
         "status": "pending",
@@ -5472,8 +5492,8 @@
     {
       "file": {
         "path": "packages/api/ui/SOURCE.json",
-        "bytes": 799,
-        "sha256": "f2ecb6c5282b8bb6d61f4b9b45b94fa462c42a9616969fff0716386859caf93c"
+        "bytes": 724,
+        "sha256": "0ddf7240c6d3ac875278f87d52d24634f3dd2a44c49f000c1739c31e21c4ddc0"
       },
       "review": {
         "status": "pending",
@@ -5492,8 +5512,8 @@
     {
       "file": {
         "path": "packages/api/ui/package.json",
-        "bytes": 1435,
-        "sha256": "d35adcc63b67de80bd4347b864bfadc854d15fdf55230a19de089391dff9f8ff"
+        "bytes": 1368,
+        "sha256": "bd78a37e482da26fc4bd7a2f3bb64dfef742d3ccd512c72644af14231687604f"
       },
       "review": {
         "status": "pending",
@@ -5511,9 +5531,29 @@
     },
     {
       "file": {
-        "path": "packages/api/ui/src/client/controls.module.css",
-        "bytes": 5165,
-        "sha256": "99e3b4fd14c5ca8eb766695039c0f7dee8a9600971e9cbb35039203002b72d5f"
+        "path": "packages/api/ui/src/client/control-behavior.tsx",
+        "bytes": 4291,
+        "sha256": "6461cbfc54740310f1a3e38e0ed0350cf3e41fcafad3f08e2080f83e60151fbc"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "packages/api/ui/src/client/controls.css",
+        "bytes": 6533,
+        "sha256": "f696b452196786f00e10414f17f21196e51513fe59bb32f09ad2b05e2f94f13b"
       },
       "review": {
         "status": "pending",
@@ -5532,8 +5572,8 @@
     {
       "file": {
         "path": "packages/api/ui/src/client/controls.tsx",
-        "bytes": 13828,
-        "sha256": "41a4bbe7d1a27eaea3e71d1cf8ecc13bdce6eda10de29938c9d907acf0c9ca6e"
+        "bytes": 3469,
+        "sha256": "8f8fa77ad597216f123441c170059c7e305a7d939e7824511fe2dfb361f25138"
       },
       "review": {
         "status": "pending",
@@ -5551,9 +5591,69 @@
     },
     {
       "file": {
-        "path": "packages/api/ui/src/client/style-modules.d.ts",
-        "bytes": 143,
-        "sha256": "8920f164a076998b2672282cb92be33ea8dd175ab14dc49b9b1343496df8ba83"
+        "path": "packages/api/ui/src/client/dialog.tsx",
+        "bytes": 13528,
+        "sha256": "482d89bca124ab0e72d4453e3655267cbde942eb7ea30a523aed450eff7adeaf"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "packages/api/ui/src/client/floating-controls.tsx",
+        "bytes": 28243,
+        "sha256": "fff5a71498767eae68c21f5df73fdd08ad4542161a6ca426fbda020f071ff113"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "packages/api/ui/src/client/styles.d.ts",
+        "bytes": 59,
+        "sha256": "30ff32b20ff0d6bebdaf8631949e171176368fc7096ec3b88f43ecc98188b737"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "packages/api/ui/src/client/tabs.tsx",
+        "bytes": 5995,
+        "sha256": "d3b730d642d78dd9baccf7095a6d44785687b32dec0c249d2b9a5c9f025ce4b0"
       },
       "review": {
         "status": "pending",
@@ -5772,8 +5872,8 @@
     {
       "file": {
         "path": "packages/api/ui/tests/dialog-composition.client.test.tsx",
-        "bytes": 4901,
-        "sha256": "d23a5683f5da73822ecb1b575e217a413ca253306803457a149344d4e8323dea"
+        "bytes": 6156,
+        "sha256": "cd35ab79fa435ccf0a2efce01b523e53a03efeefea60d8fdf75a84ecd2926081"
       },
       "review": {
         "status": "pending",
@@ -6892,8 +6992,8 @@
     {
       "file": {
         "path": "packages/framework/cordis/package.json",
-        "bytes": 1237,
-        "sha256": "f2f434042ae760e4a19a792873a174c9c69b5a984d0a3a196a0b5cfc42e1f2f1"
+        "bytes": 1245,
+        "sha256": "e5f2f3355206494aef9721122be5ee9a37110f9d233c2f7f672b0c11e4f282a4"
       },
       "review": {
         "status": "pending",
@@ -6912,8 +7012,8 @@
     {
       "file": {
         "path": "packages/framework/cosmokit/package.json",
-        "bytes": 740,
-        "sha256": "7a1ed1aa96cb336f397efbc62bcc24d85828ad9e1892323fa15d94721d1e9711"
+        "bytes": 749,
+        "sha256": "f40f385578233a2ffc868f1e1146379d5a478fca14219144c9620252fc25099b"
       },
       "review": {
         "status": "pending",
@@ -6932,8 +7032,8 @@
     {
       "file": {
         "path": "packages/framework/group/package.json",
-        "bytes": 872,
-        "sha256": "30f68079e1da306deec57272552301a3ca170079ecfcf600cc683f92071a36a0"
+        "bytes": 880,
+        "sha256": "7a7f1917c34940acdd609927ef318a899e248c9a00f6e95a0289402b0bc4e92c"
       },
       "review": {
         "status": "pending",
@@ -6952,8 +7052,8 @@
     {
       "file": {
         "path": "packages/framework/hmr/package.json",
-        "bytes": 1407,
-        "sha256": "540a65030c9d798f4e5157666d74c088415569fe97521bfc53b00ea8a6d2320f"
+        "bytes": 1415,
+        "sha256": "6a566b4f6a8998195f095f3e80f23a2170826f531d0f9bbb85976d1e5941c87b"
       },
       "review": {
         "status": "pending",
@@ -6972,8 +7072,8 @@
     {
       "file": {
         "path": "packages/framework/include/package.json",
-        "bytes": 977,
-        "sha256": "3b5cba7e54cf99b8e60f1b489abd14be2e0953f8145ae0d11051d2d1d239189e"
+        "bytes": 982,
+        "sha256": "ffb47f1d8b53e1606fdccc07d843aae3df4a64569edc3e7b93d770bf41fdf3a0"
       },
       "review": {
         "status": "pending",
@@ -6992,8 +7092,8 @@
     {
       "file": {
         "path": "packages/framework/loader/package.json",
-        "bytes": 1069,
-        "sha256": "ab6b44d86747ab7f09756f7d2c0a93c60d1b913f565d2e5d00449edadf3c2b1b"
+        "bytes": 1078,
+        "sha256": "82e67d0c4d5004a4ae47878aa62a03c5396f8a3374214f1d30510ad11673622e"
       },
       "review": {
         "status": "pending",
@@ -7012,8 +7112,8 @@
     {
       "file": {
         "path": "packages/framework/logger-console/package.json",
-        "bytes": 1043,
-        "sha256": "de97de9273d1976e506f8572ca9cca8476e651868bffc07ae261ce7aac13654c"
+        "bytes": 1051,
+        "sha256": "7ea14a9906b9d3d9a9a881ce91247347e338a4ba3e0ff029ec0339be484e15a7"
       },
       "review": {
         "status": "pending",
@@ -7032,8 +7132,8 @@
     {
       "file": {
         "path": "packages/framework/schemastery/package.json",
-        "bytes": 938,
-        "sha256": "0229c7870c40fe6c33b8b3224ea835c5c5cb2194503d596d0b56121ec71c5ae0"
+        "bytes": 946,
+        "sha256": "7fc9a4db9bad03e26e8134ff71b3864e2a2b16143f0374147bf4ff23225571ba"
       },
       "review": {
         "status": "pending",
@@ -7052,8 +7152,8 @@
     {
       "file": {
         "path": "packages/framework/timer/package.json",
-        "bytes": 934,
-        "sha256": "22978e72e93c4431909d862ca18e63562189ab177bf660b417bf10f557c222c5"
+        "bytes": 942,
+        "sha256": "325e48f3d0d7348fbac7f0b8747ddb43c764ef9b782c9972a163b772f99eccf2"
       },
       "review": {
         "status": "pending",
@@ -7113,7 +7213,7 @@
       "file": {
         "path": "packages/infra/app-boot/package.json",
         "bytes": 1623,
-        "sha256": "393d302a4c5bb2024658c5516f4d3cf5525a7cc0d06e540d969a0caa9ad6b61f"
+        "sha256": "2ae5bbd7b6c36f4b426c4e079a1a1b2c58c7472c2aac2f4c7fbebedb0939122a"
       },
       "review": {
         "status": "pending",
@@ -7152,8 +7252,8 @@
     {
       "file": {
         "path": "packages/infra/app-boot/src/compatibility-preflight.ts",
-        "bytes": 10333,
-        "sha256": "78fd639b3b81961746dedf20bc80727e0b899b36bf1938bde23faf140626ee70"
+        "bytes": 10420,
+        "sha256": "aedb70650045211f2639d1202310a086c405beafa9befe2ad870326a47d4b544"
       },
       "review": {
         "status": "pending",
@@ -7172,8 +7272,8 @@
     {
       "file": {
         "path": "packages/infra/app-boot/src/config-schema/collect.ts",
-        "bytes": 12848,
-        "sha256": "1e61cba66d9f0178afc679b4bb851b4c40292c4e45f1836be4a2b7ec47916321"
+        "bytes": 12911,
+        "sha256": "01d1f2820347bbfd1310181707058cf5a5448da5cf08f674ea34b76a8caa479f"
       },
       "review": {
         "status": "pending",
@@ -7332,8 +7432,8 @@
     {
       "file": {
         "path": "packages/infra/app-boot/src/index.ts",
-        "bytes": 58788,
-        "sha256": "bff68e7d29f61ade3b0f6cb536398cfa267c2128aa89123a5ec6ad56693ea8fd"
+        "bytes": 58619,
+        "sha256": "7320cb7843477966873b3dda316e5f7276082034a3c0422101127c5e05860104"
       },
       "review": {
         "status": "pending",
@@ -7572,8 +7672,8 @@
     {
       "file": {
         "path": "packages/infra/app-boot/src/profile.ts",
-        "bytes": 36110,
-        "sha256": "84394862b3ad17923507d8a6ee4a4d88266a8427ebe178107d15c62cb4615b11"
+        "bytes": 36115,
+        "sha256": "707e59b86caafaa564cee90c59494540bb8540da9bf71bea381ee0a14d79a4b7"
       },
       "review": {
         "status": "pending",
@@ -10133,7 +10233,7 @@
       "file": {
         "path": "packages/infra/hmr/package.json",
         "bytes": 762,
-        "sha256": "8760967e629c4d93c635a1ee741f2926e30e626883cc8b5270a977cea701d108"
+        "sha256": "2e31f05e5c4480ab149d485de9d1d21004ad6dd3e8af966eaba1ba5d47968f23"
       },
       "review": {
         "status": "pending",
@@ -11612,8 +11712,8 @@
     {
       "file": {
         "path": "packages/infra/shortcuts/package.json",
-        "bytes": 875,
-        "sha256": "413f87f2e792b0b3902e71213ec30704fd36b8281c4142ca4693dfb0f847ad63"
+        "bytes": 874,
+        "sha256": "b257eee64203e80d49d3c4d41e5e1525d792d42c2503dd9857112f97c9db3317"
       },
       "review": {
         "status": "pending",
@@ -11791,9 +11891,9 @@
     },
     {
       "file": {
-        "path": "packages/infra/shortcuts/src/client/shortcuts.module.css",
-        "bytes": 4154,
-        "sha256": "3d60e3c72b30cbb4ace70fb0123126cf04fb91a27dca4266be39e9c5bd756759"
+        "path": "packages/infra/shortcuts/src/client/shortcuts.css",
+        "bytes": 4643,
+        "sha256": "0f9ec1ee9c8ca480ff48fe695b8ebfabd0fe1ab7ab29f01a8a95f5feb42e2329"
       },
       "review": {
         "status": "pending",
@@ -11831,9 +11931,9 @@
     },
     {
       "file": {
-        "path": "packages/infra/shortcuts/src/client/style-modules.d.ts",
-        "bytes": 136,
-        "sha256": "ca8c537e53539dc40825be574a82b7aa63a92abfa3e2b7f2f9eee231d68cc7a3"
+        "path": "packages/infra/shortcuts/src/client/styles.d.ts",
+        "bytes": 61,
+        "sha256": "d590bc2b59eccfae076a7dd5c16cc48117c83fc5aa3fab40442eb266e4b37e39"
       },
       "review": {
         "status": "pending",
@@ -11852,8 +11952,8 @@
     {
       "file": {
         "path": "packages/infra/shortcuts/src/client/ui.tsx",
-        "bytes": 21129,
-        "sha256": "a21cdacb66e26931b5168eda50518550a7c75a8bd57003c543c844033870cafd"
+        "bytes": 21116,
+        "sha256": "55a9c4cb46648b30f8df943e153fd587efdd35cb95538814d9b7eec158fcec77"
       },
       "review": {
         "status": "pending",
@@ -13432,8 +13532,8 @@
     {
       "file": {
         "path": "packages/infra/ui-renderer/package.json",
-        "bytes": 949,
-        "sha256": "db753e0e5557df95c4647ef77c7ceb70b563cb53d1b3778af2374356d4dfd885"
+        "bytes": 948,
+        "sha256": "c50af949c9d697d3f1de944ecfd25f6e0a8326a135ce1850b141c564b72bc833"
       },
       "review": {
         "status": "pending",
@@ -13892,8 +13992,8 @@
     {
       "file": {
         "path": "packages/infra/ui-theme/package.json",
-        "bytes": 721,
-        "sha256": "62334074b4ed2cacf02025977c9daa460f5a263ed09ee40dd7eeca6f409254b1"
+        "bytes": 707,
+        "sha256": "6501199de0dc94820766765c908285e6b59ce630015d89fde9fc644e5a874280"
       },
       "review": {
         "status": "pending",
@@ -13911,9 +14011,9 @@
     },
     {
       "file": {
-        "path": "packages/infra/ui-theme/src/client/bootstrap.module.css",
-        "bytes": 1878,
-        "sha256": "61e4f531d012d764b2058b8f712e9e6e99cfe00f97818548425985b87b6a815f"
+        "path": "packages/infra/ui-theme/src/client/bootstrap.css",
+        "bytes": 1860,
+        "sha256": "69c92a17f682f12c1b4b1cbfc77dd1888294d100da7d58c700f25df2a5684816"
       },
       "review": {
         "status": "pending",
@@ -13932,8 +14032,8 @@
     {
       "file": {
         "path": "packages/infra/ui-theme/src/client/index.ts",
-        "bytes": 10124,
-        "sha256": "5ccd7ee03536c8bb49cc764ec00874286c3f0e47973c5eea2cc9e9d5d29d80d4"
+        "bytes": 10110,
+        "sha256": "ee386a389caf02ce3c7e43001c517fd8b98a0dd7b5f71028ecb7d723e0f88c20"
       },
       "review": {
         "status": "pending",
@@ -13951,9 +14051,9 @@
     },
     {
       "file": {
-        "path": "packages/infra/ui-theme/src/client/semantic-roles.module.css",
-        "bytes": 127217,
-        "sha256": "ac6144be98d20559f45c5204fa34b21931143bca8265be7d5e692a77b82f598c"
+        "path": "packages/infra/ui-theme/src/client/semantic-roles.css",
+        "bytes": 127190,
+        "sha256": "e99a444cc86daaf4b98be270d77a263e25cc35944eebf03097cee37351c4bc03"
       },
       "review": {
         "status": "pending",
@@ -13971,9 +14071,9 @@
     },
     {
       "file": {
-        "path": "packages/infra/ui-theme/src/client/style-modules.d.ts",
-        "bytes": 143,
-        "sha256": "8920f164a076998b2672282cb92be33ea8dd175ab14dc49b9b1343496df8ba83"
+        "path": "packages/infra/ui-theme/src/client/styles.d.ts",
+        "bytes": 59,
+        "sha256": "30ff32b20ff0d6bebdaf8631949e171176368fc7096ec3b88f43ecc98188b737"
       },
       "review": {
         "status": "pending",
@@ -13991,9 +14091,9 @@
     },
     {
       "file": {
-        "path": "packages/infra/ui-theme/src/client/tokens.module.css",
-        "bytes": 4768,
-        "sha256": "572db391ce9db85f335c59f70b4a73eaeb1d73a01ad938fdcfdc26f8d98a0699"
+        "path": "packages/infra/ui-theme/src/client/tokens.css",
+        "bytes": 4664,
+        "sha256": "7d02ae6414f28470b1a625a0a9e79ce2277aacfe0d5630a39ee6d3ddad22aba7"
       },
       "review": {
         "status": "pending",
@@ -14532,8 +14632,8 @@
     {
       "file": {
         "path": "packages/pi-engine/catalog/models.all.json",
-        "bytes": 977010,
-        "sha256": "4cbd75daee429216860f6e5b7e13b4ddb12b495f6947061e5777edd27ce0b4f1"
+        "bytes": 1017691,
+        "sha256": "b7931392251e02041c4bfcdd20ef30147a123104a3ec553a446a13f1b0c125a2"
       },
       "review": {
         "status": "pending",
@@ -14553,7 +14653,7 @@
       "file": {
         "path": "packages/pi-engine/catalog/provenance.json",
         "bytes": 311,
-        "sha256": "5e7bd7ec0fa4248ce3f879b7cdedae33bdd4caa40ccc5d5f77c52cdd4540e1e6"
+        "sha256": "6be6136aee74596718a1fec2d83ff5fc5a6f9ad63973ce90ebcd729f8c644dae"
       },
       "review": {
         "status": "pending",
@@ -14592,8 +14692,8 @@
     {
       "file": {
         "path": "packages/pi-engine/package.json",
-        "bytes": 599,
-        "sha256": "01141c5c03c9ce05e00728a46b2f292193b81af92438e25a82008d9578cd77d6"
+        "bytes": 679,
+        "sha256": "a2f24e4794d9be2513a75f6d477b573c2aa01a96935f81e764864c77f3905039"
       },
       "review": {
         "status": "pending",
@@ -14692,8 +14792,28 @@
     {
       "file": {
         "path": "packages/pi-engine/source-manifest.json",
-        "bytes": 47346,
-        "sha256": "31020c4cfcdeb7106d4c4e99f79bb5f9d4e4f2ef57016f2818e967241772cfe2"
+        "bytes": 49320,
+        "sha256": "8cf903597479a9ac990deac44d0cb7538f7ebeaa10f8a740d3fe70125e7f7a91"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "packages/pi-engine/src/auto-review-permission-facts.d.ts",
+        "bytes": 373,
+        "sha256": "0e24aebc0031a491a44cf8324ad5d2e02080398a5628143aa5bbb0e1a77fe301"
       },
       "review": {
         "status": "pending",
@@ -14712,8 +14832,8 @@
     {
       "file": {
         "path": "packages/pi-engine/src/index.ts",
-        "bytes": 15672,
-        "sha256": "6203e6e91ced8b4b9f813be9323a6f3b4e11b523e68770b69c1968014245726a"
+        "bytes": 15810,
+        "sha256": "1f9bedea5a13049a5eb783c995f9fe4418359fe2121e135daa70c5dbe3ab4716"
       },
       "review": {
         "status": "pending",
@@ -14772,8 +14892,8 @@
     {
       "file": {
         "path": "packages/pi-engine/tsconfig.json",
-        "bytes": 2339,
-        "sha256": "d8f6a313df8e1cd50b88daa40456a2cb9071c9e0c589a822f2b815ada100e510"
+        "bytes": 2436,
+        "sha256": "22ccb5041ec4237d55d2d5f9efe59af408c804c1ca134cd6a7f047f848759d5a"
       },
       "review": {
         "status": "pending",
@@ -14832,8 +14952,8 @@
     {
       "file": {
         "path": "packages/plugins/ai/SOURCE.json",
-        "bytes": 10223,
-        "sha256": "5ae483c34e54dab1ccdb7cdb3c2f6c46639aa134f11b6b17fb1366584ad330d1"
+        "bytes": 10209,
+        "sha256": "86c1d40bad385f3c4ad76da50a6ed22fda998fa7f7f1060510c9e4a4b5d6dbda"
       },
       "review": {
         "status": "pending",
@@ -14852,8 +14972,8 @@
     {
       "file": {
         "path": "packages/plugins/ai/package.json",
-        "bytes": 2048,
-        "sha256": "2bc668ac7229f65ec26cd4a428161a1777de2ce428cba340b67b648e7afb617c"
+        "bytes": 2047,
+        "sha256": "831b29d9f82d209e7a4be649ebf5a87af38268c1bae118845ae9eaa547606dd2"
       },
       "review": {
         "status": "pending",
@@ -15611,9 +15731,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/ai/src/client/style-modules.d.ts",
-        "bytes": 136,
-        "sha256": "ca8c537e53539dc40825be574a82b7aa63a92abfa3e2b7f2f9eee231d68cc7a3"
+        "path": "packages/plugins/ai/src/client/styles.d.ts",
+        "bytes": 61,
+        "sha256": "d590bc2b59eccfae076a7dd5c16cc48117c83fc5aa3fab40442eb266e4b37e39"
       },
       "review": {
         "status": "pending",
@@ -15912,8 +16032,8 @@
     {
       "file": {
         "path": "packages/plugins/ai/src/client/ui/index.tsx",
-        "bytes": 10771,
-        "sha256": "2c5b9bf09d8bc4ad78e9bb4c2849997858f0472c2e7a9906f2140f59796d52ff"
+        "bytes": 10754,
+        "sha256": "a4b2fe31e443e9f51e3f5b8913f4230748d888a8a5f7820927d05994b8c15b1b"
       },
       "review": {
         "status": "pending",
@@ -16052,8 +16172,8 @@
     {
       "file": {
         "path": "packages/plugins/ai/src/client/ui/provider-login.tsx",
-        "bytes": 8256,
-        "sha256": "4f82ff55a6deb1297ac4ae12922716a4ad6156a31585af19c92732cd6f895735"
+        "bytes": 8274,
+        "sha256": "0a4224a1bdfee7ade8a7c738618310a9b9e7db266a009c08b9e4f4c277683227"
       },
       "review": {
         "status": "pending",
@@ -16092,8 +16212,8 @@
     {
       "file": {
         "path": "packages/plugins/ai/src/client/ui/styles.ts",
-        "bytes": 335,
-        "sha256": "41b8f090da15801be9b5d00d5c4ec3c97dcdf57fe68dc9892c418e2e0a5601e8"
+        "bytes": 289,
+        "sha256": "a60d214d78c6456c084b33d255702445b45dbe2294abc9682420617e96790527"
       },
       "review": {
         "status": "pending",
@@ -16171,9 +16291,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/ai/src/client/ui/ui.module.css",
-        "bytes": 49240,
-        "sha256": "0fe4ea6ab98e3b53d570871d76dd5c5b4028f74c3e8fa8c4e9414e497baec7fd"
+        "path": "packages/plugins/ai/src/client/ui/ui.css",
+        "bytes": 52850,
+        "sha256": "736014f74c50d10ed9441518f6d8e5188469e5752b1bc2f54b1738a395f1a03d"
       },
       "review": {
         "status": "pending",
@@ -16992,8 +17112,8 @@
     {
       "file": {
         "path": "packages/plugins/automation/package.json",
-        "bytes": 1773,
-        "sha256": "2939ee7b23e1575d76194cd211e5f25667577ade4436fca9bd249f4e6cb5f426"
+        "bytes": 1772,
+        "sha256": "2c5822cea8781d9be20726980f3f672cb5c80c717d8f85ff36b18fcd0c21394a"
       },
       "review": {
         "status": "pending",
@@ -17511,9 +17631,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/automation/src/client/ui/automation.module.css",
-        "bytes": 20869,
-        "sha256": "79950570974b0b62b1de9add59a115fdc8669fbde0a67f704671678b7b15c8f9"
+        "path": "packages/plugins/automation/src/client/ui/automation.css",
+        "bytes": 23831,
+        "sha256": "43b749d4da6c247a66a98ae7e9aac3f6f1f669f6e69d986f354ca5537fb45a07"
       },
       "review": {
         "status": "pending",
@@ -17672,8 +17792,8 @@
     {
       "file": {
         "path": "packages/plugins/automation/src/client/ui/quick-command-popover.tsx",
-        "bytes": 9001,
-        "sha256": "bbf9ca16f861137bd6d99ffdb567dd38769d94429a3cb839dc7aa10352d928b8"
+        "bytes": 9010,
+        "sha256": "b67f489d7a4864b0205468c035045bf72e7e3c487130f0cbdfb793623642d34b"
       },
       "review": {
         "status": "pending",
@@ -17732,8 +17852,8 @@
     {
       "file": {
         "path": "packages/plugins/automation/src/client/ui/styles.ts",
-        "bytes": 234,
-        "sha256": "38be6bf120f6c118ac27aa92deccf52d1d078d812727c6713b59e4aa0408c426"
+        "bytes": 222,
+        "sha256": "5c4b9a2b0171703ea2ab56f8a09431b5a5ed10e7ebcb87ee8607cc9d03a5f549"
       },
       "review": {
         "status": "pending",
@@ -17832,8 +17952,8 @@
     {
       "file": {
         "path": "packages/plugins/automation/src/client/ui/widget-styles.ts",
-        "bytes": 231,
-        "sha256": "05fc2f56f896f9048ed47ab20e6f9e0f590ae9558e26b32af45faac239401af7"
+        "bytes": 227,
+        "sha256": "3d0878a62f11f2fd764f4aefd4c8b01fd13b8b3fbf66f39abdbf51672180f486"
       },
       "review": {
         "status": "pending",
@@ -17871,9 +17991,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/automation/src/client/ui/widgets.module.css",
-        "bytes": 13857,
-        "sha256": "1baa06c5c8a7b618a33c18613c4d01bfd1a89270d83028d916752982edd7fc19"
+        "path": "packages/plugins/automation/src/client/ui/widgets.css",
+        "bytes": 17023,
+        "sha256": "3a3422c51c4a3c2d627ecf0008ec3e5740dd9307cb847ce1d42e6afa49dd8d1c"
       },
       "review": {
         "status": "pending",
@@ -18292,8 +18412,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/SOURCE.json",
-        "bytes": 5197,
-        "sha256": "b789f173d651a9495c957c11546b5cf6a6a88fd28e255410fad5ac7780a3852a"
+        "bytes": 5176,
+        "sha256": "4a04edc6187d2683de44afbb8405c6c720a1eb537b46645215b7ae1d2e6be35a"
       },
       "review": {
         "status": "pending",
@@ -18312,8 +18432,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/package.json",
-        "bytes": 1824,
-        "sha256": "b077f515d4a41441dd46e46e01016f7cd2eee87fca669110c9b6b3b3c54c4c8c"
+        "bytes": 1823,
+        "sha256": "926451bf274f6869a3fc4c27a0a56606090bf479e93909f7718b62200c2128b6"
       },
       "review": {
         "status": "pending",
@@ -18651,9 +18771,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/catalog/src/client/style-modules.d.ts",
-        "bytes": 136,
-        "sha256": "ca8c537e53539dc40825be574a82b7aa63a92abfa3e2b7f2f9eee231d68cc7a3"
+        "path": "packages/plugins/catalog/src/client/styles.d.ts",
+        "bytes": 61,
+        "sha256": "d590bc2b59eccfae076a7dd5c16cc48117c83fc5aa3fab40442eb266e4b37e39"
       },
       "review": {
         "status": "pending",
@@ -18692,8 +18812,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/editor/bookmark-quick-commands-editor.tsx",
-        "bytes": 4218,
-        "sha256": "300c4423ddcf3b389d12bfeaead9565cd174c6e9d29ee99d05367033a43ec59f"
+        "bytes": 4183,
+        "sha256": "1554d710f878c03c5f17f33401e0bab21ba153170d77c168b06be1bb37ff0c7d"
       },
       "review": {
         "status": "pending",
@@ -18732,8 +18852,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/editor/bookmark-triggers-editor.tsx",
-        "bytes": 10793,
-        "sha256": "5556a9e32401ec7a4714d0c8f96c14e93d2ce216f5412d3a79a398292c55a129"
+        "bytes": 10758,
+        "sha256": "00ebeb52e8ee944ff47ac35bc302d9976289a760d01721a611e9e0aa5a846e56"
       },
       "review": {
         "status": "pending",
@@ -18751,9 +18871,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/catalog/src/client/ui/editor/editor.module.css",
-        "bytes": 49096,
-        "sha256": "e4fe1e2353af2aeb282f2c5510f5ab357b5ee025930dde28fa386d904ac0f807"
+        "path": "packages/plugins/catalog/src/client/ui/editor/editor.css",
+        "bytes": 59764,
+        "sha256": "d766c4ecce01bc3b64d8caf25b601c99a9d4fb04f875ad81f8a414e6db060ac4"
       },
       "review": {
         "status": "pending",
@@ -18832,8 +18952,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/editor/protocol-editors.tsx",
-        "bytes": 77329,
-        "sha256": "48d0b0ba5e9e6e70b722c89e7a68cf0f60473df5ba6317a3cbc503301e383981"
+        "bytes": 77294,
+        "sha256": "ca6fb5aa2d30d96b3b4de3723cc84c28ac69877a31c863026cb0f95f36f2b6b0"
       },
       "review": {
         "status": "pending",
@@ -18892,8 +19012,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/editor/proxy-fields.tsx",
-        "bytes": 6091,
-        "sha256": "977d2da72932b6502163c0164f6b4bafae2f49f4424c3873a751443fa17010d7"
+        "bytes": 6056,
+        "sha256": "26b51eed145e07271f202e9f121e1a2aeea93ae6d49c0d040cde36f1d0f9d9f9"
       },
       "review": {
         "status": "pending",
@@ -18932,8 +19052,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/editor/ssh-editor.tsx",
-        "bytes": 50259,
-        "sha256": "2e13e5bd6f242fd546245e77e4aa7cd595cb7fd589797b0b0167d5e9972de3d5"
+        "bytes": 50242,
+        "sha256": "5f9583cacf16f934724d612660e405aca1372de620f6022e6d2d13e250f941c5"
       },
       "review": {
         "status": "pending",
@@ -18972,8 +19092,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/editor/ssh-fields.tsx",
-        "bytes": 14026,
-        "sha256": "da0d08b7bdcff259297d23b40955979a03db3e34e90cbd6fc77d39e0e883598d"
+        "bytes": 13991,
+        "sha256": "81c5de71d2ee1c69946a93b2e6b7423a9f26cf70a20aa1e0675f5bf1cfcefee9"
       },
       "review": {
         "status": "pending",
@@ -19032,8 +19152,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/editor/tunnel-fields.tsx",
-        "bytes": 11343,
-        "sha256": "4c702fccc73f34ee6bce32ac0f828a935a326adb0f65f0e67eddffa660e572e7"
+        "bytes": 11308,
+        "sha256": "a50b9fb1d9b82df27c61caa656b87f2e48fc652b1349601e31496f20d7b30a34"
       },
       "review": {
         "status": "pending",
@@ -19071,9 +19191,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/catalog/src/client/ui/empty-workspace.module.css",
-        "bytes": 1207,
-        "sha256": "1c51acf8c7f9a2d2a2487d93829572cc1ac946d4781953389f3996628ea255af"
+        "path": "packages/plugins/catalog/src/client/ui/empty-workspace.css",
+        "bytes": 1392,
+        "sha256": "72297ed7bf99076fd57a8d44ddb9c627a5032f7be8c22f47bb2f25c76b1aa721"
       },
       "review": {
         "status": "pending",
@@ -19092,8 +19212,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/empty-workspace.tsx",
-        "bytes": 7058,
-        "sha256": "76b478ab8843192d62262bdf8820b6e931f755234858f3ce01588fbeb19cb1a6"
+        "bytes": 7013,
+        "sha256": "3d889d9798e4d73d15273a3c2ade678b2b69739031208fc35564aae761c20975"
       },
       "review": {
         "status": "pending",
@@ -19152,8 +19272,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/history-panel.tsx",
-        "bytes": 6498,
-        "sha256": "ee79b882cc9e283d2aea5fde6ccda24766bcb23dde9ed16df52ab0c3b81da524"
+        "bytes": 6462,
+        "sha256": "db718cb3c5977a2dfa51bf17fb7bfc4567f06a642713290d47984081d44a05d9"
       },
       "review": {
         "status": "pending",
@@ -19172,8 +19292,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/history-sidebar.tsx",
-        "bytes": 6683,
-        "sha256": "cf23e6efd93de1cd4ad766ef886f2f6fb3c90d0202a9f5811164b7a4929ed240"
+        "bytes": 6662,
+        "sha256": "8c92ee5c97baa937020749a5f01b87b9f372a9fa66cb8d43277f8141f0349fa5"
       },
       "review": {
         "status": "pending",
@@ -19211,9 +19331,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/catalog/src/client/ui/history.module.css",
-        "bytes": 7474,
-        "sha256": "5ed5b1ddacbc212a1e270efcd7347b842da97fed85013af4633bb12f8041f4f1"
+        "path": "packages/plugins/catalog/src/client/ui/history.css",
+        "bytes": 9006,
+        "sha256": "c2df6abd24c4cc6c5992d83b3c83862e23004d94418604552a303490d5fc76af"
       },
       "review": {
         "status": "pending",
@@ -19272,8 +19392,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/import-dialog.tsx",
-        "bytes": 19679,
-        "sha256": "75957b0894bb53f0ab74820f4815db66ad640f350fd991255d1976d16c753886"
+        "bytes": 19653,
+        "sha256": "978d0a170540cd3db50200ae059a69a73c51dc53366cb45f61b9a4d7a3f9cb69"
       },
       "review": {
         "status": "pending",
@@ -19331,9 +19451,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/catalog/src/client/ui/import.module.css",
-        "bytes": 13994,
-        "sha256": "4a9e10d99fd517b23d9b25617a05f6ada88340a0c6c563cb5a7ecc4f25e7e375"
+        "path": "packages/plugins/catalog/src/client/ui/import.css",
+        "bytes": 16384,
+        "sha256": "88d6c3dc467d3c23e9995d26632de6ffa095b8763ed9357cbe4c62f7adfcf8ec"
       },
       "review": {
         "status": "pending",
@@ -19352,8 +19472,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/index.tsx",
-        "bytes": 5371,
-        "sha256": "1d3a215e4e2f11148a17b9b0e6f45f227dd613659fed1db3e13e171aa8ad34a6"
+        "bytes": 5357,
+        "sha256": "776637e53c09faddfa4530e11a229c88bea7392f5494e3e2630cbb454a51545c"
       },
       "review": {
         "status": "pending",
@@ -19411,9 +19531,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/catalog/src/client/ui/manager/manager.module.css",
-        "bytes": 9785,
-        "sha256": "3533edd323df5a8c533937a94eb72c3023d31f9ea6e7899e4b9deb32bbdafea7"
+        "path": "packages/plugins/catalog/src/client/ui/manager/manager.css",
+        "bytes": 11716,
+        "sha256": "0c6aa075e0de6ee68e61ee0a659a43a558feef3320410724012c6ad770cf9892"
       },
       "review": {
         "status": "pending",
@@ -19432,8 +19552,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/manager/panel.tsx",
-        "bytes": 35810,
-        "sha256": "4015cc9e1dc23d154d7555d1914a410a069ae062cdceac3c92dae12bb76e4b2c"
+        "bytes": 35775,
+        "sha256": "ab91ea8d94d830bb23a738446aace79edac769a21214a1820b6a135903c81ec1"
       },
       "review": {
         "status": "pending",
@@ -19492,8 +19612,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/profiles/index.tsx",
-        "bytes": 1729,
-        "sha256": "ba26e9737486cbb87dd61619f397345f93a0a1a5c094c40929d6d5109ac6263c"
+        "bytes": 1728,
+        "sha256": "0fc4c6b96b7f8959844349588d9d0944bb9a346e2de222a175092c1e55c1b920"
       },
       "review": {
         "status": "pending",
@@ -19532,8 +19652,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/profiles/panel.tsx",
-        "bytes": 21988,
-        "sha256": "22f4e9f4253701f0fbdbcd2b74d826a025545b0cbc575e8e77f60906845516bd"
+        "bytes": 21968,
+        "sha256": "7292ec2973096474556e91e06731b2fd8d55ed50f30e1d8e4e17a4b463bb0e7a"
       },
       "review": {
         "status": "pending",
@@ -19551,9 +19671,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/catalog/src/client/ui/profiles/profiles.module.css",
-        "bytes": 14509,
-        "sha256": "92651553d40fbb8669b91b9fa0418e3ced3cf46ee2e9467dd8acd328d1047fd0"
+        "path": "packages/plugins/catalog/src/client/ui/profiles/profiles.css",
+        "bytes": 18040,
+        "sha256": "58b9fbde3e96d96a3e7213189161c82780f31a07403295df4beaa975253ed806"
       },
       "review": {
         "status": "pending",
@@ -19632,8 +19752,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/session/menu.tsx",
-        "bytes": 13960,
-        "sha256": "b8230d349565e8a68295090c7824dd75eeeb37223f26fd4ec2a0d46a55d9ffe7"
+        "bytes": 13953,
+        "sha256": "194522de71d2b88baacc3a8e695a5d24cb429e413e480200ae30ec1cdab3f1c4"
       },
       "review": {
         "status": "pending",
@@ -19671,9 +19791,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/catalog/src/client/ui/session/session.module.css",
-        "bytes": 5438,
-        "sha256": "c823caf725ffea813d31ee27f78bb2c8b825f72c2d2d6e1f1df777888b18f925"
+        "path": "packages/plugins/catalog/src/client/ui/session/session.css",
+        "bytes": 6193,
+        "sha256": "2908a57adcba93f8d9de42ae5f676f3088edcfdbfbb3f3512c1b22a04e0ae2bc"
       },
       "review": {
         "status": "pending",
@@ -19732,8 +19852,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/tree/bookmark-group-dialog.tsx",
-        "bytes": 6113,
-        "sha256": "20bbe9335c8f6ddb8a2f554833e892daf842b8ea0cff148b8489735a63a2fa5e"
+        "bytes": 6078,
+        "sha256": "b031b0f70a6bf9ab6004aa284916ea754f1ac8727a0b2c3ef471d940b69579d0"
       },
       "review": {
         "status": "pending",
@@ -19752,8 +19872,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/tree/bookmark-tree-panel.tsx",
-        "bytes": 22738,
-        "sha256": "c8ad0edfb9d472fe256ab389d4477aae8b6aa54d5b4c7ff62849cf0d8c2b0ea8"
+        "bytes": 22703,
+        "sha256": "8aaba78ee6db8208bc64fb712e5d811868f9cf720da5eb902855ec35119f809b"
       },
       "review": {
         "status": "pending",
@@ -19771,9 +19891,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/catalog/src/client/ui/tree/bookmark-tree.module.css",
-        "bytes": 11378,
-        "sha256": "9b246c1f3d3af378c37dbbff1c3f2f5c1fd8d2796accd96c360501ccd0e7550a"
+        "path": "packages/plugins/catalog/src/client/ui/tree/bookmark-tree.css",
+        "bytes": 13923,
+        "sha256": "3e7b3bbbe6f78568c7fa456df5a26bdcaffd6246981e393eb89353c8ee11fc7b"
       },
       "review": {
         "status": "pending",
@@ -19812,8 +19932,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/tree/sidebar.tsx",
-        "bytes": 5611,
-        "sha256": "5968f3e09c10176696eff7497b9eda45bc0e95f78622348f1a8d55ab14408d79"
+        "bytes": 5519,
+        "sha256": "8930053d710ca1f59d4e041f1f5c1024fccef131277873eda89a057670ad80eb"
       },
       "review": {
         "status": "pending",
@@ -19912,8 +20032,8 @@
     {
       "file": {
         "path": "packages/plugins/catalog/src/client/ui/workspace.tsx",
-        "bytes": 10235,
-        "sha256": "43409cee4490f4d6c56d24178a18988078b1da37b8b698993c72660af405d2a7"
+        "bytes": 10214,
+        "sha256": "935ed82d3f2b5ef67cddb82ad19164e2eaf1c14c863bc0ef89f371c343070539"
       },
       "review": {
         "status": "pending",
@@ -20612,8 +20732,8 @@
     {
       "file": {
         "path": "packages/plugins/configuration/package.json",
-        "bytes": 1780,
-        "sha256": "142b13a3eb941ff752e2d505aced2b7552188b6d051b52b17d6cb026bf7c8845"
+        "bytes": 1779,
+        "sha256": "3374ca4aa3ab1323fb796bc21a58a16936ec282b8e895fd64d7e94daa642b976"
       },
       "review": {
         "status": "pending",
@@ -21133,7 +21253,7 @@
       "file": {
         "path": "packages/plugins/configuration/src/client/behavior-ui.tsx",
         "bytes": 10094,
-        "sha256": "36ccd04b968939994ab62f47f60e0c18cd66c37ee629f49cf10fc347e753fe02"
+        "sha256": "924e7be2030a06a2eaa3ebca19203c8ec85af85aaa43a4e6f6c7659b20dcac19"
       },
       "review": {
         "status": "pending",
@@ -21151,9 +21271,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/configuration/src/client/behavior.module.css",
-        "bytes": 5515,
-        "sha256": "87505840e5336c8805949bdfacd1733ff56163ccd1dba2a097ba56050f798e1e"
+        "path": "packages/plugins/configuration/src/client/behavior.css",
+        "bytes": 6492,
+        "sha256": "62b2d8b59af47e0ab4857f48c6c6b8b0b488d7a5f59f937b99d000fe821a6bf6"
       },
       "review": {
         "status": "pending",
@@ -21192,8 +21312,8 @@
     {
       "file": {
         "path": "packages/plugins/configuration/src/client/credential-ui.tsx",
-        "bytes": 8188,
-        "sha256": "69df4efd96f60b7b20173b4fee9442131382bacc134231a84a5ce14d089eec52"
+        "bytes": 8222,
+        "sha256": "78abf893660f47fa98574096d4a786d82c52dc680b2234fa0c77f01559a8fdb7"
       },
       "review": {
         "status": "pending",
@@ -21292,8 +21412,8 @@
     {
       "file": {
         "path": "packages/plugins/configuration/src/client/legal-ui.tsx",
-        "bytes": 9053,
-        "sha256": "13662c5c054f2cf9132d3f7d5a7ba3e2bda1b4d474f3449b58c7ad3baa447eeb"
+        "bytes": 9050,
+        "sha256": "f49f28654960656387d36b5b1cd668c59928a6661c39d7a4170a18d32bfd76fc"
       },
       "review": {
         "status": "pending",
@@ -21311,9 +21431,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/configuration/src/client/legal.module.css",
-        "bytes": 1549,
-        "sha256": "f806bccee9fc37149a8399f9c2e93283be07a4d3ada263500cdb9bd271ed8a06"
+        "path": "packages/plugins/configuration/src/client/legal.css",
+        "bytes": 1844,
+        "sha256": "ab2b1cc5b47f5d02052b103aaf9274fe8a05c7d0f82741819309b845915529c6"
       },
       "review": {
         "status": "pending",
@@ -21411,9 +21531,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/configuration/src/client/portable-presentation.module.css",
-        "bytes": 11251,
-        "sha256": "561e01e9ea1fc93927d5fdd580af512ba437fdd508753930a18500c6ef8b2315"
+        "path": "packages/plugins/configuration/src/client/portable-presentation.css",
+        "bytes": 15638,
+        "sha256": "6da151643b7f85df87cedb4ab850e1861f625c84a700d281a4cd4c10188c51cb"
       },
       "review": {
         "status": "pending",
@@ -21452,8 +21572,8 @@
     {
       "file": {
         "path": "packages/plugins/configuration/src/client/portable-ui.tsx",
-        "bytes": 15261,
-        "sha256": "d36c01435ad5d06ca5e52a0653ed0ff594007eef9f81ac04a4ee8555118837f4"
+        "bytes": 15230,
+        "sha256": "514b889e43d2fec25ea32840fe94956434596c69b163f5a0bc7b9d2412283914"
       },
       "review": {
         "status": "pending",
@@ -21572,8 +21692,8 @@
     {
       "file": {
         "path": "packages/plugins/configuration/src/client/rail-settings.tsx",
-        "bytes": 5272,
-        "sha256": "a38a216e052922394eff01c3071bdb042d5f3e716b463634372b278a8d1e7b85"
+        "bytes": 5243,
+        "sha256": "fb7342bc1af593834fb57ef27c7215ce5d7f37819d8eca74136199fc0778f475"
       },
       "review": {
         "status": "pending",
@@ -21592,8 +21712,8 @@
     {
       "file": {
         "path": "packages/plugins/configuration/src/client/settings-layout.tsx",
-        "bytes": 4980,
-        "sha256": "f5db527ac1cfb0c5492efd25c4abccbf2b4601898829fd7cb50d9179102c2401"
+        "bytes": 5008,
+        "sha256": "58b9c16c6aba50848981347662f5908585947f893a506b5cc5596979a14fd8c4"
       },
       "review": {
         "status": "pending",
@@ -21731,9 +21851,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/configuration/src/client/style-modules.d.ts",
-        "bytes": 143,
-        "sha256": "8920f164a076998b2672282cb92be33ea8dd175ab14dc49b9b1343496df8ba83"
+        "path": "packages/plugins/configuration/src/client/styles.d.ts",
+        "bytes": 59,
+        "sha256": "30ff32b20ff0d6bebdaf8631949e171176368fc7096ec3b88f43ecc98188b737"
       },
       "review": {
         "status": "pending",
@@ -21811,9 +21931,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/configuration/src/client/sync-presentation.module.css",
-        "bytes": 7883,
-        "sha256": "30ebc11d68c0e3628e4e09c653d30aa59ee80388469fa286d78adf333a996afb"
+        "path": "packages/plugins/configuration/src/client/sync-presentation.css",
+        "bytes": 11175,
+        "sha256": "d41313a38b7fe00dc30ab3695d5da93d78fd417808a931a487fad070b458c8ab"
       },
       "review": {
         "status": "pending",
@@ -21852,8 +21972,8 @@
     {
       "file": {
         "path": "packages/plugins/configuration/src/client/sync-ui.tsx",
-        "bytes": 41058,
-        "sha256": "d7faf507034fc24cc18f4841184c6a3ba7e4f7bf2e4255571049487003752609"
+        "bytes": 41065,
+        "sha256": "7acf392173a83f672f7db46ce4e4e8db1765038400f556077a3182a6196e3393"
       },
       "review": {
         "status": "pending",
@@ -21891,9 +22011,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/configuration/src/client/ui.module.css",
-        "bytes": 8120,
-        "sha256": "4b76ff7d8c66967ba12df7a39357365797ebfe76e389345e38c969bd677db70a"
+        "path": "packages/plugins/configuration/src/client/ui.css",
+        "bytes": 9297,
+        "sha256": "1f2fe26791ea24aaf30849a3a6db5fde952e0a48fd23d8eace8fa956e669e764"
       },
       "review": {
         "status": "pending",
@@ -21912,8 +22032,8 @@
     {
       "file": {
         "path": "packages/plugins/configuration/src/client/ui.tsx",
-        "bytes": 16170,
-        "sha256": "74ceaa15dcfb75c4a8c270bc929dbab5d7ab3da1455e80d6b6a676ebe0c82f6b"
+        "bytes": 16343,
+        "sha256": "aec14a2c131c740b0323393466a0e7eb6cfbafcb32d0c4d62b969afebed831d8"
       },
       "review": {
         "status": "pending",
@@ -22292,8 +22412,8 @@
     {
       "file": {
         "path": "packages/plugins/connections/SOURCE.json",
-        "bytes": 2709,
-        "sha256": "f161be09490474de3c5fcddd8cec8a461568a31093e6e00d99bfd3c1d936f85b"
+        "bytes": 2688,
+        "sha256": "389cfce4167d9e74c94b3f1babca029eb16df1747a437a4ed1822e9606262885"
       },
       "review": {
         "status": "pending",
@@ -22312,8 +22432,8 @@
     {
       "file": {
         "path": "packages/plugins/connections/package.json",
-        "bytes": 1966,
-        "sha256": "24deabab4cb6b732aaceb5a44fd0323d4324d2c26bcf684d6c4d1a7dff365b14"
+        "bytes": 1965,
+        "sha256": "50cca0bb70cb0f11d6a5263a73b6dc7d401459c05d6857fc27b9af97fd4f60e3"
       },
       "review": {
         "status": "pending",
@@ -23091,9 +23211,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/connections/src/client/style-modules.d.ts",
-        "bytes": 136,
-        "sha256": "ca8c537e53539dc40825be574a82b7aa63a92abfa3e2b7f2f9eee231d68cc7a3"
+        "path": "packages/plugins/connections/src/client/styles.d.ts",
+        "bytes": 61,
+        "sha256": "d590bc2b59eccfae076a7dd5c16cc48117c83fc5aa3fab40442eb266e4b37e39"
       },
       "review": {
         "status": "pending",
@@ -23112,8 +23232,8 @@
     {
       "file": {
         "path": "packages/plugins/connections/src/client/ui/index.tsx",
-        "bytes": 2452,
-        "sha256": "939a82f38397d0621124a766604cf531657f38b5b71e57c2d4b3b6b33b5001d9"
+        "bytes": 2445,
+        "sha256": "2b83dd2849797b5b0bdc57fdf6de9d2c1ec5b7bbf0ccd84f5925e73cade954b0"
       },
       "review": {
         "status": "pending",
@@ -23132,8 +23252,8 @@
     {
       "file": {
         "path": "packages/plugins/connections/src/client/ui/interactions.tsx",
-        "bytes": 10750,
-        "sha256": "320468ad7a67eeffb3da0698dd28f9c851ad7c9a6602037713a469cb5ed9dda8"
+        "bytes": 10716,
+        "sha256": "615d51a0fa8d80702381ee4834f8e57f7d79fa0386eb8f75b09c35f3c2a63fe9"
       },
       "review": {
         "status": "pending",
@@ -23332,8 +23452,8 @@
     {
       "file": {
         "path": "packages/plugins/connections/src/client/ui/tools/proxy.tsx",
-        "bytes": 9580,
-        "sha256": "5cfb237f9c7cb1d5bdd969e0445cfa7ac7bb4a8e02fcade631e5b833cb2a20ae"
+        "bytes": 9589,
+        "sha256": "7ed196288b743e74527b810fd41ccb1dc146b098bbe320957c7cb6ea20903a0d"
       },
       "review": {
         "status": "pending",
@@ -23372,8 +23492,8 @@
     {
       "file": {
         "path": "packages/plugins/connections/src/client/ui/tools/styles.ts",
-        "bytes": 229,
-        "sha256": "dc251ca06f3f329284975063feb04ce8f0b677e64160e5ada28b383de4dd8fed"
+        "bytes": 224,
+        "sha256": "86861e20de3ba27fe803e6c9c56e799877fd9570c9eb2bdf4c1e052cf619876c"
       },
       "review": {
         "status": "pending",
@@ -23391,9 +23511,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/connections/src/client/ui/tools/tools.module.css",
-        "bytes": 12746,
-        "sha256": "ea4c80c90b39f8b5968ba1f4f4baa26395dd27a809d92655b69b73d8bf3a2ffd"
+        "path": "packages/plugins/connections/src/client/ui/tools/tools.css",
+        "bytes": 15360,
+        "sha256": "4005858f2ec4c25970a87bf12bc936fc97f79f15b93efea243d4408ea1c0d956"
       },
       "review": {
         "status": "pending",
@@ -23431,9 +23551,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/connections/src/client/ui/ui.module.css",
-        "bytes": 10495,
-        "sha256": "dafad04185a2514f703d19b4ac2f267e41f7af8a93f6dec1f77a890c5182c148"
+        "path": "packages/plugins/connections/src/client/ui/ui.css",
+        "bytes": 12121,
+        "sha256": "70b596c1236bd9fdbfe34b0eb487c6294a4fc24069a864ef02969e78b68f881e"
       },
       "review": {
         "status": "pending",
@@ -23892,8 +24012,8 @@
     {
       "file": {
         "path": "packages/plugins/desktop/package.json",
-        "bytes": 1913,
-        "sha256": "9e6bc018f6ca4521a5c9fc1f618a27c526fbdf8077988dfd40cc6a03dc6962eb"
+        "bytes": 1912,
+        "sha256": "fed1a85e35bd20bc95406f3f71ece26a684002a5acdc82de3e3e0a7fc796772b"
       },
       "review": {
         "status": "pending",
@@ -23972,8 +24092,8 @@
     {
       "file": {
         "path": "packages/plugins/desktop/src/client/diagnostics-ui.tsx",
-        "bytes": 4935,
-        "sha256": "23def333e364c2bebb179d4b46b03ef1c3cd340041acaced2364018935a6c935"
+        "bytes": 4929,
+        "sha256": "2c597b8cf14273419fb6cdf6a30d5aa0ff8cc1dc34b0e32cd9d071c6c0402bc8"
       },
       "review": {
         "status": "pending",
@@ -23991,9 +24111,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/desktop/src/client/diagnostics.module.css",
-        "bytes": 1415,
-        "sha256": "11cabcff1a66d032a68ed7084ee495177e25b9d1ad45ef09670a1e3545f56074"
+        "path": "packages/plugins/desktop/src/client/diagnostics.css",
+        "bytes": 1668,
+        "sha256": "a565e6aff4ecc9ec7d8bd7c340b9d33f392a32c158d8f5ab12bd015e5485b420"
       },
       "review": {
         "status": "pending",
@@ -24132,8 +24252,8 @@
     {
       "file": {
         "path": "packages/plugins/desktop/src/client/power-ui.tsx",
-        "bytes": 3098,
-        "sha256": "a04425e1cf405edb8ce373cbea691c4c5be7408d48805560ef04e10c4962faad"
+        "bytes": 3143,
+        "sha256": "419a067e05513891eef3e2b01176ff7d36365c682f8e87481bdc8e37b679f5c3"
       },
       "review": {
         "status": "pending",
@@ -24151,9 +24271,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/desktop/src/client/power.module.css",
-        "bytes": 2064,
-        "sha256": "d9a366969c2d2566cb9509b8eb1472a404c300966d9d86b0410b658b09a49677"
+        "path": "packages/plugins/desktop/src/client/power.css",
+        "bytes": 2291,
+        "sha256": "ffd15147d60a34b7492ea945ab35c846b1be071c689670d7627ecf375a629e0c"
       },
       "review": {
         "status": "pending",
@@ -24272,8 +24392,8 @@
     {
       "file": {
         "path": "packages/plugins/desktop/src/client/preferences-styles.ts",
-        "bytes": 231,
-        "sha256": "0ab9598457e63a0e81ff7ff89f7b72eb78b80ca1a2fdf4a874ec32b293193ad7"
+        "bytes": 186,
+        "sha256": "f1ae401ae179c05cb1fb213c0fcb88e96d64456251b04eb9e8de257bb83103c3"
       },
       "review": {
         "status": "pending",
@@ -24311,9 +24431,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/desktop/src/client/preferences.module.css",
-        "bytes": 7411,
-        "sha256": "03cfcc90927648a0ba3979de53d38461eec91feae0ed5a757b83f5026d0f361d"
+        "path": "packages/plugins/desktop/src/client/preferences.css",
+        "bytes": 9493,
+        "sha256": "336db604cb6b208cc423f9226ddb22827c4a444dc4b59d7d6042b4d632fd8848"
       },
       "review": {
         "status": "pending",
@@ -24331,9 +24451,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/desktop/src/client/recovery.module.css",
-        "bytes": 65,
-        "sha256": "77afa59361174dabc81e1cedf663ec48c94588e1d042a598b59a2155b8beba77"
+        "path": "packages/plugins/desktop/src/client/recovery.css",
+        "bytes": 90,
+        "sha256": "7baf6d4a17af925e1191554a2f9a6fb6543f3a5a4c0cfb1b7c35cb6974a065be"
       },
       "review": {
         "status": "pending",
@@ -24352,8 +24472,8 @@
     {
       "file": {
         "path": "packages/plugins/desktop/src/client/recovery.tsx",
-        "bytes": 4824,
-        "sha256": "872a6c934e4f08cb6641f36e9e457dc1c5349e55d1c5dbf33b1bb74d02b4462c"
+        "bytes": 4839,
+        "sha256": "82fdf596ac10ab7187d001cf2160eb825dfb0d2b37ae4f65f078b79f74e3a11d"
       },
       "review": {
         "status": "pending",
@@ -24411,9 +24531,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/desktop/src/client/runtime-status.module.css",
-        "bytes": 1525,
-        "sha256": "ed3d2aaaee113cca0a39d98290bf656e549004f8838e89ea00cc80dc1bbe49a7"
+        "path": "packages/plugins/desktop/src/client/runtime-status.css",
+        "bytes": 1888,
+        "sha256": "75cee172ad0177358616bd3a85ed11929282925f5293d929ea5b4a7546254b58"
       },
       "review": {
         "status": "pending",
@@ -24432,8 +24552,8 @@
     {
       "file": {
         "path": "packages/plugins/desktop/src/client/runtime-status.tsx",
-        "bytes": 6697,
-        "sha256": "a555386197e4a2159060a2ecbc337fabd32e4e2bbe4c3efe8a87f0ba54cd2273"
+        "bytes": 7055,
+        "sha256": "b2ebec26b51d4bdc0b68d0d64acb01a2a8f09cb0ab5866f8ad60ba405a380fb6"
       },
       "review": {
         "status": "pending",
@@ -24491,9 +24611,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/desktop/src/client/style-modules.d.ts",
-        "bytes": 136,
-        "sha256": "ca8c537e53539dc40825be574a82b7aa63a92abfa3e2b7f2f9eee231d68cc7a3"
+        "path": "packages/plugins/desktop/src/client/styles.d.ts",
+        "bytes": 61,
+        "sha256": "d590bc2b59eccfae076a7dd5c16cc48117c83fc5aa3fab40442eb266e4b37e39"
       },
       "review": {
         "status": "pending",
@@ -24572,8 +24692,8 @@
     {
       "file": {
         "path": "packages/plugins/desktop/src/client/updater-ui.tsx",
-        "bytes": 6128,
-        "sha256": "8932a8b182e522dd4cacca9e04835c83e880e19fbde2fd8ba2f45d245126a5ab"
+        "bytes": 6118,
+        "sha256": "02bed5fdada25e80d9453fdcc2ace7d951af783fe33749bb57a7b13ac887c502"
       },
       "review": {
         "status": "pending",
@@ -24591,9 +24711,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/desktop/src/client/updater.module.css",
-        "bytes": 2271,
-        "sha256": "cfa799cc0226db365b321465c9120555e1d6ac7c8cc0e2c1f44a3fd95e5013e5"
+        "path": "packages/plugins/desktop/src/client/updater.css",
+        "bytes": 2651,
+        "sha256": "f51e9eb47c985ccc3def98a1417b0e24427b383bab4241b18c293ccaa748a96c"
       },
       "review": {
         "status": "pending",
@@ -24651,9 +24771,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/desktop/src/client/window-controls.module.css",
-        "bytes": 3655,
-        "sha256": "df1cd4edf546a140a7df99b34fc4bb1d7ec03c4efbb7bd2dc9b49ee0236d7cf2"
+        "path": "packages/plugins/desktop/src/client/window-controls.css",
+        "bytes": 4523,
+        "sha256": "b0309578d61c717bfbe046046f720d120813aa5de83acf138825ac969b61ef34"
       },
       "review": {
         "status": "pending",
@@ -24672,8 +24792,8 @@
     {
       "file": {
         "path": "packages/plugins/desktop/src/client/window-controls.tsx",
-        "bytes": 8257,
-        "sha256": "7b52d4c8763d6f77d8e83116655a3504c4d9602f28ef98b557f313e0cffd757d"
+        "bytes": 8255,
+        "sha256": "6e229bf4e1fecc82249d14e45db58b1700d603a092b0669326720f91ccb14c2e"
       },
       "review": {
         "status": "pending",
@@ -25012,8 +25132,8 @@
     {
       "file": {
         "path": "packages/plugins/files/package.json",
-        "bytes": 1833,
-        "sha256": "01e883b803debcb28dab3bf58e112c60ca21bf3bc68f168998cbc03cf294be76"
+        "bytes": 1832,
+        "sha256": "9a03c44cfa737d299fb8b2a0676f568459211d27075b0224d23aa7782ea25199"
       },
       "review": {
         "status": "pending",
@@ -25671,9 +25791,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/files/src/client/ui/files.module.css",
-        "bytes": 46507,
-        "sha256": "8ff72f3079de6adab2c963133237a6e73374c7a014aaa6a2ffbe1ea0f4bdae2e"
+        "path": "packages/plugins/files/src/client/ui/files.css",
+        "bytes": 51288,
+        "sha256": "0bdb410059f75ee62b660bfa1146085f65a2ce11fc18b37ca7811da0f7306e93"
       },
       "review": {
         "status": "pending",
@@ -25852,8 +25972,8 @@
     {
       "file": {
         "path": "packages/plugins/files/src/client/ui/panel.tsx",
-        "bytes": 90315,
-        "sha256": "2b16ffa40a982f565b941a9ff04f1058760a07c3d860b9c33b20b0189c5025ed"
+        "bytes": 90324,
+        "sha256": "1df5799990c19559baf937d3c34baa7c96afb023f31336686164bc575a6b5a45"
       },
       "review": {
         "status": "pending",
@@ -25932,8 +26052,8 @@
     {
       "file": {
         "path": "packages/plugins/files/src/client/ui/styles.ts",
-        "bytes": 247,
-        "sha256": "42b307189cbfdff8f21cca55004b4805195d27270795b2a55477d28b33fa3b19"
+        "bytes": 227,
+        "sha256": "d8f3e945de0c1d4b96f8be3bc0896981f644a5128cad9a862cf3c3bd00154eb9"
       },
       "review": {
         "status": "pending",
@@ -26232,8 +26352,8 @@
     {
       "file": {
         "path": "packages/plugins/market/package.json",
-        "bytes": 1521,
-        "sha256": "87acbf5463c22def63aae0b9f28d4d6bfe67b8e9e61b792a9a5f5fe37ba38a72"
+        "bytes": 1520,
+        "sha256": "4e87d9d03ca69a6c44ac5f71c1353d2b1c12ac1dda2ee87e5b780877bd9ab232"
       },
       "review": {
         "status": "pending",
@@ -26331,9 +26451,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/market/src/client/ui.module.css",
-        "bytes": 1311,
-        "sha256": "c9d9221e98dd3351544d5d66ef2b25e66bbc15397ca13b3420630a869aaba5c4"
+        "path": "packages/plugins/market/src/client/ui.css",
+        "bytes": 1441,
+        "sha256": "95e0607ed27af687937d0d32a0886c53a5cf8c3703014fadca172557de4831d4"
       },
       "review": {
         "status": "pending",
@@ -26352,8 +26472,8 @@
     {
       "file": {
         "path": "packages/plugins/market/src/client/ui.tsx",
-        "bytes": 14122,
-        "sha256": "2b1396e102e2f6b459747cc101ec7ce611f37f5739f41b6b53bbcb1841e6dd5f"
+        "bytes": 14132,
+        "sha256": "1e8b690455d95113b1ab158f33424d5ea484dff9b5daec77db484c20c65cc8e2"
       },
       "review": {
         "status": "pending",
@@ -26472,8 +26592,8 @@
     {
       "file": {
         "path": "packages/plugins/plugins/package.json",
-        "bytes": 1468,
-        "sha256": "44f44591f523541fbc11fc289b7896d2a530875c78b532471bc1d32c39cb3c64"
+        "bytes": 1467,
+        "sha256": "674e0b5e9d78a0b2af56eed396131e1b9a798913e72262a47d57531dfe4fc966"
       },
       "review": {
         "status": "pending",
@@ -26571,9 +26691,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/plugins/src/client/style-modules.d.ts",
-        "bytes": 136,
-        "sha256": "ca8c537e53539dc40825be574a82b7aa63a92abfa3e2b7f2f9eee231d68cc7a3"
+        "path": "packages/plugins/plugins/src/client/styles.d.ts",
+        "bytes": 61,
+        "sha256": "d590bc2b59eccfae076a7dd5c16cc48117c83fc5aa3fab40442eb266e4b37e39"
       },
       "review": {
         "status": "pending",
@@ -26591,9 +26711,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/plugins/src/client/ui.module.css",
-        "bytes": 745,
-        "sha256": "8cdf27e2fa0906f433a56052baa0bbfc5845893d5dff8620f4d4fb84e371ec51"
+        "path": "packages/plugins/plugins/src/client/ui.css",
+        "bytes": 809,
+        "sha256": "9fa074673bac1c9e382fcf267a547c79ce633ff4ede569f35669eddfa9dd06d4"
       },
       "review": {
         "status": "pending",
@@ -26612,8 +26732,8 @@
     {
       "file": {
         "path": "packages/plugins/plugins/src/client/ui.tsx",
-        "bytes": 14957,
-        "sha256": "3a491ee03126fe0db1cf0661914692be8f771508d1bd20cb7ca8a0214a82e2c2"
+        "bytes": 14990,
+        "sha256": "1a3e50619faa967c2c850f44e66e7d1b9caf0eaac9ffd0d7ad382da3e768d378"
       },
       "review": {
         "status": "pending",
@@ -26752,8 +26872,8 @@
     {
       "file": {
         "path": "packages/plugins/remote-desktop/package.json",
-        "bytes": 1798,
-        "sha256": "9dd3548ce5bc5f53917acfae0a8b8a209c48ac993106a7b1cc52e12e04a8ca55"
+        "bytes": 1797,
+        "sha256": "8a9f99f48021e4cce65c7face2c47aa3fce88c3adb89876bb79636c14c01c319"
       },
       "review": {
         "status": "pending",
@@ -27291,9 +27411,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/remote-desktop/src/client/ui/remote-desktop.module.css",
-        "bytes": 9134,
-        "sha256": "6fa7e7e058fdfef2847c5a2cf243bdf3487112313dd85a8f9fc6f0f063449d29"
+        "path": "packages/plugins/remote-desktop/src/client/ui/remote-desktop.css",
+        "bytes": 10594,
+        "sha256": "6822ee3f29b37eb20d8dea9d84c8000cfe7254ccb288969bce25a5b88cf2b310"
       },
       "review": {
         "status": "pending",
@@ -27372,8 +27492,8 @@
     {
       "file": {
         "path": "packages/plugins/remote-desktop/src/client/ui/styles.ts",
-        "bytes": 238,
-        "sha256": "c5c0265bd4b054db003b985f1256bae707672e68a3734d0d4019fd44bed14414"
+        "bytes": 230,
+        "sha256": "bb4f119e1ccedebe47c4a010f2c7eef6b9da53bc5ee2398f044cee5f622e232d"
       },
       "review": {
         "status": "pending",
@@ -27492,8 +27612,8 @@
     {
       "file": {
         "path": "packages/plugins/remote-desktop/src/client/ui/web-view.tsx",
-        "bytes": 9002,
-        "sha256": "c5ed857f7f5f78aea1de259acae48b51d6a98ab096748ddf3147817c2ec37e2f"
+        "bytes": 9011,
+        "sha256": "41d0a15ac4eefa6835ff590637d17a5b3b637034abe3211e22766c60f3cd5575"
       },
       "review": {
         "status": "pending",
@@ -27692,8 +27812,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/package.json",
-        "bytes": 2626,
-        "sha256": "f61e9dd1d85038f89818315fabd6f3bae2787a348b2684e5119e0d57b2364ae7"
+        "bytes": 2625,
+        "sha256": "97f25ffcffe2372b36aa45e763cb3ea44ef239ca203c87c962d432e522a126f4"
       },
       "review": {
         "status": "pending",
@@ -28911,9 +29031,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/drop/drop.module.css",
-        "bytes": 3298,
-        "sha256": "d8b846eb06e3dcae4fd5029ab25ad531ce18a23cbb41cc570a278e3de9935fc2"
+        "path": "packages/plugins/terminals/src/client/drop/drop.css",
+        "bytes": 3675,
+        "sha256": "65c3f591f3b70da28045f290dfdcdf6513f7454018236c8c0f1b19335d999ba8"
       },
       "review": {
         "status": "pending",
@@ -28992,8 +29112,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/drop/styles.ts",
-        "bytes": 217,
-        "sha256": "8ca6ccf638bf78be4fa8695c6e836c9158c7213df68f9c80d120d183d7c5b546"
+        "bytes": 174,
+        "sha256": "60dd27a7b8740ab37ccabcb4eec40b66ae0002f777da33c6d646836cb99e0dd6"
       },
       "review": {
         "status": "pending",
@@ -29171,9 +29291,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/history/history.module.css",
-        "bytes": 5204,
-        "sha256": "4de228656dac288a33037e41a74c7265a9ec1809e888633aabe43e7f572afa88"
+        "path": "packages/plugins/terminals/src/client/history/history.css",
+        "bytes": 6152,
+        "sha256": "0a51d2de6862e63df020ee60727c9d816ec3e9b6dd645bbdd41f832d412570dd"
       },
       "review": {
         "status": "pending",
@@ -29192,8 +29312,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/history/index.tsx",
-        "bytes": 3118,
-        "sha256": "22a7a4857581fd741f2e13ee953f8c8a59a6da140c832129a5fe9fa647b999c1"
+        "bytes": 3111,
+        "sha256": "689a681d9cee09abc3ab28e12dc718dfba6be51d8f8a28aba7bf7dbf75a5f46f"
       },
       "review": {
         "status": "pending",
@@ -29232,8 +29352,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/history/popover.tsx",
-        "bytes": 11191,
-        "sha256": "24825f0fb58a9d8701486e8768451898c851221cfa6a76654db26565083b6e0e"
+        "bytes": 11158,
+        "sha256": "7fd393ab0fe0ce8c1769a42191a9198cc97aa1faa94c66cd9594060c92158eaf"
       },
       "review": {
         "status": "pending",
@@ -29272,8 +29392,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/history/settings.tsx",
-        "bytes": 2245,
-        "sha256": "d7692cb000d927628687617db6acf9bf6e0983567d4f891ec3f17c3470a4696e"
+        "bytes": 2212,
+        "sha256": "88823dbb9d6f0ef8ec72e11b5a819a572607fe3ec0d0d8877a56656e9add396f"
       },
       "review": {
         "status": "pending",
@@ -29311,9 +29431,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/interactions/interactions.module.css",
-        "bytes": 2812,
-        "sha256": "01e1403aff379afa29aa7ed4a933a5700ed6f056fb3d33944134795355c59b8d"
+        "path": "packages/plugins/terminals/src/client/interactions/interactions.css",
+        "bytes": 3280,
+        "sha256": "8b9f834b9d6130f90666c0525d5245c04384ae15af9d983a5d418e8f8076cbe8"
       },
       "review": {
         "status": "pending",
@@ -29412,8 +29532,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/interactions/search-bar.tsx",
-        "bytes": 4131,
-        "sha256": "aa089aaeb2f0d7e27ab8db07a331661134a7def076ec902790fa3d1a81f53f90"
+        "bytes": 4105,
+        "sha256": "2ece970959183e53cd7eab9b9790f6cdef1e09369b495eeedd622df151b6fe87"
       },
       "review": {
         "status": "pending",
@@ -29452,8 +29572,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/keybar/index.tsx",
-        "bytes": 2318,
-        "sha256": "905822eca4319c15bcd222ebdf3307692318746caef16708b8ca60e37d9c5f16"
+        "bytes": 2311,
+        "sha256": "5a7c28d7f960aa72221589854e07c4fd3e7ba568cc62ce0139c63de325e1e7a6"
       },
       "review": {
         "status": "pending",
@@ -29471,9 +29591,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/keybar/keybar.module.css",
-        "bytes": 6373,
-        "sha256": "8b79c91dd696fb52ca2322334628ad8cd1095f38fef1de48d0f7fdeb0d6271c5"
+        "path": "packages/plugins/terminals/src/client/keybar/keybar.css",
+        "bytes": 7098,
+        "sha256": "95e448eca34aeb5c924000e4a349baf151167cf155704a46ca37649c255df580"
       },
       "review": {
         "status": "pending",
@@ -29532,8 +29652,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/keybar/panel.tsx",
-        "bytes": 16941,
-        "sha256": "806c0c2b7241427bd8cc9a23411c5d023c3043e8a596b03e29946129360353f1"
+        "bytes": 16908,
+        "sha256": "5a461aeceb648562382e2cf7d503d100dd16a9813e5da742475d197e14b056e6"
       },
       "review": {
         "status": "pending",
@@ -29612,8 +29732,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/paste-dialog.tsx",
-        "bytes": 3081,
-        "sha256": "7de2a6b4389a74f018c597ad5828f69620bd6f558d03fcf8d8f1dc245863b009"
+        "bytes": 3045,
+        "sha256": "e0f7aec6eacd57cf32a9efda4acf5d6c724b0e2ff6409329594e2795a9cab4f7"
       },
       "review": {
         "status": "pending",
@@ -29672,8 +29792,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/profiles/index.tsx",
-        "bytes": 1339,
-        "sha256": "d6b2a10d41f9d53bda9f4e9c750789b79ea749e97a3929933223672563f5b72f"
+        "bytes": 1332,
+        "sha256": "b92a51045aaaf07b5778016a294dd938e3a7f5511188345aa4556f7a0fb79dce"
       },
       "review": {
         "status": "pending",
@@ -29712,8 +29832,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/profiles/panel.tsx",
-        "bytes": 22171,
-        "sha256": "42db73fef3e2cc0eba07df27588ed60862ec26919eb632a5938b7666db1ac0ac"
+        "bytes": 22138,
+        "sha256": "d14d8ef0ac9b09587caf5f690d501fba5fb32bf64cc9fbff76d72881f7324856"
       },
       "review": {
         "status": "pending",
@@ -29731,9 +29851,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/profiles/profiles.module.css",
-        "bytes": 4582,
-        "sha256": "0de01054ff73cac857ac4b0dc3400874870b614991196c85cf7b25780c6beb68"
+        "path": "packages/plugins/terminals/src/client/profiles/profiles.css",
+        "bytes": 6230,
+        "sha256": "f1fc56b454417afe118ad5d68c092a9693158d28762867ff73be59667a542c0d"
       },
       "review": {
         "status": "pending",
@@ -29851,9 +29971,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/rendering/rendering.module.css",
-        "bytes": 619,
-        "sha256": "a77b35624664f1233dc60c076bcd81c779d6a466451db737b3a419ef08c01c15"
+        "path": "packages/plugins/terminals/src/client/rendering/rendering.css",
+        "bytes": 653,
+        "sha256": "a4b1235dc6551ac7dca4313fdff3edf1f11519bb5f03e40ab11996b272fb9fff"
       },
       "review": {
         "status": "pending",
@@ -29872,8 +29992,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/rendering/timestamp-tooltip.tsx",
-        "bytes": 1269,
-        "sha256": "7f49029c4b60bb5e73a79f214bd9099fe0d519c2612ecd368a3afcf9faecd62c"
+        "bytes": 1239,
+        "sha256": "a0540482e822ba9dacd1d660df6d739f7fd2a7d751e4bdcc896d255583161a6e"
       },
       "review": {
         "status": "pending",
@@ -29992,8 +30112,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/session/reconnect-overlay.tsx",
-        "bytes": 2489,
-        "sha256": "639ba25295884cfe58f1e2a91b498ce05ff7065c45d78f512e88891bdfd55bce"
+        "bytes": 2458,
+        "sha256": "d0ff77b5e394638630d16613da69f42956175cd47ab0f989b921a704709aa644"
       },
       "review": {
         "status": "pending",
@@ -30011,9 +30131,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/session/reconnect.module.css",
-        "bytes": 2304,
-        "sha256": "f5558891ead5f1f200ba6eb14f761878cf246ac8031f9e23fa2167fa7695389f"
+        "path": "packages/plugins/terminals/src/client/session/reconnect.css",
+        "bytes": 2734,
+        "sha256": "68e5ed789f7acf531dbde7365acf3c8da35982e7ef8195211e2d74435694835c"
       },
       "review": {
         "status": "pending",
@@ -30131,9 +30251,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/style-modules.d.ts",
-        "bytes": 136,
-        "sha256": "ca8c537e53539dc40825be574a82b7aa63a92abfa3e2b7f2f9eee231d68cc7a3"
+        "path": "packages/plugins/terminals/src/client/styles.d.ts",
+        "bytes": 61,
+        "sha256": "d590bc2b59eccfae076a7dd5c16cc48117c83fc5aa3fab40442eb266e4b37e39"
       },
       "review": {
         "status": "pending",
@@ -30212,8 +30332,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/suggestions/panel.tsx",
-        "bytes": 3626,
-        "sha256": "73106ac01c5e945529e4a9023e950d99ac2f4405088f1c23a8c42588dba22352"
+        "bytes": 3593,
+        "sha256": "23f3cff40da33df0add4be004f58beccaa68a21bbb323c376e7bc83af7b1e283"
       },
       "review": {
         "status": "pending",
@@ -30251,9 +30371,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/suggestions/suggestions.module.css",
-        "bytes": 3021,
-        "sha256": "09fa5a3ffa7e6d40e62e69cd97204a06f58abf21343bb416de2627e31cb44aa4"
+        "path": "packages/plugins/terminals/src/client/suggestions/suggestions.css",
+        "bytes": 3821,
+        "sha256": "247b42813b2ccd91e37d2d5bafb4ee84baf08ab4fe2f6f5cd5c464d18f3542b8"
       },
       "review": {
         "status": "pending",
@@ -30432,8 +30552,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/themes/index.tsx",
-        "bytes": 3361,
-        "sha256": "13b9ce8ec3701e2466d12185a852441310d1ae88060197b270b931195e4cf5e0"
+        "bytes": 3354,
+        "sha256": "bc6e8d622b2fd4fe039568070b14a56df14194e03930528cf8b98137edff948e"
       },
       "review": {
         "status": "pending",
@@ -30472,8 +30592,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/themes/panel.tsx",
-        "bytes": 39598,
-        "sha256": "38d819a7d29c906273ec9eb0c39d95b7ff5f44edfe3971841c8bfcae61aa9d5a"
+        "bytes": 39585,
+        "sha256": "62b3442219d2215204298989a919e29fd2bae41b35d68754d469b63d80830e37"
       },
       "review": {
         "status": "pending",
@@ -30491,9 +30611,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/themes/themes.module.css",
-        "bytes": 14489,
-        "sha256": "c4db94e62dc7b8fd916776b823c17aeee1108ea7539860aefc08ff25e6c88274"
+        "path": "packages/plugins/terminals/src/client/themes/themes.css",
+        "bytes": 16375,
+        "sha256": "065cc9c6a28b63fb04444cb29502af9211ba0349b3af245ffeaf2ab0f5e56066"
       },
       "review": {
         "status": "pending",
@@ -30552,8 +30672,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/tools/index.tsx",
-        "bytes": 15606,
-        "sha256": "11259a77bee54f95031b4a1b4a40f53d094f1521092d11d8f689817b666f3938"
+        "bytes": 15599,
+        "sha256": "7d2895f606b585a87edec15ca0752375db7b238dc76f8fcc347176349bb406dd"
       },
       "review": {
         "status": "pending",
@@ -30752,8 +30872,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/tools/styles.ts",
-        "bytes": 255,
-        "sha256": "059427d25eb4cf0bf26175144d0e4f48965ab342d32376c1f0f5186e99776f0f"
+        "bytes": 222,
+        "sha256": "112c805ee26632f6b682337106a08149970dddb4654aee90e28005cacddb41c0"
       },
       "review": {
         "status": "pending",
@@ -30771,9 +30891,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/tools/tools.module.css",
-        "bytes": 18499,
-        "sha256": "9494e2a3b7b188cea8b5f73bf5a2cd9bdc32f2d5ae980c2b5b30df83413cfcae"
+        "path": "packages/plugins/terminals/src/client/tools/tools.css",
+        "bytes": 21292,
+        "sha256": "69c5462cc30546786cf81a96e7caf6eba2ba8ca0df7b09a7d35f121113d7583b"
       },
       "review": {
         "status": "pending",
@@ -30872,8 +30992,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/transfer-styles.ts",
-        "bytes": 238,
-        "sha256": "7870d718607b04e0edcd8aa253ceb5de88f0e142e94e5a2a1af048701ec8fca7"
+        "bytes": 231,
+        "sha256": "edd82cada90e5549af3e0700e2a8d933d053bbde9b2065e11647548e6c274243"
       },
       "review": {
         "status": "pending",
@@ -30911,9 +31031,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/transfer.module.css",
-        "bytes": 5281,
-        "sha256": "386104fe5f9a3a4fcf8e93423e631dafe33873560be2a71dd440493f6f4d451f"
+        "path": "packages/plugins/terminals/src/client/transfer.css",
+        "bytes": 5940,
+        "sha256": "034b90533887a2e31bc82c8492c647755fe92c129dbc6431e3d71ebeb0a55d54"
       },
       "review": {
         "status": "pending",
@@ -30931,9 +31051,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/terminals/src/client/ui.module.css",
-        "bytes": 11086,
-        "sha256": "f57efe0609e4ae164b5a74d93b89708cc7e881a87160604a4b80a5ab7227db38"
+        "path": "packages/plugins/terminals/src/client/ui.css",
+        "bytes": 12027,
+        "sha256": "82d1fe54ff4456c4bc8f2b83c5a5aac71497900210eb483bd9e40f60b0109f68"
       },
       "review": {
         "status": "pending",
@@ -30952,8 +31072,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/ui.tsx",
-        "bytes": 97759,
-        "sha256": "66baa0057c7788b3b7576461c41bd574d0d7c69a75401b401943be291dbab927"
+        "bytes": 97688,
+        "sha256": "da10320e22180d8527c255be403b1ea2e57bbb1a92abf0ba07e32eaec902c5f1"
       },
       "review": {
         "status": "pending",
@@ -31792,8 +31912,8 @@
     {
       "file": {
         "path": "packages/plugins/transfers/package.json",
-        "bytes": 1800,
-        "sha256": "62da70f0ed2ea5e5e9732b41f99e33d8fc70a82b533fc4b7e37ded3037835198"
+        "bytes": 1799,
+        "sha256": "521a18b977a7476cd292be94c60e7604ba08f994ede7faa1d8838b3af0a5a62a"
       },
       "review": {
         "status": "pending",
@@ -32011,9 +32131,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/transfers/src/client/style-modules.d.ts",
-        "bytes": 133,
-        "sha256": "0d4176362f0af814a33efcafa558fb29fca9599904aba83005cb9a5f409341d8"
+        "path": "packages/plugins/transfers/src/client/styles.d.ts",
+        "bytes": 59,
+        "sha256": "30ff32b20ff0d6bebdaf8631949e171176368fc7096ec3b88f43ecc98188b737"
       },
       "review": {
         "status": "pending",
@@ -32152,8 +32272,8 @@
     {
       "file": {
         "path": "packages/plugins/transfers/src/client/ui/styles.ts",
-        "bytes": 231,
-        "sha256": "e7ec7838c29e02669725b7d1a46c549bc96d77f52a4191504fe953677307b48f"
+        "bytes": 215,
+        "sha256": "6cd93df9742c6bb9971e76e9ed138d17ea0d299b1f268ce550f14fc08c0097e8"
       },
       "review": {
         "status": "pending",
@@ -32171,9 +32291,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/transfers/src/client/ui/transfers.module.css",
-        "bytes": 5887,
-        "sha256": "56077cbeed266fba605dc266e817a5201204a6c82cadcb3564f79b378be9c3ac"
+        "path": "packages/plugins/transfers/src/client/ui/transfers.css",
+        "bytes": 6413,
+        "sha256": "259df7a9ac1348dcb9a43d21d7dc7e826fb9f9f96de5c08897177d328be5f4d5"
       },
       "review": {
         "status": "pending",
@@ -32392,8 +32512,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/package.json",
-        "bytes": 877,
-        "sha256": "7721dc20464cd7176005b7d38225edc60d7f6919747e62bc37bebc0f0e02a2bd"
+        "bytes": 876,
+        "sha256": "fd997affb4078fc81ea45e0ada50aa0ac825393c3bd3e63def281c2f7fb56bb9"
       },
       "review": {
         "status": "pending",
@@ -32412,8 +32532,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/src/client/activity-rail.tsx",
-        "bytes": 2737,
-        "sha256": "267b5251a08865fd384fe51b80e6775f0f5f88b1c87c12b6e459d89cb78da00b"
+        "bytes": 2694,
+        "sha256": "fd6ac3b7196a4dd60ceb7e94cf0415d46c7e97d7fdf71db3c02c8432d9b6ddff"
       },
       "review": {
         "status": "pending",
@@ -32432,8 +32552,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/src/client/arrangement.tsx",
-        "bytes": 28182,
-        "sha256": "7dd43498dfbd1c998ae871055a9bcbf686d332a9a502bc816da27b9ce7c20ee0"
+        "bytes": 28136,
+        "sha256": "0a29d7cd5dc2154dab91c1f321ded9acc387ee60d19eb1363243e0fa03bec7f0"
       },
       "review": {
         "status": "pending",
@@ -32452,8 +32572,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/src/client/command-palette.tsx",
-        "bytes": 7528,
-        "sha256": "95179321923f7bb9aa976f6cafdc38ecd079bd5bff37b56da2ca6abc675110ac"
+        "bytes": 7492,
+        "sha256": "d4a644d868e1e3aab6c29d640ef4c8a35f70678403f9782a7cf83c06f2ed553c"
       },
       "review": {
         "status": "pending",
@@ -32472,8 +32592,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/src/client/index.tsx",
-        "bytes": 24133,
-        "sha256": "cd0940d093e6bbfe85508339048d444e5a074c39d88796348ac9577ef56eed00"
+        "bytes": 24110,
+        "sha256": "bc956221d629d15de3edf423cfe3888953aae6acdbc9c0274b90f0e76eb80cb1"
       },
       "review": {
         "status": "pending",
@@ -32512,8 +32632,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/src/client/more-actions.tsx",
-        "bytes": 1958,
-        "sha256": "c208368de46b03259390e9dab21f27ef035e115463ad7c69f2204558937d017c"
+        "bytes": 1928,
+        "sha256": "6d778a9a20340b1f8ebfcbb1335297688ce065474894de57673e9b7bce533ec1"
       },
       "review": {
         "status": "pending",
@@ -32552,8 +32672,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/src/client/named-menu.tsx",
-        "bytes": 5458,
-        "sha256": "0db06bc7f943796fef6ef8e0a8c81f00a82f16dbfc959c5980fd1b1e0ffea720"
+        "bytes": 5415,
+        "sha256": "c7bfa14599dc946ba74dbfcc867711c1ac70c152cfff850f4927a7217226b6d2"
       },
       "review": {
         "status": "pending",
@@ -32592,8 +32712,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/src/client/native-controls.ts",
-        "bytes": 1539,
-        "sha256": "346453d75cd79511bfef30ac7f4b7f7f767ee0428c4606b835558b8ca758d049"
+        "bytes": 1546,
+        "sha256": "5662ef0b0bd84acb1ff23123491aa00da5b4fd5cdc58eb23e272bb72de607c6c"
       },
       "review": {
         "status": "pending",
@@ -32651,9 +32771,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/workspace/src/client/palette.module.css",
-        "bytes": 2445,
-        "sha256": "fc0a166615418508b9e657afdf18213311f3ecf88c76479ac2eb70338e5ac35f"
+        "path": "packages/plugins/workspace/src/client/palette.css",
+        "bytes": 2859,
+        "sha256": "18965843f8391dceef61bdb9744b48e2cb1248500d73ecf11164c89773704a83"
       },
       "review": {
         "status": "pending",
@@ -32672,8 +32792,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/src/client/palette.tsx",
-        "bytes": 6124,
-        "sha256": "19fafdd6a3ae19a4a16298ba605bc5cd773bb47df488472c8e5a1d3e70b63e74"
+        "bytes": 6117,
+        "sha256": "b6a61b36149cc251bc7a8beabddc12a4a1eae7564deb2cc5e0e3b595a7d21c9d"
       },
       "review": {
         "status": "pending",
@@ -32812,8 +32932,8 @@
     {
       "file": {
         "path": "packages/plugins/workspace/src/client/startup-settings.tsx",
-        "bytes": 7426,
-        "sha256": "b1238981a3bd77f31d2d8b0e9ef63941e3f92c13ce3cfbfaca905a02a3728af9"
+        "bytes": 7393,
+        "sha256": "f1ff66237babd170dc7afbca47ceec2918756aa4ac19184067abbb0753fbe6e3"
       },
       "review": {
         "status": "pending",
@@ -32831,9 +32951,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/workspace/src/client/startup.module.css",
-        "bytes": 2773,
-        "sha256": "29f3c373f485109831774d8bcf00064c08d0ac9eaa32990b5486822d1fb17cf7"
+        "path": "packages/plugins/workspace/src/client/startup.css",
+        "bytes": 3092,
+        "sha256": "f91c40d6ae65e4732fda9cb528fe916d8c286f69e17b0213d194096f543d6501"
       },
       "review": {
         "status": "pending",
@@ -32891,9 +33011,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/workspace/src/client/style-modules.d.ts",
-        "bytes": 136,
-        "sha256": "ca8c537e53539dc40825be574a82b7aa63a92abfa3e2b7f2f9eee231d68cc7a3"
+        "path": "packages/plugins/workspace/src/client/styles.d.ts",
+        "bytes": 61,
+        "sha256": "d590bc2b59eccfae076a7dd5c16cc48117c83fc5aa3fab40442eb266e4b37e39"
       },
       "review": {
         "status": "pending",
@@ -32931,9 +33051,9 @@
     },
     {
       "file": {
-        "path": "packages/plugins/workspace/src/client/workspace.module.css",
-        "bytes": 30896,
-        "sha256": "12c317d84cf08043fcf7ff7a805ee057288b28bda39dbada8506a089f2412bba"
+        "path": "packages/plugins/workspace/src/client/workspace.css",
+        "bytes": 34716,
+        "sha256": "bd36793acc30b00c6942600228bb6e3d38a51257ef0082fbd4830fe17cd0a9c1"
       },
       "review": {
         "status": "pending",
@@ -33452,8 +33572,8 @@
     {
       "file": {
         "path": "pnpm-lock.yaml",
-        "bytes": 408808,
-        "sha256": "42d393b720f5591f8501b3b403e65b8452513fcb9667f91c5d49a701fce99276"
+        "bytes": 321594,
+        "sha256": "fc3ed65169659e5aed55f614f117079f664182c28dbaa52c3c598065e529e944"
       },
       "review": {
         "status": "pending",
@@ -33473,7 +33593,7 @@
       "file": {
         "path": "pnpm-workspace.yaml",
         "bytes": 1542,
-        "sha256": "f0d057211f1c234572aadb6eb49ad0199d133a6702c636573288a7e719af1b57"
+        "sha256": "f407ced99582711ccfee0826ccc90cd34cdfe9f51608ac48f214137cebc63bb3"
       },
       "review": {
         "status": "pending",
@@ -33612,8 +33732,8 @@
     {
       "file": {
         "path": "scripts/build-level3.mjs",
-        "bytes": 16001,
-        "sha256": "a27394d0dd752075eebf74aedcd6f442c9b51898f7972e2b76c1e92bd6f32507"
+        "bytes": 15987,
+        "sha256": "553d8c2e433a9f698f8192ab60ee2ab4e60dc8a0aa5816e7d4110b9b0df71cbb"
       },
       "review": {
         "status": "pending",
@@ -33772,8 +33892,8 @@
     {
       "file": {
         "path": "scripts/client-css.mjs",
-        "bytes": 3672,
-        "sha256": "01b4bcf585d3c593a2655e5e6643b9d409bec6fc0fd792a37c6fc934e0e87ffb"
+        "bytes": 3201,
+        "sha256": "35426a9194613151eb081fcde5099b68aedf9f857497ee1eef6a69474fc45d3a"
       },
       "review": {
         "status": "pending",
@@ -33792,8 +33912,8 @@
     {
       "file": {
         "path": "scripts/client-platform.mjs",
-        "bytes": 2325,
-        "sha256": "d163b01a8476b71b6d6494dcb7a369bcebf1d7d7262224ba7d52eac629523ed7"
+        "bytes": 3494,
+        "sha256": "c5ed3f997ae40a60f1f5e3edecb006f16edbf3d7fb0eeb28f6ffec3908d8face"
       },
       "review": {
         "status": "pending",
@@ -33832,8 +33952,8 @@
     {
       "file": {
         "path": "scripts/commercialization/audit-independent-snapshot.mjs",
-        "bytes": 18584,
-        "sha256": "120ecfae922ab2126b1614c6c86cf4fa458f274998ebfadf2a725c4bae19120d"
+        "bytes": 18605,
+        "sha256": "d615c3da985335f0f778bc138a221cdf267c450be33e2534bc2aefff8b386938"
       },
       "review": {
         "status": "pending",
@@ -34833,7 +34953,7 @@
       "file": {
         "path": "scripts/dsh-framework.mjs",
         "bytes": 3899,
-        "sha256": "48eb27924ebae572ffc6982516078424add9d2077f5fa5e8cf0cd52232082cbb"
+        "sha256": "0beeb7d14eecda9050f9d29541506b8c022dd93e42be379c530354b4a946f6c3"
       },
       "review": {
         "status": "pending",
@@ -34932,8 +35052,8 @@
     {
       "file": {
         "path": "scripts/level3-architecture.mjs",
-        "bytes": 26346,
-        "sha256": "65c4e5df040f2e08d53dfdeb9bf561b1ee5d8fb07c915e78ed72e0b8b9204334"
+        "bytes": 26829,
+        "sha256": "29337aae2c901469211e973662ca91dde0f2f93546c61251ba567ce3bc3ba636"
       },
       "review": {
         "status": "pending",
@@ -35112,8 +35232,8 @@
     {
       "file": {
         "path": "scripts/level3-style-check.mjs",
-        "bytes": 3217,
-        "sha256": "f944d020311c7892a57653e1e1edcf9a9e2445e26a216593e8e2c9ef3926bbe4"
+        "bytes": 4143,
+        "sha256": "a2e91d70032398acfdec6e273ce7662a32b7d804f6d396eab8ba0a2ce2e4444b"
       },
       "review": {
         "status": "pending",
@@ -35132,8 +35252,8 @@
     {
       "file": {
         "path": "scripts/level3-style-policy.mjs",
-        "bytes": 10300,
-        "sha256": "5efc3a954df55a772bf8b744f41db099976fc7ad09c10b1ad4634b5a4c57a77e"
+        "bytes": 10707,
+        "sha256": "afebba18f203dda1c0f2ce160e78d5999d104ae6af5bcc0f79a68d944b3f4a14"
       },
       "review": {
         "status": "pending",
@@ -35352,8 +35472,8 @@
     {
       "file": {
         "path": "scripts/macos-bash-interactive.bash",
-        "bytes": 1681,
-        "sha256": "60d2cc3b9531ba658d910ab707a030f46892684afa9206e7572801116b2f3a6f"
+        "bytes": 2825,
+        "sha256": "e99fb1ccb2100df2ad9fda41382f4eb75090408767eca1ea39a27da590a3eb39"
       },
       "review": {
         "status": "pending",
@@ -35512,8 +35632,8 @@
     {
       "file": {
         "path": "scripts/pi-bundle.mjs",
-        "bytes": 8454,
-        "sha256": "4dd0fb5449a977303e0881c495caa838644e89829c4ec88f1a2e9b8aa12d8a81"
+        "bytes": 8767,
+        "sha256": "ba60055b9c25d96a072d245f250e8c3b320e3461e63cfc1bfd30fae19b4fe8f1"
       },
       "review": {
         "status": "pending",
@@ -35532,8 +35652,8 @@
     {
       "file": {
         "path": "scripts/pi-source-provenance.mjs",
-        "bytes": 4673,
-        "sha256": "a8eb75e09fb5783547efdcce94c8cea6300bd203db570e8eb11ce6e93f7ba570"
+        "bytes": 4823,
+        "sha256": "263b9a1baed981b6fc40978962785dd5172bdb760bc6f70c3f73e339187383aa"
       },
       "review": {
         "status": "pending",
@@ -35692,8 +35812,8 @@
     {
       "file": {
         "path": "scripts/retain-bootstrap-css.mjs",
-        "bytes": 719,
-        "sha256": "0a09ae605d17ab7dc16239eea2e4f35a3b4f17e85dd2158eab86ed6475e005ea"
+        "bytes": 734,
+        "sha256": "3bcf2ed869b4e0327a649b5801e831cc39f9a42b46d420b6c55a90c04962a1aa"
       },
       "review": {
         "status": "pending",
@@ -36192,8 +36312,8 @@
     {
       "file": {
         "path": "tests/e2e/level3-platform-window.spec.ts",
-        "bytes": 16074,
-        "sha256": "f219f22175c77ba942f8bade52800d4adfe0114e5dda2c7842df2b1893b88ce3"
+        "bytes": 20106,
+        "sha256": "6129d9630954228352ff8e16c0868701fc8963377d0ea8cbdc1a314a52c59ea4"
       },
       "review": {
         "status": "pending",
@@ -40152,8 +40272,8 @@
     {
       "file": {
         "path": "tests/integration/level3-desktop-package.test.ts",
-        "bytes": 69698,
-        "sha256": "d2c0980feeccbda4ef839ac6a797c410373bc0ac34ca9cb1f35500be024933a9"
+        "bytes": 70355,
+        "sha256": "01baa11afb4be3045368d55b46a10a0641ba291b1cfaa149801d40db71a79ca8"
       },
       "review": {
         "status": "pending",
@@ -41312,8 +41432,8 @@
     {
       "file": {
         "path": "tests/integration/level3-native-package-materials.test.ts",
-        "bytes": 8278,
-        "sha256": "1e18c49c51e730da3ad5c20858a7a25df2f8a91924023f6fc60a35b16f1eaf0e"
+        "bytes": 9184,
+        "sha256": "311e8e36ae02f6bbd019a4802e845af8f9049bc53df03022cbf30d9fe88b6857"
       },
       "review": {
         "status": "pending",
@@ -41472,8 +41592,8 @@
     {
       "file": {
         "path": "tests/integration/level3-pi-engine.test.ts",
-        "bytes": 22974,
-        "sha256": "3119fc9844e8d5ebe65cb926bfa2ea0ac928e6e939233a632cdf85f8cf7e13b0"
+        "bytes": 23920,
+        "sha256": "bd4bbda8fbaedb3d84fdb16317b493a9f54794f1af865a97dd74211bd7161602"
       },
       "review": {
         "status": "pending",
@@ -44072,8 +44192,8 @@
     {
       "file": {
         "path": "tests/integration/level3-web-assembly.test.ts",
-        "bytes": 12241,
-        "sha256": "2cacfe5feab71c22c0aea0809090f0ebf4d0b833a49a7f8ccb825b9f0395b233"
+        "bytes": 12407,
+        "sha256": "4f3da7521f424432bc134b717750117531e3600aa42df31062069b363f29419d"
       },
       "review": {
         "status": "pending",
@@ -44292,8 +44412,8 @@
     {
       "file": {
         "path": "tests/integration/level3-workspace-presentation.test.ts",
-        "bytes": 20166,
-        "sha256": "bd7c62a599f2b710bc46ca5615145897dbb44466414e296faea92c807e96b2f1"
+        "bytes": 20405,
+        "sha256": "d17b04322ba56d5e1c21c62e462a4afccb713170e3367be26008202b6faf5e45"
       },
       "review": {
         "status": "pending",
@@ -44692,8 +44812,8 @@
     {
       "file": {
         "path": "tests/support/level3-remote-workspace.ts",
-        "bytes": 4829,
-        "sha256": "98d34803c6f1f5da67c8c64db04b50f200994b8cc3420fc33b3e52a7cd24cb2f"
+        "bytes": 4845,
+        "sha256": "ddb7a5cb390d7f4d360c0e1a8427f6c2f90fcd0fee4531a16a413607b793f3d2"
       },
       "review": {
         "status": "pending",
@@ -44852,8 +44972,8 @@
     {
       "file": {
         "path": "tests/support/owned-product-styles.ts",
-        "bytes": 1533,
-        "sha256": "68bc17198c130518bdfed498c0b49106a53b68c9a3e5670ebaa90f17be70515c"
+        "bytes": 1616,
+        "sha256": "f2b28ff9cf68a8bed51bc9b8cedbfef3a843a8a5547ac5b57890d1c2565df88e"
       },
       "review": {
         "status": "pending",
@@ -45052,8 +45172,8 @@
     {
       "file": {
         "path": "tests/unit/axterm-shell-contrast.test.ts",
-        "bytes": 3946,
-        "sha256": "f17d3384adeb4762fdb1c732eeb1ce0b3d356105aceedb54d14a2eb6331cc088"
+        "bytes": 3992,
+        "sha256": "06b6a372c35f40c293857c8ebf32347a4a2d1668df2bc93b4a829cfbdc5fc15c"
       },
       "review": {
         "status": "pending",
@@ -45552,8 +45672,8 @@
     {
       "file": {
         "path": "tests/unit/independent-snapshot-preparation.test.ts",
-        "bytes": 13634,
-        "sha256": "bf0a725d7061cf1ceb2265e47636c54efae8b3eae25016dfeba51683804a399e"
+        "bytes": 13901,
+        "sha256": "cf5c85c094ecf0a693f44ab15a80da99555542dc60dcda5cfcbf3ba2e6ac6b46"
       },
       "review": {
         "status": "pending",
@@ -45871,6 +45991,26 @@
     },
     {
       "file": {
+        "path": "tests/unit/level3-app-boot-patches.test.ts",
+        "bytes": 1470,
+        "sha256": "670b012d73d38964d1e17fab27171752a51dd7523c93fa6f752ce2d0f51da47e"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
         "path": "tests/unit/level3-automation-ui-owners.test.ts",
         "bytes": 10387,
         "sha256": "4b4eb575eb74c7afab9885f263158a90362f1531e2708b823e29eb6cbed9777b"
@@ -45972,8 +46112,8 @@
     {
       "file": {
         "path": "tests/unit/level3-client-css.test.ts",
-        "bytes": 4639,
-        "sha256": "66fabe6ed09aed8704b20d96e4568311991b3242a61959928898a8f4dd4387d7"
+        "bytes": 4657,
+        "sha256": "d0aeb38dd9bb86a3a412555a58c91ccf6ec1bef1f83786fd86a870ef10a16d9d"
       },
       "review": {
         "status": "pending",
@@ -46432,8 +46572,8 @@
     {
       "file": {
         "path": "tests/unit/level3-foundation.test.ts",
-        "bytes": 30608,
-        "sha256": "38485863bd428979f76cd5be6e4a59a0e3cf2fad9654c5ab5596d2276d59234a"
+        "bytes": 31465,
+        "sha256": "5b805f544addc26b651e68b9a46eb3566012c22234ad7448a1ff617df2142c0d"
       },
       "review": {
         "status": "pending",
@@ -46532,8 +46672,8 @@
     {
       "file": {
         "path": "tests/unit/level3-lean-deployment.test.ts",
-        "bytes": 5931,
-        "sha256": "87a2346033908c84793d1de890f0b9e0dbe0edc63a54f0a10684233487ee3e76"
+        "bytes": 6291,
+        "sha256": "12892b5b638ff06bf6b888fc6eea5fddbd0793be86fea1970be057c7d3cc03b1"
       },
       "review": {
         "status": "pending",
@@ -47752,8 +47892,8 @@
     {
       "file": {
         "path": "tests/unit/level3-style-policy.test.ts",
-        "bytes": 5593,
-        "sha256": "7658526388f1c79583541343e3babe779f253b9450c8ce3033577ae9ed457a49"
+        "bytes": 5575,
+        "sha256": "389fea53a7ed2eff68a5d916940190a06f30f544831e18a8bfc73913ea100255"
       },
       "review": {
         "status": "pending",
@@ -48532,8 +48672,8 @@
     {
       "file": {
         "path": "tests/unit/level3-theme-token-contrast.test.ts",
-        "bytes": 2012,
-        "sha256": "62b9d68dccbf9d7b725cc499da6b22bde5761683ec3fcd7b596d702f1cc1ffb6"
+        "bytes": 1987,
+        "sha256": "1bc3011719b0e542bd5313199cb759aeb195225d880104d5c880fb9ae0ede64d"
       },
       "review": {
         "status": "pending",
@@ -49332,8 +49472,8 @@
     {
       "file": {
         "path": "tests/unit/product-copy-provenance.test.ts",
-        "bytes": 3547,
-        "sha256": "5441051ea17d3b4af13867641a3a574d3842dc07da194aadf985524cdee579c9"
+        "bytes": 3526,
+        "sha256": "d1d6a5d34d3c030fcbad2d5a63961f8a6d7247b72bf6d8a417cdaa16d24f30b2"
       },
       "review": {
         "status": "pending",
@@ -49352,8 +49492,8 @@
     {
       "file": {
         "path": "tests/unit/product-shell-style-provenance.test.ts",
-        "bytes": 4308,
-        "sha256": "5bec564224d758f09c472c070378604a032e63e5d0e035276dc8b7df309edc5d"
+        "bytes": 4472,
+        "sha256": "d27a2edeeb4946437527993efeef1b2bf3be6d339818c64f7fa79f2c02d85b0b"
       },
       "review": {
         "status": "pending",
@@ -49952,8 +50092,8 @@
     {
       "file": {
         "path": "tsconfig.client.json",
-        "bytes": 7612,
-        "sha256": "1830e5eb353859eacbe47c9b36705cb28a83421c84f793f0c82799baa567de0c"
+        "bytes": 7605,
+        "sha256": "1be05330cdc30e60dd4a63b0ac67c220956949642f052a36fdcb552bd683a2b8"
       },
       "review": {
         "status": "pending",
@@ -49992,8 +50132,8 @@
     {
       "file": {
         "path": "tsconfig.json",
-        "bytes": 13053,
-        "sha256": "c676f4cfc46d6640bc35caf6a8fbd2caeef7455efe3f90ad5541ab6181a842ef"
+        "bytes": 13046,
+        "sha256": "aa5e48fd2f996c24c569c66dfadd0081ec995340f3620182f205ae14024b3ea7"
       },
       "review": {
         "status": "pending",
@@ -50072,8 +50212,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/cordis/package.json",
-        "bytes": 1237,
-        "sha256": "f2f434042ae760e4a19a792873a174c9c69b5a984d0a3a196a0b5cfc42e1f2f1"
+        "bytes": 1245,
+        "sha256": "e5f2f3355206494aef9721122be5ee9a37110f9d233c2f7f672b0c11e4f282a4"
       },
       "review": {
         "status": "pending",
@@ -50112,8 +50252,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/cordis/src/events.ts",
-        "bytes": 16348,
-        "sha256": "5be223a4f8a1c7edddfc9b1509d2b52a2d98e5ec645d72d26c0d00820ea380f8"
+        "bytes": 18094,
+        "sha256": "4d1aac2d87c2d02cad14e288ad95a7f8c8988a838b5b21848cb8af4bc5b10aae"
       },
       "review": {
         "status": "pending",
@@ -50192,8 +50332,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/cordis/src/reflect.ts",
-        "bytes": 17480,
-        "sha256": "b1d01770568cb7d5074ce2b7ac4f39cdd77cbf9178b9d8cd9cbf48b4e292f305"
+        "bytes": 18230,
+        "sha256": "c9480a5b5b6f173d55704e8ffe8884dc9965df049cffc5f61f4dbf56b7fd3845"
       },
       "review": {
         "status": "pending",
@@ -50312,8 +50452,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/cosmokit/package.json",
-        "bytes": 740,
-        "sha256": "7a1ed1aa96cb336f397efbc62bcc24d85828ad9e1892323fa15d94721d1e9711"
+        "bytes": 749,
+        "sha256": "f40f385578233a2ffc868f1e1146379d5a478fca14219144c9620252fc25099b"
       },
       "review": {
         "status": "pending",
@@ -50512,8 +50652,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/group/package.json",
-        "bytes": 872,
-        "sha256": "30f68079e1da306deec57272552301a3ca170079ecfcf600cc683f92071a36a0"
+        "bytes": 880,
+        "sha256": "7a7f1917c34940acdd609927ef318a899e248c9a00f6e95a0289402b0bc4e92c"
       },
       "review": {
         "status": "pending",
@@ -50592,8 +50732,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/hmr/package.json",
-        "bytes": 1407,
-        "sha256": "540a65030c9d798f4e5157666d74c088415569fe97521bfc53b00ea8a6d2320f"
+        "bytes": 1415,
+        "sha256": "6a566b4f6a8998195f095f3e80f23a2170826f531d0f9bbb85976d1e5941c87b"
       },
       "review": {
         "status": "pending",
@@ -50692,8 +50832,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/include/package.json",
-        "bytes": 977,
-        "sha256": "3b5cba7e54cf99b8e60f1b489abd14be2e0953f8145ae0d11051d2d1d239189e"
+        "bytes": 982,
+        "sha256": "ffb47f1d8b53e1606fdccc07d843aae3df4a64569edc3e7b93d770bf41fdf3a0"
       },
       "review": {
         "status": "pending",
@@ -50712,8 +50852,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/include/src/index.ts",
-        "bytes": 17060,
-        "sha256": "5a58e3f8ff8bdf754d63d18ba48ac8e47b6051f228faaab81f4205db3b120f45"
+        "bytes": 25264,
+        "sha256": "2d6963d255577e05a573d2b34a6d08893f2c12d1f600439c560139f82b832c44"
       },
       "review": {
         "status": "pending",
@@ -50752,8 +50892,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/include/src/patch.ts",
-        "bytes": 7806,
-        "sha256": "38281b6365faaca6d99027716644d58ee85cba133e1fe2c36afc017cf011ae57"
+        "bytes": 9046,
+        "sha256": "34f28bb64d95d6be58fd649e43cfeec7b6cf0d037b0c77374b4245c8e1149d5b"
       },
       "review": {
         "status": "pending",
@@ -50812,8 +50952,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/loader/package.json",
-        "bytes": 1069,
-        "sha256": "ab6b44d86747ab7f09756f7d2c0a93c60d1b913f565d2e5d00449edadf3c2b1b"
+        "bytes": 1078,
+        "sha256": "82e67d0c4d5004a4ae47878aa62a03c5396f8a3374214f1d30510ad11673622e"
       },
       "review": {
         "status": "pending",
@@ -50852,8 +50992,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/loader/src/config/entry.ts",
-        "bytes": 8383,
-        "sha256": "650e4e1f3015bcca63c5a3474310f87a418add6249d9939d173a2b79f2ee7d9b"
+        "bytes": 10066,
+        "sha256": "4765d3dacf697bbae179f02fd3c0c773f610ffa9755ebbab76ac98109af99ef3"
       },
       "review": {
         "status": "pending",
@@ -50872,8 +51012,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/loader/src/config/group.ts",
-        "bytes": 2707,
-        "sha256": "9f63daea792e38a106c841e2ca062ded8fb67177665e8dcee821992b2071c017"
+        "bytes": 4422,
+        "sha256": "ba4e3c0858ea0fac040d68f08109c1bb9c3c9afb018b546cfbee1163b6dcc90d"
       },
       "review": {
         "status": "pending",
@@ -50912,8 +51052,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/loader/src/config/tree.ts",
-        "bytes": 7552,
-        "sha256": "dd856ead27ac9b81e88dd51b13753f138d7951cc6d6bf3e5cfcbe206281aa503"
+        "bytes": 10918,
+        "sha256": "2c1ae3996ea24cb897d6aa9847e5029d3679b95ddd475595de93106917d265af"
       },
       "review": {
         "status": "pending",
@@ -50932,8 +51072,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/loader/src/config/utils.ts",
-        "bytes": 1051,
-        "sha256": "d85b8ac1693af4667e9c0395cd1d6b15ec28387073a81f0d00bd38d909a05f8e"
+        "bytes": 6326,
+        "sha256": "2a8aa40037dac0e236add9f55c7fcb0212ff1fb930b4d52c19b633456a666a1e"
       },
       "review": {
         "status": "pending",
@@ -50952,8 +51092,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/loader/src/index.ts",
-        "bytes": 7724,
-        "sha256": "a469e3a8ec2c4554208e60f58640d0b875a3f1b8528a314daeead410e9046e43"
+        "bytes": 8659,
+        "sha256": "292272bdd09519d71e697fb161ce98f0547c690dc1c1bd83e4df0610ea6d4542"
       },
       "review": {
         "status": "pending",
@@ -50992,8 +51132,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/loader/src/resolve.ts",
-        "bytes": 2763,
-        "sha256": "416336cfdc468ad504c6b7df64d32975a94e18914eca5d5e01dc9682207754d6"
+        "bytes": 3883,
+        "sha256": "daf04397ec5f762fcc1dd8db1c4a0f247a8e2ed486d3fc231e9c776f27467550"
       },
       "review": {
         "status": "pending",
@@ -51052,8 +51192,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/logger-console/package.json",
-        "bytes": 1043,
-        "sha256": "de97de9273d1976e506f8572ca9cca8476e651868bffc07ae261ce7aac13654c"
+        "bytes": 1051,
+        "sha256": "7ea14a9906b9d3d9a9a881ce91247347e338a4ba3e0ff029ec0339be484e15a7"
       },
       "review": {
         "status": "pending",
@@ -51172,8 +51312,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/schemastery/package.json",
-        "bytes": 938,
-        "sha256": "0229c7870c40fe6c33b8b3224ea835c5c5cb2194503d596d0b56121ec71c5ae0"
+        "bytes": 946,
+        "sha256": "7fc9a4db9bad03e26e8134ff71b3864e2a2b16143f0374147bf4ff23225571ba"
       },
       "review": {
         "status": "pending",
@@ -51292,8 +51432,8 @@
     {
       "file": {
         "path": "vendor/deepseek-harness/vendor/timer/package.json",
-        "bytes": 934,
-        "sha256": "22978e72e93c4431909d862ca18e63562189ab177bf660b417bf10f557c222c5"
+        "bytes": 942,
+        "sha256": "325e48f3d0d7348fbac7f0b8747ddb43c764ef9b782c9972a163b772f99eccf2"
       },
       "review": {
         "status": "pending",
@@ -51352,8 +51492,8 @@
     {
       "file": {
         "path": "vendor/pi-auto-review/LICENSE",
-        "bytes": 1057,
-        "sha256": "75054b6a08e1008c86b6045ab99add2c8fa571987880951a9929f11ee56a7d64"
+        "bytes": 1056,
+        "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
       },
       "review": {
         "status": "pending",
@@ -51372,8 +51512,8 @@
     {
       "file": {
         "path": "vendor/pi-auto-review/PROVENANCE.json",
-        "bytes": 852,
-        "sha256": "61fef24a3f7639000de2a44ecf9b3a84dd9dcbe3534f902f6119ebbd83ce2e2e"
+        "bytes": 1020,
+        "sha256": "3f9f96f4af982beec51ba60e11e35d4b3a6e9017b51a541413b5b19ccd78acba"
       },
       "review": {
         "status": "pending",
@@ -51392,8 +51532,28 @@
     {
       "file": {
         "path": "vendor/pi-auto-review/src/path-surfaces.ts",
-        "bytes": 1097,
-        "sha256": "e80c43c5a0d0ae6bcf1a3d358f7c388e6e7b6f18fbed81d408c2cf58a54225fb"
+        "bytes": 1096,
+        "sha256": "4e7db7aef1b0e8bfad9531891cd156908ac7f2740070289b7048130dab439aa9"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi-auto-review/src/permission-facts.ts",
+        "bytes": 1779,
+        "sha256": "eb7dbadef5c7eea93ed12b662ec15dfce9f35372008c4891471f43b4601c9cf4"
       },
       "review": {
         "status": "pending",
@@ -51412,8 +51572,8 @@
     {
       "file": {
         "path": "vendor/pi-auto-review/src/policy.ts",
-        "bytes": 63913,
-        "sha256": "6ed03ed1cdad5073f92b45efabfa9a1520af552ae479b2708dbbcc18cddfd180"
+        "bytes": 64472,
+        "sha256": "e25a4cf07c9fe017f4bff8abb049877debae6d2428de6e2565be9b75c68b695d"
       },
       "review": {
         "status": "pending",
@@ -51432,8 +51592,8 @@
     {
       "file": {
         "path": "vendor/pi-auto-review/src/review/shell-text.ts",
-        "bytes": 15879,
-        "sha256": "b4145845c1f9f389132692ba18f6a57bda1669e465536851a7ae7dbd1ccb2cc3"
+        "bytes": 15878,
+        "sha256": "1c0810af025124d260207465cab832bdd0ddf8c8f9125c27cb82535eef92fea7"
       },
       "review": {
         "status": "pending",
@@ -51453,7 +51613,7 @@
       "file": {
         "path": "vendor/pi/LICENSE",
         "bytes": 1069,
-        "sha256": "0457f5bcec3b3b211605dfb5d1a49042fd638f3686a410fe099c24a25af13c48"
+        "sha256": "4780a6e9d4b2213784027092b8f305d49059728495fab1ddb93f3c6fb8b283c7"
       },
       "review": {
         "status": "pending",
@@ -51473,7 +51633,7 @@
       "file": {
         "path": "vendor/pi/nix/model-catalog.json",
         "bytes": 92,
-        "sha256": "6b4c957eb83bdf6faac9909f259d7fac47d14fb31c1c1dd21f121d784061ad76"
+        "sha256": "a9079a8f1a745cce1fa540f974f40f36f913db08702ed74db6b9a60846a7960b"
       },
       "review": {
         "status": "pending",
@@ -51552,8 +51712,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/agent/src/proxy.ts",
-        "bytes": 11652,
-        "sha256": "fc4fc6bceee46361c0ec5b54430f8a633f5ed75d9b9a8fcd54656e94307b075e"
+        "bytes": 11763,
+        "sha256": "302bc2f9291bebb85207d6a54184ce3a9892ae22a6e3811bdef279277fb6e9d0"
       },
       "review": {
         "status": "pending",
@@ -51632,8 +51792,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/scripts/model-data.ts",
-        "bytes": 13484,
-        "sha256": "f2605a61ad57d8a3edb93e5c36c0f543d051796b8353452a1fd584eec33f02f4"
+        "bytes": 13100,
+        "sha256": "7b4db1969e6c8012159fb720f9ced006c6bb29093184ca0c73281336475463e9"
       },
       "review": {
         "status": "pending",
@@ -51672,8 +51832,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/anthropic-messages.ts",
-        "bytes": 70677,
-        "sha256": "58c170051620e047c9cccdec056b4b401432ae689571b7e3e245e93e4e3e61ae"
+        "bytes": 68370,
+        "sha256": "0783eb3f2e189ee8bffedf537e49080b5e4cd8c2b4c9cb8f14d41482a2d86a28"
       },
       "review": {
         "status": "pending",
@@ -51732,8 +51892,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/azure-openai-responses.ts",
-        "bytes": 9450,
-        "sha256": "93bfd254148dec2beb1fbc0f2475d20de8db9c8d2b28fef9945642e25abf1894"
+        "bytes": 9251,
+        "sha256": "9022bb972b886963f011eb7ff71fbd497df80c1ba4db9fc55972bc21f009e82e"
       },
       "review": {
         "status": "pending",
@@ -51772,8 +51932,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/bedrock-converse-stream.ts",
-        "bytes": 53758,
-        "sha256": "465b3ceb223ff4959a50c68c0265c1d72b5a1c8cb22e4f3707b3b03f2ec61ca6"
+        "bytes": 55473,
+        "sha256": "4022b14ad63ef6a242d95a4f348d7fabf8d884bfd8b694ef199ce5fdf014f74b"
       },
       "review": {
         "status": "pending",
@@ -51792,8 +51952,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/classifier-shared.ts",
-        "bytes": 4784,
-        "sha256": "8d03c399d5068f21da58fe000d5ef967e47654f685cb466375730dc75f3e9fa8"
+        "bytes": 2588,
+        "sha256": "0c53561f96e0082b7d52eb16382c4234f505c501c55631b9e0e1e4a685016f7f"
       },
       "review": {
         "status": "pending",
@@ -51952,8 +52112,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/google-generative-ai.ts",
-        "bytes": 14900,
-        "sha256": "588d88a8d5dad06910f30a0991a22edd2745be48e8ad1d7cb407fbc4f17b21fa"
+        "bytes": 14554,
+        "sha256": "3a63396d6ca2d5e13101b70e59d0b80a016da0faac399aea0f6e5c6eb3ce4ca2"
       },
       "review": {
         "status": "pending",
@@ -51972,8 +52132,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/google-shared.ts",
-        "bytes": 19733,
-        "sha256": "9f21e74108961cc8045095964f9c5a691d05685720ff18df982cf5dc1d0ca142"
+        "bytes": 22648,
+        "sha256": "abcbddcea902872b49e8a7fe2ec407a9000d50707f623d769d72155f0795a637"
       },
       "review": {
         "status": "pending",
@@ -52012,8 +52172,28 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/google-vertex.ts",
-        "bytes": 17624,
-        "sha256": "16c19d34eaa1627f16378c478873c955d01ad111bcb4fa7ca1c9f5948e0a7bee"
+        "bytes": 17499,
+        "sha256": "156a3ff958ad5fbe336f3297cebf0dc5fc9b07cf58fa86b33db5909e3ef9f406"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/json-request.ts",
+        "bytes": 5582,
+        "sha256": "68a4c88665f5290209a5b75c92082fe374db7eeef29dcc4398ac1dbae6ab9def"
       },
       "review": {
         "status": "pending",
@@ -52072,8 +52252,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/llama-cpp-classify.ts",
-        "bytes": 18240,
-        "sha256": "b2e00179df0c8b3d91bcb3cb295d75a9e91cb09ac002f08e5797e3ba907a8358"
+        "bytes": 18273,
+        "sha256": "377a7763e1ffdde7c0783293994e1c45209d7b04423945aefbf9a0b856edbc61"
       },
       "review": {
         "status": "pending",
@@ -52112,8 +52292,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/mistral-conversations.ts",
-        "bytes": 30807,
-        "sha256": "0910d2cef973a35802c3ad48ae7ad172753b8a9e65d32ad6b7e8628a51011777"
+        "bytes": 30099,
+        "sha256": "c9fc243c581441ea9d740a3c32adb0693ff0da24f6f73ec72716689ed2125c11"
       },
       "review": {
         "status": "pending",
@@ -52152,8 +52332,28 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/openai-codex-responses.ts",
-        "bytes": 56427,
-        "sha256": "77e3ba48b13f2aa6a9aa124dfdbc80f79d8524768580532affc2e2ed7fbce014"
+        "bytes": 57411,
+        "sha256": "1b472996bfdd6384b1e4523691a9b8ee267366d5986dad9037b7ffad361757f4"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/openai-completions-reasoning.ts",
+        "bytes": 8003,
+        "sha256": "25621fa275ee0cbb31204a8aede05f8791daf4247ec8be5b192f4f358f39d464"
       },
       "review": {
         "status": "pending",
@@ -52192,8 +52392,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/openai-completions.ts",
-        "bytes": 63965,
-        "sha256": "21740f1217f53ee3e33378784b87de383d308ace948d8b134f63288d880f2e7b"
+        "bytes": 63167,
+        "sha256": "c588f3bbedbfa6fd76aabc6125bfadf1a19c68f3187d8efc8f2524ad783163b8"
       },
       "review": {
         "status": "pending",
@@ -52272,8 +52472,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/openai-responses-shared.ts",
-        "bytes": 36095,
-        "sha256": "f5198fe8a6438008e0f57b149e4d2db4c93d839d30d904ddee33e44f6560e083"
+        "bytes": 39568,
+        "sha256": "7867d17bfdb5a5140c37d6b3b1e40b2f1a5b29e43de92018fd27843838e21ef1"
       },
       "review": {
         "status": "pending",
@@ -52312,8 +52512,88 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/openai-responses.ts",
-        "bytes": 17011,
-        "sha256": "f939947bea5a20aa6e29b48f6e0b69a04951f870301a226c3d74a4130ed08626"
+        "bytes": 17148,
+        "sha256": "35d14dd0ac288a28cc1d5082ef72a56628da366064d593c8d9250fe985911226"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/openai-temperature.ts",
+        "bytes": 733,
+        "sha256": "92fd8d306eae7d1b915bc1d9767c3e341fea838718897ecc1ef3a54bf9e396cb"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/openrouter-chat-images.lazy.ts",
+        "bytes": 261,
+        "sha256": "167aaa04a0a74570443711c9dc7c908182bc1588dce51972859ca612e65304ea"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/openrouter-chat-images.ts",
+        "bytes": 4338,
+        "sha256": "c14856523c8fbf197e07d51f9e7160ad291ac823cd328668eccb539613205522"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/openrouter-images-shared.ts",
+        "bytes": 3406,
+        "sha256": "bdf53d2314a0be5dc0036ab5f229b17ab6895ec29c499a8fa01a130e80777342"
       },
       "review": {
         "status": "pending",
@@ -52352,8 +52632,88 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/openrouter-images.ts",
-        "bytes": 6325,
-        "sha256": "a4cb43836cde90d865bb22948f2ebedcc27f577cab13c3047b5f1982e54f0c87"
+        "bytes": 3791,
+        "sha256": "ddcbbb547a89949bc2cfe024ad67489a8fe5da06d1e0ed2f55698dba9f9e800d"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/pi-decision.lazy.ts",
+        "bytes": 234,
+        "sha256": "05f8ae6cc3e3dbb83dd083057aa715c36ad32b66509b7799c24d3621d568b645"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/pi-decision.ts",
+        "bytes": 5715,
+        "sha256": "5b333c2711680d2ea27ca8a33ab695ed16e46ffadbfc9d9ca095a7676e269f6e"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/pi-image.lazy.ts",
+        "bytes": 234,
+        "sha256": "be133650dac2df73c51312a07cdf6a07b5131615c91e7be6bc284a71059675fa"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/api/pi-image.ts",
+        "bytes": 4186,
+        "sha256": "44ecf9706b5f81cc77ffe81761065a75d71fe3f9415c32dee840d962cd365466"
       },
       "review": {
         "status": "pending",
@@ -52392,8 +52752,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/pi-messages.ts",
-        "bytes": 14655,
-        "sha256": "d521d2227b622fc624a75124c56c730c07a8d33a42b2f920a5dedc5a47ce9907"
+        "bytes": 14197,
+        "sha256": "d5ddc652047bc1d96bdbb8ec5693d15095dfef3997480c2710fbb1295e9e7a00"
       },
       "review": {
         "status": "pending",
@@ -52452,8 +52812,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/system-one-shared.ts",
-        "bytes": 8984,
-        "sha256": "4be07d266a37a2906adb8d6776a3e4fff4c100a199eb677e3b500b57fef7400f"
+        "bytes": 9351,
+        "sha256": "63d27fd3231f90447b79fefcf047e1c3c39b3afdebc2e2e77d311cf664d3af26"
       },
       "review": {
         "status": "pending",
@@ -52512,8 +52872,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/api/typesafe-system-one.ts",
-        "bytes": 1687,
-        "sha256": "3c73e0877e7f44a9ae4a25f481e1e752f585e4d3f8078464a68cdb093d30a965"
+        "bytes": 1592,
+        "sha256": "8f373df3bbd187183281f11407360523592de5f3989d10a0ca922b5cf06f56af"
       },
       "review": {
         "status": "pending",
@@ -52612,8 +52972,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/auth/oauth/callback-server.ts",
-        "bytes": 6643,
-        "sha256": "d842605c90726f56f2b779af8176e111e5f3dcbea839bc5f27e488e710b27d8e"
+        "bytes": 7083,
+        "sha256": "a87a8c615c421f6a1b92d9719e2e17501dd982f29621bfd16abeed455a7163d9"
       },
       "review": {
         "status": "pending",
@@ -52652,8 +53012,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/auth/oauth/github-copilot.ts",
-        "bytes": 15471,
-        "sha256": "bf2d70b0be3efd66ebfbc875ea22655faca8104e3cff075d1414351c7ea77f5a"
+        "bytes": 15909,
+        "sha256": "d5c57c9e42dcf7170dcdd3e7f8a67c4376b53e91f7e257450a01ab3c32026cd1"
       },
       "review": {
         "status": "pending",
@@ -52732,8 +53092,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/auth/oauth/openai-chatgpt.ts",
-        "bytes": 11605,
-        "sha256": "ad9dbdd7ffa52fcbaff1d1be2d0ba97b643476aaf8930e6dd67147bf35c837de"
+        "bytes": 11555,
+        "sha256": "a77628d934f25a925073639c45a7cf0ee0323f7b8d49023ad9207be7dc863394"
       },
       "review": {
         "status": "pending",
@@ -53112,8 +53472,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/index.ts",
-        "bytes": 2426,
-        "sha256": "43ba4f250fd67350327203eed501b7affbe6c55b719837b98c9353fa0d2d501e"
+        "bytes": 2618,
+        "sha256": "1544db2b798c4745e180e6fadcff771c253211a21aba989b95d25d95f3b25ae1"
       },
       "review": {
         "status": "pending",
@@ -53252,8 +53612,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/models.ts",
-        "bytes": 48983,
-        "sha256": "b7e5445c517af3e96f2c7aab733ebdd2beef165a4a78e77aff7100862645ae15"
+        "bytes": 49935,
+        "sha256": "cc2a3940030d09e201cdc1598b290586779c5e860c162bfc46a68dbf52841a55"
       },
       "review": {
         "status": "pending",
@@ -53492,8 +53852,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/baseten.ts",
-        "bytes": 572,
-        "sha256": "c3833be0c64c4d5c96810403e23e966bb779bf2c045619b6fbac18ff27ac92f5"
+        "bytes": 881,
+        "sha256": "922af0049ab55f8f2697eb0cf21608854c7942468fba02c8ed8a11a8e520bfee"
       },
       "review": {
         "status": "pending",
@@ -53672,8 +54032,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/compat-schema.ts",
-        "bytes": 30383,
-        "sha256": "b9d604e1cf8ca44304b132db0603d64c9340b2d806a8814f8fb195f010136cfa"
+        "bytes": 33802,
+        "sha256": "fe01b035937e593443d1a842f3f8c4c11a143be0c3e478a3cbc6e2df253988d0"
       },
       "review": {
         "status": "pending",
@@ -53713,7 +54073,7 @@
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/.manifest.json",
         "bytes": 3866,
-        "sha256": "537d86d113c4a16932b32b24526685fc24704cd1a79bb643a5e6c57d30443604"
+        "sha256": "e6a587ff301c428c180c90025f4732339ad6be83dbda6818550ed8e1286e535a"
       },
       "review": {
         "status": "pending",
@@ -53732,8 +54092,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/amazon-bedrock.json",
-        "bytes": 110653,
-        "sha256": "18a99dd3faf5b38a1b1a781676a5b9c76c90c8547ffe6c2637d2d65eaef34e45"
+        "bytes": 114531,
+        "sha256": "5a134a4d61907ca4da8f42c3ba1f1e17846f2bdaa5ea3bf3d6e1c5d838b8f08f"
       },
       "review": {
         "status": "pending",
@@ -53752,8 +54112,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/ant-ling.json",
-        "bytes": 1692,
-        "sha256": "628feab3ef6c7d80ce96f75999804e1d9f05fec3851e5302e30fff3b69db90f6"
+        "bytes": 3304,
+        "sha256": "96ad0b74476ca0690421133e7f4352dd39c7a414d0f6f20e04eb42fdae878f31"
       },
       "review": {
         "status": "pending",
@@ -53772,8 +54132,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/anthropic.json",
-        "bytes": 12738,
-        "sha256": "ebd207ed51603e2060b870bef72c86e9de02d3a14f78bd9813f2de0db27dbdef"
+        "bytes": 11589,
+        "sha256": "92dc9019e1043d3581e7eb1ac008ce6cb68191d92e4611017a89256cd4cb7b1a"
       },
       "review": {
         "status": "pending",
@@ -53792,8 +54152,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/azure.json",
-        "bytes": 21597,
-        "sha256": "7a427b902bafd502dd52442768ad1f41fa9cdfe0bc1f136eae53029816390a24"
+        "bytes": 22056,
+        "sha256": "b8f1b63e06624e6a6ef7e704c20f70cba18aa7def361ddbb12541592396f681c"
       },
       "review": {
         "status": "pending",
@@ -53812,8 +54172,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/baseten.json",
-        "bytes": 12127,
-        "sha256": "a233b3a38939358b3268ebde5bafa16da0e5d5393209e36ce2dc539e38dde546"
+        "bytes": 12560,
+        "sha256": "bb044c904e373f72a646d3f40c46b9af8bb01a1b2dfc6af39eb691b7be86edaf"
       },
       "review": {
         "status": "pending",
@@ -53832,8 +54192,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/cerebras.json",
-        "bytes": 1115,
-        "sha256": "2eb969b2956844f9a641d3de52c19f1791293c58f607282fb3b0ebfe85ff66f8"
+        "bytes": 1055,
+        "sha256": "0936faaf112d8ded0a05c3eabfc1755cabb3ae46e6397a89f3e4e264613abde9"
       },
       "review": {
         "status": "pending",
@@ -53852,8 +54212,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/cloudflare-ai-gateway.json",
-        "bytes": 40163,
-        "sha256": "fabc979d62c7c8503d5b186e5fb7267e3d008d7b5a3091d62c3decd6baa8972b"
+        "bytes": 37631,
+        "sha256": "2a861ef0c731711a0a2b90bc9ff5947ddcfb197ce1a8694ea07846f7b2eeb92f"
       },
       "review": {
         "status": "pending",
@@ -53872,8 +54232,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/cloudflare-workers-ai.json",
-        "bytes": 15221,
-        "sha256": "0dc5eda87ff6de3ee75ee6d547a60162319bb2d51ed09b1e7d47d8ae9ef8548e"
+        "bytes": 10736,
+        "sha256": "f7821aeade29bc92bfbb20234606458f7322b20626318999c726965f8797dfc5"
       },
       "review": {
         "status": "pending",
@@ -53892,8 +54252,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/deepseek.json",
-        "bytes": 1387,
-        "sha256": "10a296fb3e898f7715c80890c8af0af4f5fd58f22dbcd6612fdc5d762157ccdc"
+        "bytes": 1327,
+        "sha256": "d137bd20fd7594ed376b71d77fb261183c059ed7057a1c34705f44aea470e085"
       },
       "review": {
         "status": "pending",
@@ -53912,8 +54272,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/fireworks.json",
-        "bytes": 21413,
-        "sha256": "d955cb73bb7fbab137f9d5532cf865999484b7a43d0e06cdc4561c90e9048476"
+        "bytes": 33781,
+        "sha256": "3bfe6bbf6eeed0171dcd0abf31b51717b7b2951ae9d117195c5dabf3c1d6f7d6"
       },
       "review": {
         "status": "pending",
@@ -53932,8 +54292,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/github-copilot.json",
-        "bytes": 22791,
-        "sha256": "075f19a4019990cd22b3439730638b7944db696d528f59e3dbee280a0de50401"
+        "bytes": 30471,
+        "sha256": "c27fef9581c24fe8a6efcc4c4b520b2036a9f3d9c02f5e55fbff9356c63fd03b"
       },
       "review": {
         "status": "pending",
@@ -53952,8 +54312,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/google-vertex.json",
-        "bytes": 7204,
-        "sha256": "bc32e24bfd8ab0caedda4c11a7527a1dcc7f783ff5326ce4c72a13bd7ab47d9b"
+        "bytes": 8133,
+        "sha256": "52baeb49b5f24eceb39481010c1396bf0893291e8c7c33f41c48762c58ac4a2c"
       },
       "review": {
         "status": "pending",
@@ -53972,8 +54332,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/google.json",
-        "bytes": 14600,
-        "sha256": "32b760a0b75e98208ba633456234f3cf733331e4b7b7f1d756d4341917d287f9"
+        "bytes": 15032,
+        "sha256": "59c2f9af0e4f2e6d79c3dd1c555cf16311f5ca7b1b539984f812288539961e30"
       },
       "review": {
         "status": "pending",
@@ -53992,8 +54352,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/groq.json",
-        "bytes": 3359,
-        "sha256": "087df37206e9eed8b10f1e558e4c496289bef60074b7e8afba4f20fb102b4ec2"
+        "bytes": 2053,
+        "sha256": "c1f99766e6a9e6479a6675a383e1a7db28aa5ce73ea8c8cbb7b369abb27c06ce"
       },
       "review": {
         "status": "pending",
@@ -54012,8 +54372,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/huggingface.json",
-        "bytes": 37984,
-        "sha256": "cf34e226723c542afc4d024a1b1270b911738410dc5cf706fef5d9d4a0e08171"
+        "bytes": 45157,
+        "sha256": "06071d690433e9f7ece65a17f07f986eec1515eb7add84bbf476a4d3acad0d54"
       },
       "review": {
         "status": "pending",
@@ -54032,8 +54392,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/kimi-coding.json",
-        "bytes": 4942,
-        "sha256": "04e7914391e8e986d04b5cc8f84c49267d148a53a2d92bf968b7570dd8ff09b9"
+        "bytes": 4765,
+        "sha256": "81311aa08818538e203f985d89631f0c6a49623141532fa893db8059e8f82753"
       },
       "review": {
         "status": "pending",
@@ -54112,8 +54472,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/mistral.json",
-        "bytes": 15063,
-        "sha256": "013b34618e8f9a3968e0442e7e1339cc2a1bbad467f04bab0b8589a9c451b780"
+        "bytes": 10246,
+        "sha256": "bf0b6089e3e9b7955185131e4c8e8e7f58373dc977031c201732de334e0cb569"
       },
       "review": {
         "status": "pending",
@@ -54132,8 +54492,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/moonshotai-cn.json",
-        "bytes": 4654,
-        "sha256": "1a15468b1edf9205956e4c5ea41fc4cacc14eabf00523b9143e23a38264f57f7"
+        "bytes": 4474,
+        "sha256": "88c8343ec62fb19b169f71ed1b1bc9dfb7ab54f14c77b7ed2d230f998de5ab4b"
       },
       "review": {
         "status": "pending",
@@ -54152,8 +54512,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/moonshotai.json",
-        "bytes": 4582,
-        "sha256": "f31cdf2e6c81a403c4cb0e6b7e759ceff2820f966b08dbec80cfafa3f80dfc63"
+        "bytes": 4402,
+        "sha256": "5485a0e821a48f8a4a6ba88e355d438abc12284332e0f94226f0c2c1b2d1c328"
       },
       "review": {
         "status": "pending",
@@ -54172,8 +54532,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/nvidia.json",
-        "bytes": 13198,
-        "sha256": "2a6a5fa3c0e256ce19878daf4f0ba1166dbd4ab418d9e2d1076d23ab8996a3b7"
+        "bytes": 6852,
+        "sha256": "a545c5a5a0269dbb733fddac1a005017622b5f4bd01862da7e65344afd50b093"
       },
       "review": {
         "status": "pending",
@@ -54192,8 +54552,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/openai-codex.json",
-        "bytes": 6160,
-        "sha256": "dd30453068f310317abf35d9adc6d841339a1351f0c6925a6aff45d975e0257c"
+        "bytes": 7941,
+        "sha256": "3508571266bc2f2bc325d56340102c50313e9ed6c8ec427662e8fd491fb701df"
       },
       "review": {
         "status": "pending",
@@ -54212,8 +54572,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/openai.json",
-        "bytes": 29396,
-        "sha256": "df2fe1f312051bbe29801ef903ab370c701a74a680f1370e96eb465eacd1d82d"
+        "bytes": 29881,
+        "sha256": "5fbb255436eb683ecc97005159571820734c4048cbb00b4bcc5a91b34adb8475"
       },
       "review": {
         "status": "pending",
@@ -54232,8 +54592,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/opencode-go.json",
-        "bytes": 19463,
-        "sha256": "2e8f20182913cec36586a84ea6392f998e4f5897e1a824a36b3ea8a943d21639"
+        "bytes": 19301,
+        "sha256": "50d9ec6356a52037ddc6a9c72685cb9adfea7577092cead0020a43ed05f8a397"
       },
       "review": {
         "status": "pending",
@@ -54252,8 +54612,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/opencode.json",
-        "bytes": 53026,
-        "sha256": "b47c72fcf7f07c783051361f2835f2217f16cc342275acfc13cfa8d667426fbf"
+        "bytes": 52230,
+        "sha256": "5ef6bd0c174251f9aa437a4fd43acc1786315d2756efb6dc6ff10d346c5ad4ed"
       },
       "review": {
         "status": "pending",
@@ -54272,8 +54632,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/openrouter.json",
-        "bytes": 298746,
-        "sha256": "b9f8c066dfb13c703afb28fd40efeb6156857b5f01d937138df8fbce0bb59010"
+        "bytes": 307293,
+        "sha256": "beb6f9819454bc4cee2047c9288e8d6aaa05625f7e0ffbc8bea505be94f9e3cb"
       },
       "review": {
         "status": "pending",
@@ -54292,8 +54652,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/qwen-token-plan-cn.json",
-        "bytes": 12969,
-        "sha256": "80824536f0c3cd83ab27424df2d664738cbe3f971b4e568a625432288fa53229"
+        "bytes": 11828,
+        "sha256": "43066b96f8780a88850d11d3093f667bdcfd2a03baefb7cacf42b2316c1e5d46"
       },
       "review": {
         "status": "pending",
@@ -54312,8 +54672,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/qwen-token-plan-individual-cn.json",
-        "bytes": 6377,
-        "sha256": "fb74899c770572efbb27eb8d3398a07edaa4d62229655f9a0702ae01af22ac95"
+        "bytes": 8152,
+        "sha256": "f4cc22e427b24608d0c2ac61ebcc0f79c6344d0d6e85df16319c02251136e39e"
       },
       "review": {
         "status": "pending",
@@ -54332,8 +54692,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/qwen-token-plan-individual.json",
-        "bytes": 6387,
-        "sha256": "f83c5ae4dce709924ad03a10c5f9c09a42b3670cb6ee2ed32590b9e0fcbaf8a9"
+        "bytes": 8113,
+        "sha256": "bebcc2613460b7b23dfc3a5e2bd903ec3069587043acc9416d813b9ce9d54e9b"
       },
       "review": {
         "status": "pending",
@@ -54352,8 +54712,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/qwen-token-plan.json",
-        "bytes": 12990,
-        "sha256": "0630bf7fea9d8579c7ac990e32c40c3685f9db20b6dbfaf745b361fe5203113c"
+        "bytes": 11768,
+        "sha256": "72b99a9a937e6bf1c48ce21bab419babe33cd6c9078deda58c20065a3a480c2e"
       },
       "review": {
         "status": "pending",
@@ -54372,8 +54732,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/radius.json",
-        "bytes": 23288,
-        "sha256": "9440f8090f9b147cab029692890a536b9cf432cfe6700afa68ddebe7b0277440"
+        "bytes": 33846,
+        "sha256": "9460a9c2b66bfb2f35a21c8a4de960b1342e4d6033759180939b69f30458d4a5"
       },
       "review": {
         "status": "pending",
@@ -54392,8 +54752,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/together.json",
-        "bytes": 10851,
-        "sha256": "e421d8042975509d5b73eb3bb8f1612b9ee6b7c3764a3a6aa4866bc1ba661bd0"
+        "bytes": 15228,
+        "sha256": "c23262614023205f8783bb4ea145656a164841987d8609c1d1ba0f9f9eb8b93a"
       },
       "review": {
         "status": "pending",
@@ -54432,8 +54792,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/vercel-ai-gateway.json",
-        "bytes": 160338,
-        "sha256": "a90d060732f3eb184aaabce38de955898782d2d2c6a28ece404c5544131d6ce7"
+        "bytes": 164736,
+        "sha256": "4c0ed0ef8e84cb6fb743031331ad3755a2dc5fd28d6e40766ac2bd78294ce84c"
       },
       "review": {
         "status": "pending",
@@ -54552,8 +54912,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/zai-coding-cn.json",
-        "bytes": 2675,
-        "sha256": "b335901611ad018680e5bb7fe7ba12a9f1be28e9d1530c783cbd6f4567a29a92"
+        "bytes": 2050,
+        "sha256": "4b08c8f5abceeefdf2610c70ce64e0eb3b732a359a7f58aed598ed8b112afe7c"
       },
       "review": {
         "status": "pending",
@@ -54572,8 +54932,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/data/zai.json",
-        "bytes": 4221,
-        "sha256": "08b29b02416c26f0c1a219492fa7f9b23bdb90ef4e9f7693800b9e670dcc5860"
+        "bytes": 4700,
+        "sha256": "cfe570ed77e63b12f44a4bce52d1a1a433b4eb04e5a461859c0b44cd769e9a44"
       },
       "review": {
         "status": "pending",
@@ -54712,8 +55072,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/github-copilot.ts",
-        "bytes": 2346,
-        "sha256": "483112d03aeaba3d14c6c1f7afcd805595f401b7d95d833489efae312ff7419f"
+        "bytes": 3460,
+        "sha256": "239158f08421433e41cc5edb8969da159210f203d16ef6a6504dddb5fa21cc68"
       },
       "review": {
         "status": "pending",
@@ -54892,8 +55252,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/images/register-builtins.ts",
-        "bytes": 1696,
-        "sha256": "4149e3a2acaf11e8bf1890859ed1c4af13ff7eb1a2cb9bb55f1b5be5770732b6"
+        "bytes": 2838,
+        "sha256": "85ec663d6448e6a6cf9af1f6e0b995fda5c63e040b0ba129efd35ad15b07f47d"
       },
       "review": {
         "status": "pending",
@@ -55112,8 +55472,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/model-schema.ts",
-        "bytes": 4652,
-        "sha256": "446f06d10c8a60be5749bfad79fb36c70401c2d746448fa915ade9be82b827b0"
+        "bytes": 4977,
+        "sha256": "039a0271ccd6f100ed8e986cf0f1ead7dce66c5f7f018b042f79362b8852addd"
       },
       "review": {
         "status": "pending",
@@ -55352,8 +55712,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/opencode-go.ts",
-        "bytes": 1246,
-        "sha256": "aee7367398cf29698af3048a0a8b42cae4650c2325a9ffaae047ef60a4f6a8c5"
+        "bytes": 1568,
+        "sha256": "fa30c0ea7136875c90d1c3131bfb183dfb368b709aa1d51144daac95aa52d836"
       },
       "review": {
         "status": "pending",
@@ -55432,8 +55792,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/openrouter-api.ts",
-        "bytes": 2717,
-        "sha256": "1aec6dae5c9e86acec42441e9927e49e68666a7983035ab6a2833979d1c3774f"
+        "bytes": 3312,
+        "sha256": "3fe37fc0cb29d70ea38eac5ec47d1ab89721874d30cdb3c10fe4d07278142639"
       },
       "review": {
         "status": "pending",
@@ -55472,8 +55832,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/openrouter.ts",
-        "bytes": 4199,
-        "sha256": "42e9f9f45305a9a5d955b81070aa6bede77ea04463059ed89bcfe6b07fd4cdf2"
+        "bytes": 4342,
+        "sha256": "351239fc92ca96588c2ad87203b0cdff3bd7761670828ce474732689a8d75f35"
       },
       "review": {
         "status": "pending",
@@ -55652,8 +56012,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/radius-config.ts",
-        "bytes": 3392,
-        "sha256": "0e8c55d29039d760ba4cb8a763e61ea742ac13b3acdf42891c82486a610ab4f4"
+        "bytes": 6135,
+        "sha256": "57c177cabd244191ae1cf18b610809ee2370929fbb8129e13fa5b6d33ec9cc4e"
       },
       "review": {
         "status": "pending",
@@ -55692,8 +56052,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/providers/radius.ts",
-        "bytes": 3146,
-        "sha256": "40acce75f4f5c99cbeb03247cbf0fbdde9e911b097af3c25132cdf1f75346c32"
+        "bytes": 4223,
+        "sha256": "66f3977c13ef11b8047b42076aa60038e0d55e212bb70e6e24fd280aafdd56c8"
       },
       "review": {
         "status": "pending",
@@ -56172,8 +56532,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/types.ts",
-        "bytes": 33498,
-        "sha256": "8f6b4b9f443708c567dea650d40d247c547e5f3a36481d86acbee545cd038f22"
+        "bytes": 34953,
+        "sha256": "c9622b3c594eb1363b6ac73cf45efb13e6b1ac44ac13cd9cc8a53f57261e2fe8"
       },
       "review": {
         "status": "pending",
@@ -56472,8 +56832,28 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/utils/openrouter-cost.ts",
-        "bytes": 2063,
-        "sha256": "be85df657d240b950f243471e09252660fb51fd0560e6318f7ed4846dbc23269"
+        "bytes": 2176,
+        "sha256": "75ae263891884417a48af8d4d5912f53f8923971e2f0ee7e0b157ad6d536d0bd"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/utils/openrouter-finish-reason.ts",
+        "bytes": 2753,
+        "sha256": "894ce3b6e8a74aa548fa0b41cc99ed729e27cabd9af19b86f0b6fd720b762a43"
       },
       "review": {
         "status": "pending",
@@ -56492,8 +56872,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/utils/overflow.ts",
-        "bytes": 10916,
-        "sha256": "c0ff08ba392e99b628226e62db1ca74aef5c459c0d1dab1fc2c60d6c48e0299a"
+        "bytes": 11270,
+        "sha256": "9fe33ab02f5690879c9a521ccf79487fb8e9d8ec2aa18cc6c7a41342eedc9975"
       },
       "review": {
         "status": "pending",
@@ -56532,8 +56912,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/utils/provider-retry.ts",
-        "bytes": 4289,
-        "sha256": "91350009509d50845ff0c609bf98bd8818081b6fcc64d034e6d45522f41db9ab"
+        "bytes": 4894,
+        "sha256": "9d0ce7cdd4712ae769fe747586a51a1592552645f1c47c731d182b8d7dc6d8fd"
       },
       "review": {
         "status": "pending",
@@ -56552,8 +56932,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/ai/src/utils/retry.ts",
-        "bytes": 11792,
-        "sha256": "eb95b3daec3bd7d14a1c3fba88a64611596ba4d9c79db62b8bfda5f7847df5ec"
+        "bytes": 14547,
+        "sha256": "7174128609c5e044965feacedc0f05f5c2dd086c7b4efcaa6511e3a012ae3d7a"
       },
       "review": {
         "status": "pending",
@@ -56594,6 +56974,26 @@
         "path": "vendor/pi/packages/ai/src/utils/sleep.ts",
         "bytes": 403,
         "sha256": "c6d01d46a40b0aa99d3308a5ecec37417f434bdc839ea8f8853f776e2fb1981c"
+      },
+      "review": {
+        "status": "pending",
+        "originKind": null,
+        "source": null,
+        "license": null,
+        "rightsHolder": null,
+        "distribution": null,
+        "disposition": null,
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": [],
+        "conclusion": null
+      }
+    },
+    {
+      "file": {
+        "path": "vendor/pi/packages/ai/src/utils/sse.ts",
+        "bytes": 2947,
+        "sha256": "21e877e3137ef45e74723c162543e15790ffb59a5d6e72301c3b2627107caf8d"
       },
       "review": {
         "status": "pending",
@@ -56733,7 +57133,7 @@
       "file": {
         "path": "vendor/pi/packages/ai/src/utils/version.ts",
         "bytes": 145,
-        "sha256": "ab4da932eb2578ed1026c610c7cd2e4b1af93daf7c3a11f211096cdb811caf45"
+        "sha256": "e68c23386397a170c69a5d2b1cb1342ccd27c6cd839fb805d1c33c8216966ba0"
       },
       "review": {
         "status": "pending",
@@ -56752,8 +57152,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/coding-agent/src/config.ts",
-        "bytes": 24469,
-        "sha256": "b226dccdba72d5438ec6facadd4f3c5f3ff0d4fe66ee591078c486712dbe915a"
+        "bytes": 25306,
+        "sha256": "b50d92eaee9d5ce12528f87e85cc3fcd7aac96bc6559e796ba9b237506935662"
       },
       "review": {
         "status": "pending",
@@ -56832,8 +57232,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/coding-agent/src/core/provider-composer.ts",
-        "bytes": 28339,
-        "sha256": "89288d91995a97987eaa126a11f04216c400e6a8386bdef6061fd1fac95f8473"
+        "bytes": 29476,
+        "sha256": "213c67f0ddc98aafb6a4d5c7f6d436118eb7268659c006d814966789d2211d3e"
       },
       "review": {
         "status": "pending",
@@ -56852,8 +57252,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/coding-agent/src/core/resolve-config-value.ts",
-        "bytes": 9339,
-        "sha256": "0f53dad47fe5d5d8837c022b7951ccd3bd5a9b577bd662f0986272110e83bcc7"
+        "bytes": 9709,
+        "sha256": "64095b588dbe6d45270b5a8f20e1087ba72e2224804df8b88bebadd686bf2c5c"
       },
       "review": {
         "status": "pending",
@@ -56872,8 +57272,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/coding-agent/src/core/skills.ts",
-        "bytes": 14603,
-        "sha256": "79e7d971a26730e3a692c434c32dc63bd8ce36aa4bedaaaf96e405f4a39bc411"
+        "bytes": 14935,
+        "sha256": "4247cc243584ecd89ee1181cd6373a0c4e6530668acf42747482ce95dba453b6"
       },
       "review": {
         "status": "pending",
@@ -56992,8 +57392,8 @@
     {
       "file": {
         "path": "vendor/pi/packages/coding-agent/src/utils/shell.ts",
-        "bytes": 8686,
-        "sha256": "bacb0f871b92e38ac17221e0c1b00ac5211e0f5c0063675afd980513c7c79fb4"
+        "bytes": 12858,
+        "sha256": "58802731f421e872fec8c5ad9c623c55198fa9d270d567c87b283f050cd5a758"
       },
       "review": {
         "status": "pending",

@@ -1,0 +1,515 @@
+.ax-catalog-bookmark-tree-bookmark-tree-panel {
+  @apply min-w-0;
+  min-height: 260px;
+  @apply grid;
+  grid-template-rows: auto minmax(220px, 1fr) auto;
+  @apply overflow-hidden;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-panel);
+  background: var(--ax-color-surface-sunken);
+}
+
+.ax-catalog-bookmark-tree-bookmark-sidebar-tree {
+  flex: 1;
+  @apply min-h-0;
+  @apply grid;
+  grid-template-rows: 28px minmax(0, 1fr);
+  @apply overflow-hidden;
+}
+
+.ax-catalog-bookmark-tree-bookmark-sidebar-tree[hidden] {
+  @apply hidden;
+}
+
+.workspace-sidebar .ax-catalog-bookmark-tree-bookmark-tree-panel {
+  @apply min-h-0;
+  @apply h-full;
+  border-color: transparent;
+  border-radius: var(--ax-radius-none);
+}
+
+.workspace-sidebar .ax-catalog-bookmark-tree-bookmark-explorer-title button {
+  width: auto;
+  min-width: 24px;
+  padding: 0 5px;
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-loading {
+  min-height: 160px;
+  @apply grid;
+  @apply place-items-center;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-toolbar {
+  min-height: 40px;
+  @apply grid;
+  @apply relative;
+  grid-template-columns: minmax(0, 1fr) 30px 30px;
+  gap: var(--ax-space-1);
+  @apply items-center;
+  padding: var(--ax-space-1);
+  border-bottom: 1px solid var(--ax-color-border);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-search {
+  @apply min-w-0;
+  height: 32px;
+  @apply flex;
+  @apply items-center;
+  gap: 5px;
+  padding: 0 6px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+  color: var(--ax-color-text-muted);
+  background: var(--ax-color-catalog-bookmark-tree-bookmark-tree-search-background);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-search input {
+  @apply min-w-0;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-control);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-search button,
+.ax-catalog-bookmark-tree-bookmark-tree-add-root,
+.ax-catalog-bookmark-tree-bookmark-tree-sort,
+.ax-catalog-bookmark-tree-bookmark-row-actions button {
+  @apply grid;
+  @apply place-items-center;
+  border: 0;
+  border-radius: var(--ax-radius-control);
+  color: var(--ax-color-text-muted);
+  background: transparent;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-search button,
+.ax-catalog-bookmark-tree-bookmark-row-actions button {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-add-root {
+  width: 30px;
+  height: 30px;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-sort {
+  width: 30px;
+  height: 30px;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-sort.ax-catalog-bookmark-tree-active {
+  color: var(--ax-color-primary);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-search button:hover,
+.ax-catalog-bookmark-tree-bookmark-tree-add-root:hover,
+.ax-catalog-bookmark-tree-bookmark-tree-sort:hover,
+.ax-catalog-bookmark-tree-bookmark-row-actions button:hover {
+  color: var(--ax-color-text-strong);
+  background: var(--ax-color-control-hover);
+}
+
+.ax-catalog-bookmark-tree-bookmark-sort-menu {
+  @apply absolute;
+  z-index: var(--ax-layer-catalog-bookmark-tree-bookmark-sort-menu-z-index);
+  top: calc(100% - 3px);
+  right: 4px;
+  width: 142px;
+  @apply grid;
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-surface-raised);
+  box-shadow: var(--ax-shadow-menu);
+}
+
+.ax-catalog-bookmark-tree-bookmark-sort-menu button {
+  min-height: 28px;
+  @apply grid;
+  grid-template-columns: 16px minmax(0, 1fr) auto;
+  @apply items-center;
+  gap: 5px;
+  padding: 0 7px;
+  border: 0;
+  border-radius: var(--ax-radius-tiny);
+  color: var(--ax-color-text);
+  background: transparent;
+  font-size: var(--ax-font-size-body);
+  @apply text-left;
+}
+
+.ax-catalog-bookmark-tree-bookmark-sort-menu button:hover {
+  background: var(--ax-color-control-hover);
+}
+
+.ax-catalog-bookmark-tree-bookmark-sort-menu small {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+  text-transform: uppercase;
+}
+
+.ax-catalog-bookmark-tree-bookmark-search-announcement {
+  @apply absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  @apply overflow-hidden;
+  clip: rect(0, 0, 0, 0);
+  @apply whitespace-nowrap;
+  border: 0;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-viewport {
+  @apply relative;
+  min-height: 220px;
+  @apply overflow-auto;
+  scrollbar-width: thin;
+  outline: none;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-spacer {
+  @apply relative;
+  min-width: 100%;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row {
+  @apply relative;
+  height: 26px;
+  @apply flex;
+  @apply items-center;
+  padding-right: 4px;
+  color: var(--ax-color-text);
+  user-select: none;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-search-selected {
+  background: var(--ax-color-control-hover);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row:hover .ax-catalog-bookmark-tree-bookmark-row-main {
+  border-radius: var(--ax-radius-small);
+  background: var(
+    --ax-color-catalog-bookmark-tree-bookmark-tree-row-hover-bookmark-row-main-background
+  );
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-search-selected {
+  box-shadow: var(--ax-shadow-catalog-bookmark-tree-bookmark-tree-row-search-selected-box-shadow);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row::before,
+.ax-catalog-bookmark-tree-bookmark-tree-row::after {
+  content: '';
+  @apply absolute;
+  z-index: var(
+    --ax-layer-catalog-bookmark-tree-bookmark-tree-row-before-bookmark-tree-row-aft-b041efe
+  );
+  @apply pointer-events-none;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-drop-before::before,
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-drop-after::after {
+  left: 4px;
+  right: 4px;
+  height: 2px;
+  background: var(--ax-color-primary);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-drop-before::before {
+  top: 0;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-drop-after::after {
+  bottom: 0;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-drop-inside {
+  box-shadow: var(--ax-shadow-catalog-bookmark-tree-bookmark-tree-row-drop-inside-box-shadow);
+  background: color-mix(in srgb, var(--ax-color-primary) 16%, transparent);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-drop-invalid::before,
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-drop-invalid::after {
+  background: var(--ax-color-danger);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row.ax-catalog-bookmark-tree-drop-invalid.ax-catalog-bookmark-tree-drop-inside {
+  box-shadow: var(
+    --ax-shadow-catalog-bookmark-tree-bookmark-tree-row-drop-invalid-drop-inside-box-shadow
+  );
+}
+
+.ax-catalog-bookmark-tree-bookmark-row-main {
+  @apply min-w-0;
+  height: 26px;
+  flex: 1;
+  @apply flex;
+  @apply items-center;
+  gap: 5px;
+  padding: 0;
+  @apply overflow-hidden;
+  border: 0;
+  color: inherit;
+  @apply text-left;
+  background: transparent;
+}
+
+.ax-catalog-bookmark-tree-bookmark-row-chevron {
+  width: 12px;
+  min-width: 12px;
+  @apply grid;
+  @apply place-items-center;
+  color: var(--ax-color-text-muted);
+}
+
+.ax-catalog-bookmark-tree-bookmark-color {
+  width: 6px;
+  min-width: 6px;
+  height: 6px;
+  border-radius: var(--ax-radius-circle);
+}
+
+.ax-catalog-bookmark-tree-bookmark-group-color {
+  width: 12px;
+  min-width: 12px;
+  height: 12px;
+  border: var(--ax-border-catalog-bookmark-tree-bookmark-group-color-border);
+  border-radius: var(--ax-radius-tiny);
+}
+
+.ax-catalog-bookmark-tree-bookmark-group-color-field {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.ax-catalog-bookmark-tree-bookmark-group-color-field legend {
+  margin-bottom: 7px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-bookmark-tree-bookmark-group-palette {
+  @apply flex;
+  @apply flex-wrap;
+  gap: 7px;
+}
+
+.ax-catalog-bookmark-tree-bookmark-group-palette button {
+  width: 24px;
+  min-width: 24px;
+  height: 24px;
+  min-height: 24px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--ax-radius-small);
+}
+
+.ax-catalog-bookmark-tree-bookmark-group-palette button[aria-pressed='true'] {
+  border-color: var(--ax-color-text-strong);
+  box-shadow: var(
+    --ax-shadow-catalog-bookmark-tree-bookmark-group-palette-button-aria-pressed-tru-38fbdfb
+  );
+}
+
+.ax-catalog-bookmark-tree-bookmark-group-palette
+  .ax-catalog-bookmark-tree-bookmark-group-color-clear {
+  color: var(--ax-color-text-muted);
+  background: transparent;
+  border-color: var(--ax-color-surface-muted);
+}
+
+.ax-catalog-bookmark-tree-bookmark-row-title {
+  @apply min-w-0;
+  flex: 1;
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+  font-size: var(--ax-font-size-subheading);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row:has(.ax-catalog-bookmark-tree-bookmark-group-color)
+  .ax-catalog-bookmark-tree-bookmark-row-title {
+  font-size: var(--ax-font-size-heading);
+  font-weight: var(--ax-font-weight-bold);
+}
+
+.ax-catalog-bookmark-tree-bookmark-row-title mark {
+  border-radius: var(--ax-radius-tiny);
+  padding: 0 1px;
+  color: var(--ax-color-catalog-bookmark-tree-bookmark-row-title-mark-color);
+  background: var(--ax-color-info);
+}
+
+.ax-catalog-bookmark-tree-bookmark-row-main small {
+  padding: 1px 4px;
+  border-radius: var(--ax-radius-tiny);
+  color: var(--ax-color-text-muted);
+  background: var(--ax-color-surface-raised);
+  font-size: var(--ax-font-size-tiny);
+  text-transform: uppercase;
+}
+
+.ax-catalog-bookmark-tree-bookmark-row-actions {
+  @apply absolute;
+  z-index: var(--ax-layer-catalog-bookmark-tree-bookmark-row-actions-z-index);
+  right: 4px;
+  @apply hidden;
+  @apply items-center;
+  flex: none;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-row:hover .ax-catalog-bookmark-tree-bookmark-row-actions,
+.ax-catalog-bookmark-tree-bookmark-tree-row:focus-within
+  .ax-catalog-bookmark-tree-bookmark-row-actions {
+  @apply flex;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-empty {
+  @apply absolute;
+  inset: 0;
+  @apply grid;
+  @apply place-items-center;
+  padding: 20px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+  @apply text-center;
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-warning {
+  padding: 5px 8px;
+  border-top: 1px solid var(--ax-color-border);
+  color: var(--ax-color-warning);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-bookmark-tree-bookmark-context-menu {
+  @apply fixed;
+  z-index: var(--ax-layer-catalog-bookmark-tree-bookmark-context-menu-z-index);
+  width: 184px;
+  @apply grid;
+  gap: 2px;
+  padding: 5px;
+  border: 1px solid var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-soft);
+  background: color-mix(in srgb, var(--ax-color-surface-raised) 96%, transparent);
+  box-shadow: var(--ax-shadow-catalog-bookmark-tree-bookmark-context-menu-box-shadow);
+  backdrop-filter: blur(16px);
+}
+
+.ax-catalog-bookmark-tree-bookmark-context-menu button {
+  @apply w-full;
+  min-height: 30px;
+  @apply flex;
+  @apply items-center;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: var(--ax-radius-control);
+  color: var(--ax-color-text);
+  background: transparent;
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-bookmark-tree-bookmark-context-menu button:hover,
+.ax-catalog-bookmark-tree-bookmark-context-menu button:focus-visible {
+  outline: none;
+  color: var(--ax-color-text-strong);
+  background: var(--ax-color-control-hover);
+}
+
+.ax-catalog-bookmark-tree-bookmark-context-menu .ax-catalog-bookmark-tree-danger-item {
+  color: var(--ax-color-danger);
+}
+
+.ax-catalog-bookmark-tree-modal {
+  width: min(580px, calc(100vw - 40px));
+  max-height: calc(100vh - 60px);
+  @apply overflow-auto;
+  padding: 0;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-surface-raised);
+  box-shadow: var(--ax-shadow-catalog-bookmark-tree-modal-box-shadow);
+}
+.ax-catalog-bookmark-tree-modal > header {
+  height: 43px;
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  padding: 0 15px;
+  border-bottom: 1px solid var(--ax-color-border);
+}
+.ax-catalog-bookmark-tree-modal > header h2 {
+  margin: 0;
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-emphasis);
+}
+.ax-catalog-bookmark-tree-modal > header button {
+  border: 0;
+  background: transparent;
+  font-size: var(--ax-font-size-title-large);
+  color: var(--ax-color-surface-muted);
+}
+.ax-catalog-bookmark-tree-modal > form {
+  padding: 16px;
+}
+.ax-catalog-bookmark-tree-stack {
+  @apply grid;
+  gap: 12px;
+}
+.ax-catalog-bookmark-tree-stack label {
+  @apply grid;
+  gap: 6px;
+}
+.ax-catalog-bookmark-tree-stack input,
+.ax-catalog-bookmark-tree-stack textarea {
+  @apply w-full;
+  @apply box-border;
+}
+.ax-catalog-bookmark-tree-modal-actions {
+  @apply flex;
+  @apply flex-wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.ax-catalog-bookmark-tree-primary {
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+.ax-catalog-bookmark-tree-form-error {
+  color: var(--ax-color-danger);
+}
+
+.ax-catalog-bookmark-tree-bookmark-tree-panel,
+.ax-catalog-bookmark-tree-bookmark-tree-panel * {
+  @apply box-border;
+}
+
+.ax-catalog-bookmark-tree-toast.ax-catalog-bookmark-tree-error {
+  @apply fixed;
+  z-index: var(--ax-layer-catalog-bookmark-tree-toast-error-z-index);
+  right: 18px;
+  bottom: 38px;
+  max-width: min(400px, calc(100vw - 36px));
+  padding: 9px 12px;
+  border-radius: var(--ax-radius-control);
+  border: 1px solid var(--ax-color-danger);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-danger);
+  box-shadow: var(--ax-shadow-catalog-bookmark-tree-toast-error-box-shadow);
+  font-size: var(--ax-font-size-caption);
+  overflow-wrap: anywhere;
+}

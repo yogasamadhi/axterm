@@ -8,7 +8,7 @@ import { presentBinding } from '@axterm/plugin-api/shortcuts';
 import { CommandPalette } from './command-palette.tsx';
 import { paletteDictionaries } from './palette-locales.ts';
 import { PaletteSources, rememberPaletteUsage, type PaletteUsage } from './palette-model.ts';
-import { cssText } from './palette.module.css';
+import { cssText } from './palette.css';
 
 export function installPalette(ctx: Context, workspace: WorkspaceUi): void {
   const sources = new PaletteSources(),

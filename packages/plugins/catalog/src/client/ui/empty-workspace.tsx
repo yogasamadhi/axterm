@@ -9,9 +9,8 @@ import { ConnectionHistorySidebar } from './history-sidebar.tsx';
 import type { HistoryView } from './history-view.ts';
 import type { HistoryActions } from './history-actions.ts';
 import { parseQuickConnect } from './session/parser.ts';
-import historyStyles from './history.module.css';
-import styles, { cssText } from './empty-workspace.module.css';
-const cx = (name: string) => name + ' ' + (styles[name] ?? '');
+import { cssText } from './empty-workspace.css';
+const cx = (name: string) => name + ' ' + `ax-catalog-empty-workspace-${name}`;
 
 /** Only transient expansion is shared. Admissions and history retain their existing owners. */
 export function installEmptyCatalogUi(
@@ -128,7 +127,7 @@ export function installEmptyCatalogUi(
         return (
           <CatalogI18n translate={t}>
             {visible && <QuickConnect ctx={ctx} closed={() => closed} />}
-            <div className={'no-session-history ' + historyStyles['no-session-history']}>
+            <div className={'no-session-history ' + 'ax-catalog-history-no-session-history'}>
               <ConnectionHistorySidebar
                 model={model}
                 settings={ctx.configurationActions}

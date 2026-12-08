@@ -15,8 +15,8 @@ import { dictionaries } from './locales.ts';
 import { ConnectionHistorySidebar } from './history-sidebar.tsx';
 import { HistoryView } from './history-view.ts';
 import { HistoryActions } from './history-actions.ts';
-import { cssText as historyCss } from './history.module.css';
-import { cssText } from './import.module.css';
+import { cssText as historyCss } from './history.css';
+import { cssText } from './import.css';
 /** Catalog contributes to Slots; only the application renderer mounts a React root. */
 export function installCatalogUi(ctx: Context, model: CatalogModel): void {
   installCatalogWorkspace(ctx, model);

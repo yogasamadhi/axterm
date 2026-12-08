@@ -154,7 +154,7 @@ export function isExcludedFromIndependentSnapshot(snapshotPath) {
       );
     }
     if (
-      /^vendor\/pi-auto-review(?:\/(?:src(?:\/review)?|LICENSE|PROVENANCE\.json|src\/(?:policy\.ts|path-surfaces\.ts|review\/shell-text\.ts)))?$/u.test(
+      /^vendor\/pi-auto-review(?:\/(?:src(?:\/review)?|LICENSE|PROVENANCE\.json|src\/(?:policy\.ts|path-surfaces\.ts|permission-facts\.ts|review\/shell-text\.ts)))?$/u.test(
         path,
       )
     )

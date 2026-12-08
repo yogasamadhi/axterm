@@ -1057,13 +1057,13 @@
       "license": "MIT"
     },
     {
-      "path": "apps/web/src/boot-page.module.css",
+      "path": "apps/web/src/boot-page.css",
       "source": "packages/client/web/src/boot-page.module.css",
       "sourceSha256": "0e8312489cf10b6d0c1e4d9298137ffd3bf6d65c74ca1d4a06c4c430bfda8d4b",
       "license": "MIT"
     },
     {
-      "path": "apps/web/src/css-modules.d.ts",
+      "path": "apps/web/src/styles.d.ts",
       "source": "packages/client/web/src/css-modules.d.ts",
       "sourceSha256": "e28410d74a0d763364c04fa690c2ca2202ad3019c74f8f5205e8dc6cba69c02f",
       "license": "MIT"

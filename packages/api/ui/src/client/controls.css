@@ -1,0 +1,244 @@
+.ax-ui-controls-button,
+.ax-ui-controls-input,
+.ax-ui-controls-label,
+.ax-ui-controls-dialog,
+.ax-ui-controls-selectContent,
+.ax-ui-controls-tooltip,
+.ax-ui-controls-tabsList,
+.ax-ui-controls-tabsContent {
+  @apply box-border;
+  font: inherit;
+}
+.ax-ui-controls-button {
+  @apply inline-flex;
+  @apply items-center;
+  @apply justify-center;
+  gap: 6px;
+  border: 1px solid transparent;
+  border-radius: var(--ax-radius-control);
+  font-weight: var(--ax-font-weight-medium);
+  @apply cursor-pointer;
+  @apply whitespace-nowrap;
+}
+.ax-ui-controls-button:disabled,
+.ax-ui-controls-input:disabled {
+  opacity: var(--ax-opacity-ui-controls-button-disabled-input-disabled-opacity);
+  @apply cursor-not-allowed;
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text-muted);
+}
+.ax-ui-controls-button:focus-visible,
+.ax-ui-controls-input:focus-visible,
+.ax-ui-controls-tabsTrigger:focus-visible {
+  outline: 2px solid var(--ax-color-primary);
+  outline-offset: 2px;
+}
+.ax-ui-controls-primary {
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+.ax-ui-controls-secondary {
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+  border-color: var(--ax-color-border);
+}
+.ax-ui-controls-ghost {
+  background: transparent;
+  color: var(--ax-color-text);
+}
+.ax-ui-controls-destructive {
+  background: var(--ax-color-danger);
+  color: var(--ax-color-on-danger);
+}
+.ax-ui-controls-button:hover:not(:disabled) {
+  filter: brightness(1.12);
+}
+.ax-ui-controls-normal {
+  min-height: 32px;
+  padding: 5px 12px;
+}
+.ax-ui-controls-small {
+  min-height: 26px;
+  padding: 3px 8px;
+  font-size: var(--ax-font-size-control);
+}
+.ax-ui-controls-icon {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+}
+.ax-ui-controls-input {
+  @apply block;
+  @apply w-full;
+  min-height: 32px;
+  padding: 6px 9px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-field);
+  background: var(--ax-color-surface-sunken);
+  color: var(--ax-color-text);
+}
+.ax-ui-controls-input[aria-invalid='true'] {
+  border-color: var(--ax-color-danger);
+}
+.ax-ui-controls-input::placeholder {
+  color: var(--ax-color-text-muted);
+}
+.ax-ui-controls-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+.ax-ui-controls-label {
+  @apply inline-block;
+  margin-bottom: 6px;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-control);
+}
+.ax-ui-controls-overlay {
+  @apply fixed;
+  inset: 0;
+  background: var(--ax-color-modal-scrim);
+  z-index: var(--ax-layer-ui-controls-overlay-z-index);
+}
+.ax-ui-controls-dialog {
+  @apply fixed;
+  z-index: var(--ax-layer-ui-controls-dialog-z-index);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(560px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  @apply overflow-auto;
+  padding: 24px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-panel);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+  box-shadow: var(--ax-shadow-ui-controls-dialog-box-shadow);
+}
+.ax-ui-controls-close {
+  @apply absolute;
+  top: 10px;
+  right: 10px;
+}
+.ax-ui-controls-title {
+  margin: 0 32px 8px 0;
+  font-size: var(--ax-font-size-title-small);
+  font-weight: var(--ax-font-weight-semibold);
+}
+.ax-ui-controls-description {
+  margin: 0 0 16px;
+  color: var(--ax-color-text-muted);
+  line-height: var(--ax-line-height-reading);
+}
+.ax-ui-controls-footer {
+  @apply flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+.ax-ui-controls-selectTrigger {
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  gap: 8px;
+  @apply cursor-pointer;
+}
+.ax-ui-controls-selectContent {
+  @apply fixed overflow-y-auto;
+  z-index: var(--ax-layer-ui-controls-selectcontent-z-index);
+  min-width: var(--ax-size-popup-trigger-width);
+  max-height: min(320px, var(--ax-size-popup-available-height));
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+  box-shadow: var(--ax-shadow-ui-controls-selectcontent-box-shadow);
+}
+.ax-ui-controls-viewport {
+  padding: 4px;
+}
+.ax-ui-controls-selectItem {
+  @apply relative;
+  padding: 6px 26px 6px 10px;
+  border-radius: var(--ax-radius-small);
+  outline: none;
+  @apply cursor-default;
+}
+.ax-ui-controls-selectItem:focus {
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+.ax-ui-controls-selectItem[data-disabled] {
+  opacity: var(--ax-opacity-ui-controls-selectitem-data-disabled-opacity);
+}
+.ax-ui-controls-indicator {
+  @apply absolute;
+  right: 7px;
+  top: 6px;
+}
+.ax-ui-controls-tabsList {
+  @apply flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--ax-color-border);
+}
+.ax-ui-controls-tabsTrigger {
+  font: inherit;
+  color: var(--ax-color-text-muted);
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  padding: 8px 12px;
+  @apply cursor-pointer;
+}
+.ax-ui-controls-tabsTrigger[data-state='active'] {
+  color: var(--ax-color-primary);
+  border-bottom-color: currentColor;
+}
+.ax-ui-controls-tabsTrigger:disabled {
+  opacity: var(--ax-opacity-ui-controls-tabstrigger-disabled-opacity);
+  @apply cursor-not-allowed;
+}
+.ax-ui-controls-tabsContent {
+  padding-top: 16px;
+  outline: none;
+}
+.ax-ui-controls-tooltip {
+  @apply fixed;
+  z-index: var(--ax-layer-ui-controls-tooltip-z-index);
+  max-width: min(320px, calc(100vw - 16px));
+  padding: 6px 9px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-control);
+  box-shadow: var(--ax-shadow-ui-controls-tooltip-box-shadow);
+}
+.ax-ui-controls-arrow {
+  @apply absolute;
+  width: 6px;
+  height: 6px;
+  background: var(--ax-color-surface-raised);
+  transform: rotate(45deg);
+}
+.ax-ui-controls-tooltip[data-side='top'] .ax-ui-controls-arrow,
+.ax-ui-controls-tooltip[data-side='bottom'] .ax-ui-controls-arrow {
+  left: calc(50% - 3px);
+}
+.ax-ui-controls-tooltip[data-side='top'] .ax-ui-controls-arrow {
+  bottom: -3px;
+}
+.ax-ui-controls-tooltip[data-side='bottom'] .ax-ui-controls-arrow {
+  top: -3px;
+}
+.ax-ui-controls-tooltip[data-side='left'] .ax-ui-controls-arrow,
+.ax-ui-controls-tooltip[data-side='right'] .ax-ui-controls-arrow {
+  top: calc(50% - 3px);
+}
+.ax-ui-controls-tooltip[data-side='left'] .ax-ui-controls-arrow {
+  right: -3px;
+}
+.ax-ui-controls-tooltip[data-side='right'] .ax-ui-controls-arrow {
+  left: -3px;
+}

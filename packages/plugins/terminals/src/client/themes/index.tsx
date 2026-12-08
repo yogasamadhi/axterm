@@ -7,7 +7,7 @@ import type { TerminalAssetsModel } from '../assets.ts';
 import { TerminalThemeCommands } from './commands.ts';
 import { TerminalThemeAssetPicker } from './assets.ts';
 import { TerminalThemeWorkspace } from './panel.tsx';
-import { cssText } from './themes.module.css';
+import { cssText } from './themes.css';
 /** Own the settings contribution; optional AI remains a separately withdrawable selected capability. */
 export function installTerminalThemesUi(
   ctx: Context,

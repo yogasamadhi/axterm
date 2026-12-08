@@ -44,8 +44,8 @@
     "@axterm/infra-remote-access": "workspace:*",
     "ws": "8.21.3",
     "@axterm/ui": "workspace:*",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "lucide-react": "1.44.0",
     "@devolutions/iron-remote-desktop-rdp": "0.7.0",
     "@novnc/novnc": "1.7.0",
@@ -65,7 +65,7 @@
   },
   "devDependencies": {
     "vitest": "5.0.0",
-    "@types/react": "18.3.31",
-    "@types/react-dom": "18.3.7"
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0"
   }
 }

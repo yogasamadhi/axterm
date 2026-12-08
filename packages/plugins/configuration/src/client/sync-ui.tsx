@@ -27,7 +27,6 @@ import { Check, Cloud, Download, RefreshCw, Trash2, Upload } from 'lucide-react'
 import type { SyncModel } from './sync.ts';
 import type { SavedCredentialsModel } from './credentials.ts';
 import dictionaries from './sync-presentation-locales.json' with { type: 'json' };
-import styles from './sync-presentation.module.css';
 type SyncKey = keyof typeof dictionaries.en;
 type Translate = TranslateNS<'syncPresentation'>;
 declare module '@axterm/ui' {
@@ -39,7 +38,7 @@ const cx = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-configuration-sync-presentation-${name}`)
     .join(' ');
 class SyncFormError extends Error {
   constructor(readonly key: SyncKey) {
@@ -153,12 +152,12 @@ export function SyncPanel({
     generation: string;
     provider: SyncProviderType;
     apply(): Promise<unknown>;
-  }>();
+  }>(undefined);
   const credential = useRef<{
     submission: CredentialSubmission;
     provider: SyncProviderType;
     kind: 'syncAccessToken' | 'syncEncryptionPassword';
-  }>();
+  }>(undefined);
   const drafts = useRef(new Map<string, { generation: string; ref: string }>());
   const profiles = state.status === 'ready' ? state.baseline.profiles : [],
     current = profiles.find(
@@ -480,7 +479,9 @@ export function SyncPanel({
       }
     });
   }
-  const commit = useRef<{ id: string; previewId: string; commandId: string; generation: string }>();
+  const commit = useRef<{ id: string; previewId: string; commandId: string; generation: string }>(
+    undefined,
+  );
   async function commitAxtermPreview() {
     if (!current || !reviewedAxtermPreview) return;
     await run('commit', async () => {

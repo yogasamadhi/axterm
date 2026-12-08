@@ -1,0 +1,95 @@
+.ax-desktop-updater-updater-panel {
+  @apply grid;
+  gap: 12px;
+  margin-top: 10px;
+  padding: 14px;
+}
+.ax-desktop-updater-updater-panel > header {
+  @apply flex;
+  align-items: flex-start;
+  @apply justify-between;
+  gap: 18px;
+}
+.ax-desktop-updater-updater-panel h2,
+.ax-desktop-updater-updater-panel p {
+  margin: 0;
+}
+.ax-desktop-updater-updater-panel h2 {
+  margin-top: 3px;
+  color: var(--ax-color-desktop-updater-updater-panel-h2-color);
+  font-size: var(--ax-font-size-subheading);
+}
+.ax-desktop-updater-updater-panel small,
+.ax-desktop-updater-updater-detail span,
+.ax-desktop-updater-updater-progress span {
+  color: var(
+    --ax-color-desktop-updater-updater-panel-small-updater-detail-span-updater-prog-e8fead9
+  );
+  font-size: var(--ax-font-size-caption);
+  text-transform: uppercase;
+  letter-spacing: var(--ax-letter-spacing-control-fixed);
+}
+.ax-desktop-updater-updater-panel p {
+  max-width: 600px;
+  margin-top: 5px;
+  color: var(--ax-color-desktop-updater-updater-panel-p-color);
+  font-size: var(--ax-font-size-small);
+}
+.ax-desktop-updater-updater-actions {
+  @apply flex;
+  flex: 0 0 auto;
+  @apply flex-wrap;
+  justify-content: flex-end;
+  gap: 7px;
+}
+.ax-desktop-updater-updater-actions button {
+  @apply inline-flex;
+  @apply items-center;
+  gap: 5px;
+}
+.ax-desktop-updater-updater-detail,
+.ax-desktop-updater-updater-progress {
+  @apply flex;
+  @apply items-center;
+  gap: 10px;
+}
+.ax-desktop-updater-updater-detail strong {
+  color: var(--ax-color-desktop-updater-updater-detail-strong-color);
+  font: var(--ax-font-desktop-updater-updater-detail-strong-font);
+}
+.ax-desktop-updater-updater-progress progress {
+  width: min(420px, 60vw);
+  height: 6px;
+  accent-color: var(--ax-color-primary);
+}
+.ax-desktop-updater-updater-error {
+  width: fit-content;
+  padding: 4px 7px;
+  border: var(--ax-border-desktop-updater-updater-error-border);
+  border-radius: var(--ax-radius-compact);
+  color: var(--ax-color-desktop-updater-updater-error-color);
+  background: var(--ax-color-desktop-updater-updater-error-background);
+  font-size: var(--ax-font-size-small);
+}
+@media (max-width: 900px) {
+  .ax-desktop-updater-updater-panel > header {
+    @apply grid;
+  }
+  .ax-desktop-updater-updater-actions {
+    justify-content: flex-start;
+  }
+}
+
+.ax-desktop-updater-updater-panel {
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-surface-sunken);
+  box-shadow: var(--ax-shadow-desktop-updater-updater-panel-box-shadow);
+}
+
+.ax-desktop-updater-updater-panel {
+  padding: 16px;
+}
+.ax-desktop-updater-updater-panel h2 {
+  font-weight: var(--ax-font-weight-medium);
+}

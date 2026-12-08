@@ -2,7 +2,6 @@ import { useCallback, useEffect, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { Ellipsis } from 'lucide-react';
 import { Dialog, DialogTrigger, DialogContent, DialogTitle } from '@axterm/ui/controls';
-import styles from './workspace.module.css';
 /** Contributions keep one portal target; a closed menu has no active Radix dismiss/focus layer. */
 export function MoreActions({ label, children }: { label: string; children: ReactNode }) {
   const [open, setOpen] = useState(false);
@@ -20,7 +19,7 @@ export function MoreActions({ label, children }: { label: string; children: Reac
       <DialogTrigger asChild>
         <button
           data-workspace-more-toggle
-          className={styles['more-toggle']}
+          className={'ax-workspace-more-toggle'}
           aria-label={label}
           title={label}
         >
@@ -34,8 +33,8 @@ export function MoreActions({ label, children }: { label: string; children: Reac
           if (document.querySelector('[role="dialog"][data-state="open"]')) event.preventDefault();
         }}
       >
-        <section className={styles['workspace-more-actions']} data-workspace-more-actions>
-          <DialogTitle className={styles['sr-only']}>{label}</DialogTitle>
+        <section className={'ax-workspace-workspace-more-actions'} data-workspace-more-actions>
+          <DialogTitle className={'ax-workspace-sr-only'}>{label}</DialogTitle>
           <div ref={attach} />
         </section>
       </DialogContent>

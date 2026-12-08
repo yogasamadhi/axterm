@@ -4,7 +4,7 @@ import type { CatalogModel } from '../../index.ts';
 import { ConnectionProfileCommands } from './commands.ts';
 import { ConnectionProfilesPanel } from './panel.tsx';
 import { CatalogI18n } from '../i18n.tsx';
-import styles, { cssText } from './profiles.module.css';
+import { cssText } from './profiles.css';
 export function installConnectionProfilesUi(ctx: Context, model: CatalogModel): void {
   ctx.inject(['savedCredentialActions', 'fileGrantActions', 'workspaceUi'], (owner) => {
     const commands = new ConnectionProfileCommands(
@@ -27,7 +27,7 @@ export function installConnectionProfilesUi(ctx: Context, model: CatalogModel): 
           return (
             <CatalogI18n translate={t}>
               <div
-                className={`${styles['section-settings']} ${styles['surface-section']}`}
+                className={`ax-catalog-profiles-section-settings ax-catalog-profiles-surface-section`}
                 style={{ display: 'contents' }}
               >
                 <ConnectionProfilesPanel

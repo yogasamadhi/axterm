@@ -138,13 +138,13 @@
         "scope": "Pure bounded presentation formatting retained; no legacy Client, state or IO imports."
       },
       {
-        "path": "src/client/ui/ui.module.css",
+        "path": "src/client/ui/ui.css",
         "source": "apps/desktop/src/renderer/src/styles/globals.css",
         "sourceSha256": "e1c0c9df0f5b84c78b09281533f4046660178427c3f44ae6bb15a399b60e170a",
         "scope": "Selected AI and common form rules retained in original cascade order; selectors scoped to the AI view and adapted to CSS Modules, tokens and Radix."
       },
       {
-        "path": "src/client/ui/ui.module.css",
+        "path": "src/client/ui/ui.css",
         "source": "apps/desktop/src/renderer/src/styles/axterm-shell.css",
         "sourceSha256": "898303272b36b5c7d09836e3e135e04a26898342d9cdaaf068f21f162f982dab",
         "scope": "Selected AI and common form rules retained in original cascade order; selectors scoped to the AI view and adapted to CSS Modules, tokens and Radix."

@@ -2,14 +2,13 @@ import type { CSSProperties } from 'react';
 import { LoaderCircle, Sparkles, XCircle } from 'lucide-react';
 import type { TerminalCommandSuggestion } from './model.ts';
 import type { TranslateNS } from '@axterm/ui';
-import styles from './suggestions.module.css';
 const cx = (...values: string[]) =>
   values
     .flatMap((value) =>
       value
         .split(/\s+/)
         .filter(Boolean)
-        .map((name) => name + ' ' + (styles[name] ?? '')),
+        .map((name) => name + ' ' + `ax-terminals-suggestions-${name}`),
     )
     .join(' ');
 

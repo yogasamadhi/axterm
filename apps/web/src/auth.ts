@@ -1,5 +1,5 @@
-import '@axterm/infra-ui-theme/bootstrap.module.css';
-import './auth.module.css';
+import '@axterm/infra-ui-theme/bootstrap.css';
+import './auth.css';
 const form = document.querySelector('form');
 const input = document.querySelector<HTMLInputElement>('#credential');
 const status = document.querySelector('[role="status"]');

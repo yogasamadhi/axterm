@@ -4,11 +4,10 @@ import type { ConfigurationClientActions } from '@axterm/plugin-api/configuratio
 import type { TerminalFactsModel } from '../facts.ts';
 import type { TerminalHistoryCommands } from './commands.ts';
 import { historyPageFor } from './projection.ts';
-import styles from './history.module.css';
 const cx = (value: string) =>
   value
     .split(/\s+/u)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-terminals-history-${name}`)
     .join(' ');
 import type { CommandHistoryItem, CommandHistorySort } from '@axterm/plugin-api/terminals';
 import { Check, Copy, History, Trash2, X } from 'lucide-react';

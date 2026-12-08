@@ -2,12 +2,10 @@ import { readFileSync } from 'node:fs';
 import postcss from 'postcss';
 import { expect, it } from 'vitest';
 function palette(mode: 'dark' | 'light') {
-  const css = postcss.parse(
-    readFileSync('packages/infra/ui-theme/src/client/tokens.module.css', 'utf8'),
-  );
+  const css = postcss.parse(readFileSync('packages/infra/ui-theme/src/client/tokens.css', 'utf8'));
   const values = new Map<string, string>();
   css.walkRules((rule) => {
-    if (rule.selector === ':global(:root)')
+    if (rule.selector === ':root')
       rule.walkDecls((decl) => {
         values.set(decl.prop, decl.value);
       });

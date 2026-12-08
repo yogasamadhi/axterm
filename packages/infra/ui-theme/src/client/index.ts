@@ -10,8 +10,8 @@ import type {
   ThemeTokenOverrides,
   PresentationPreferencePort,
 } from '@axterm/ui/presentation';
-import { cssText } from './tokens.module.css';
-import { cssText as semanticRoles } from './semantic-roles.module.css';
+import { cssText } from './tokens.css';
+import { cssText as semanticRoles } from './semantic-roles.css';
 const BUILTIN_THEMES: readonly ThemeDefinition[] = Object.freeze([
   Object.freeze({ id: 'light', colorScheme: 'light', tokens: Object.freeze({}) }),
   Object.freeze({ id: 'dark', colorScheme: 'dark', tokens: Object.freeze({}) }),

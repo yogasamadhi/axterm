@@ -1,0 +1,140 @@
+/* Retained frozen window-control and confirmation selectors. */
+button.ax-desktop-window-controls-danger {
+  border-color: var(--ax-color-action-danger-border);
+  background: var(--ax-color-action-danger);
+  color: var(--ax-color-on-action-danger);
+}
+.ax-desktop-window-controls-modal {
+  width: min(580px, calc(100vw - 40px));
+  max-height: calc(100vh - 60px);
+  @apply overflow-auto;
+  border: var(--ax-border-desktop-window-controls-modal-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-desktop-window-controls-modal-background);
+  box-shadow: var(--ax-shadow-desktop-window-controls-modal-box-shadow);
+}
+.ax-desktop-window-controls-modal > header {
+  height: 43px;
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  padding: 0 15px;
+  border-bottom: var(--ax-border-desktop-window-controls-modal-header-border-bottom);
+}
+.ax-desktop-window-controls-modal > header h2 {
+  margin: 0;
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-emphasis);
+}
+.ax-desktop-window-controls-modal > header button {
+  border: 0;
+  background: transparent;
+  font-size: var(--ax-font-size-title-large);
+  color: var(--ax-color-desktop-window-controls-modal-header-button-color);
+}
+.ax-desktop-window-controls-modal > form {
+  padding: 16px;
+}
+.ax-desktop-window-controls-form-grid .ax-desktop-window-controls-modal-actions {
+  grid-column: 1 / -1;
+}
+.ax-desktop-window-controls-modal-actions {
+  @apply flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 5px;
+}
+.ax-desktop-window-controls-ai-chat-delete-confirm .ax-desktop-window-controls-danger {
+  border-color: var(--ax-color-desktop-window-controls-ai-chat-delete-confirm-danger-border-color);
+  color: var(--ax-color-desktop-window-controls-ai-chat-delete-confirm-danger-color);
+}
+.ax-desktop-window-controls-modal {
+  border-color: var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-sheet);
+  background: var(--ax-color-desktop-window-controls-modal-background);
+  box-shadow: var(--ax-shadow-desktop-window-controls-modal-box-shadow);
+}
+.ax-desktop-window-controls-modal > header {
+  height: 48px;
+  padding: 0 17px;
+  border-color: var(--ax-color-border);
+}
+.ax-desktop-window-controls-modal > header h2 {
+  font-size: var(--ax-font-size-heading);
+}
+.ax-desktop-window-controls-modal > form {
+  padding: 18px;
+}
+.ax-desktop-window-controls-terminal-workspace
+  > .ax-desktop-window-controls-tabbar
+  .ax-desktop-window-controls-window-controls {
+  @apply pointer-events-auto;
+}
+.ax-desktop-window-controls-window-controls button {
+  width: var(--ax-window-control-width, 28px);
+  min-width: var(--ax-window-control-width, 28px);
+  height: 28px;
+  min-height: 28px;
+  @apply grid;
+  @apply place-items-center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+  color: var(--ax-color-text-muted);
+}
+.ax-desktop-window-controls-window-controls button:hover {
+  border: 0;
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+}
+.ax-desktop-window-controls-window-controls {
+  @apply relative;
+  z-index: var(--ax-layer-desktop-window-controls-window-controls-z-index);
+  height: var(--ax-size-tab-height);
+  flex: 0 0 auto;
+  @apply flex;
+  @apply items-center;
+  padding: 0;
+  background: var(--ax-color-canvas-deep);
+  app-region: no-drag;
+  -webkit-app-region: no-drag;
+}
+.ax-desktop-window-controls-window-controls button {
+  app-region: no-drag;
+  -webkit-app-region: no-drag;
+}
+.ax-desktop-window-controls-window-controls .ax-desktop-window-controls-window-control-close:hover,
+.ax-desktop-window-controls-window-controls [data-window-action='close']:hover {
+  background: var(--ax-color-danger);
+  color: var(--ax-color-on-danger);
+}
+.ax-desktop-window-controls-window-close-confirmation {
+  width: min(420px, calc(100vw - 40px));
+}
+.ax-desktop-window-controls-window-close-confirmation-body {
+  @apply grid;
+  gap: 16px;
+  padding: 18px;
+  font-size: var(--ax-font-size-control);
+}
+.ax-desktop-window-controls-window-close-confirmation-body p {
+  margin: 0;
+}
+.ax-desktop-window-controls-window-close-error {
+  @apply absolute;
+  top: 100%;
+  right: 0;
+  width: max-content;
+  max-width: 300px;
+  padding: 8px 12px;
+  background: var(--ax-color-danger);
+  color: var(--ax-color-on-danger);
+  font-size: var(--ax-font-size-body);
+}
+.ax-desktop-window-controls-settings-item-terminal
+  .ax-desktop-window-controls-terminal-profile-settings
+  > form
+  > .ax-desktop-window-controls-modal-actions {
+  order: 30;
+}

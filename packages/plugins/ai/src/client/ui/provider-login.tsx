@@ -19,8 +19,8 @@ export function ProviderLogin({
   const { x } = useI18n();
   const answerId = useId();
   const alive = useRef(true);
-  const activeLogin = useRef<string>();
-  const answeredPrompt = useRef<string>();
+  const activeLogin = useRef<string>(undefined);
+  const answeredPrompt = useRef<string>(undefined);
   useEffect(() => {
     alive.current = true;
     return () => {

@@ -27,7 +27,7 @@ export function QuickCommandPopover() {
     catalogState.status === 'ready' ? catalogState.baseline.bookmarks : undefined;
   const { target: activeTerminalId, session: activeTab, ready: canUse } = useTerminalTarget();
   const root = useRef<HTMLDivElement>(null),
-    runController = useRef<AbortController>();
+    runController = useRef<AbortController>(undefined);
   const [open, setOpen] = useState(false),
     [search, setSearch] = useState(''),
     [runningId, setRunningId] = useState(''),

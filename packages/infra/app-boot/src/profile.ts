@@ -842,5 +842,5 @@ export function composeEntries(
       let index = 0;
       warn(message.replace(/%C/g, () => JSON.stringify(args[index++])));
     },
-  );
+  ).data;
 }

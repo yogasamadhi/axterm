@@ -5,14 +5,13 @@ import { Dialog, DialogContent, DialogTitle } from '@axterm/ui/controls';
 import type { Interaction } from '@axterm/plugin-api/connections';
 import type { ConnectionsModel } from '../index.ts';
 import type { InteractionResponses } from './response-owner.ts';
-import styles from './ui.module.css';
 const cx = (...names: (string | undefined)[]) =>
   names
     .filter(Boolean)
     .join(' ')
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-connections-${name}`)
     .join(' ');
 export function ConnectionInteractions({
   model,

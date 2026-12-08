@@ -1,0 +1,582 @@
+.ax-catalog-import-modal {
+}
+.ax-catalog-import-modal button {
+  @apply inline-flex;
+  @apply items-center;
+  @apply justify-center;
+  gap: 6px;
+  min-height: 30px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-surface-raised);
+  padding: 6px 10px;
+  font-size: var(--ax-font-size-control);
+  color: var(--ax-color-text);
+}
+:where(.ax-catalog-import-modal) button:hover {
+  background: var(--ax-color-surface-muted);
+}
+.ax-catalog-import-modal :is(button, input):focus-visible {
+  outline: 1px solid var(--ax-color-primary);
+  outline-offset: 1px;
+}
+.ax-catalog-import-modal input[type='checkbox'] {
+  accent-color: var(--ax-color-primary);
+}
+.ax-catalog-import-modal {
+  @apply box-border;
+}
+.ax-catalog-import-modal * {
+  @apply box-border;
+}
+.ax-catalog-import-modal label {
+  @apply flex;
+  @apply flex-col;
+  gap: 6px;
+}
+.ax-catalog-import-modal input {
+  @apply min-w-0;
+  @apply w-full;
+  padding: 8px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+  font: inherit;
+}
+.ax-catalog-import-modal button {
+  font: inherit;
+  @apply cursor-pointer;
+}
+button.ax-catalog-import-primary {
+  border-color: var(--ax-color-catalog-import-button-primary-border-color);
+  background: var(--ax-color-catalog-import-button-primary-background);
+  color: var(--ax-color-catalog-import-button-primary-color);
+}
+button.ax-catalog-import-primary:hover {
+  background: var(--ax-color-catalog-import-button-primary-hover-background);
+}
+button.ax-catalog-import-danger {
+  border-color: var(--ax-color-action-danger-border);
+  background: var(--ax-color-action-danger);
+  color: var(--ax-color-on-action-danger);
+}
+.ax-catalog-import-modal {
+  width: min(580px, calc(100vw - 40px));
+  max-height: calc(100vh - 60px);
+  @apply overflow-auto;
+  border: var(--ax-border-catalog-import-modal-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-catalog-import-modal-background);
+  box-shadow: var(--ax-shadow-catalog-import-modal-box-shadow);
+}
+.ax-catalog-import-modal > header {
+  height: 43px;
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  padding: 0 15px;
+  border-bottom: var(--ax-border-catalog-import-modal-header-border-bottom);
+}
+.ax-catalog-import-modal > header h2 {
+  margin: 0;
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-emphasis);
+}
+.ax-catalog-import-modal > header button {
+  border: 0;
+  background: transparent;
+  font-size: var(--ax-font-size-title-large);
+  color: var(--ax-color-catalog-import-modal-header-button-color);
+}
+.ax-catalog-import-modal > form {
+  padding: 16px;
+}
+.ax-catalog-import-form-grid label:has(textarea),
+.ax-catalog-import-form-grid .ax-catalog-import-full-field,
+.ax-catalog-import-form-grid .ax-catalog-import-modal-actions {
+  grid-column: 1 / -1;
+}
+.ax-catalog-import-modal.ax-catalog-import-ssh-config-import-modal {
+  width: min(1080px, calc(100vw - 40px));
+  @apply overflow-hidden;
+}
+
+.ax-catalog-import-ssh-config-import-modal > header {
+  min-height: 48px;
+  height: auto;
+}
+
+.ax-catalog-import-ssh-config-import-modal > header > div {
+  @apply grid;
+  gap: 2px;
+}
+
+.ax-catalog-import-ssh-config-import-modal > header small,
+.ax-catalog-import-ssh-import-section-title span,
+.ax-catalog-import-ssh-import-item small,
+.ax-catalog-import-ssh-import-include small,
+.ax-catalog-import-ssh-import-include span,
+.ax-catalog-import-ssh-import-footer > span {
+  color: var(--ax-color-text-disabled);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-import-ssh-import-body {
+  @apply grid;
+  gap: 12px;
+  max-height: calc(100vh - 110px);
+  padding: 14px;
+  @apply overflow-auto;
+}
+
+.ax-catalog-import-ssh-import-loading,
+.ax-catalog-import-ssh-import-error {
+  margin: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-import-ssh-import-loading {
+  @apply flex;
+  @apply items-center;
+  gap: 8px;
+  color: var(--ax-color-text-muted);
+}
+
+.ax-catalog-import-ssh-import-error,
+.ax-catalog-import-ssh-import-edit-error {
+  color: var(--ax-color-catalog-import-ssh-import-error-ssh-import-edit-error-color);
+  border-color: var(--ax-color-catalog-import-ssh-import-error-ssh-import-edit-error-border-color);
+  background: var(--ax-color-catalog-import-ssh-import-error-ssh-import-edit-error-background);
+}
+
+.ax-catalog-import-ssh-import-toolbar,
+.ax-catalog-import-ssh-import-footer,
+.ax-catalog-import-ssh-import-section-title,
+.ax-catalog-import-ssh-import-item-heading,
+.ax-catalog-import-ssh-import-include {
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  gap: 10px;
+}
+
+.ax-catalog-import-ssh-import-metrics {
+  @apply grid;
+  grid-template-columns: repeat(6, minmax(68px, 1fr));
+  gap: 6px;
+  flex: 1;
+}
+
+.ax-catalog-import-ssh-import-metric {
+  @apply grid;
+  gap: 3px;
+  padding: 8px 10px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-field);
+  background: var(--ax-color-catalog-import-ssh-import-metric-background);
+}
+
+.ax-catalog-import-ssh-import-metric span {
+  color: var(--ax-color-text-disabled);
+  font-size: var(--ax-font-size-tiny);
+}
+
+.ax-catalog-import-ssh-import-metric strong {
+  color: var(--ax-color-catalog-import-ssh-import-metric-strong-color);
+  font: var(--ax-font-catalog-import-ssh-import-metric-strong-font);
+}
+
+.ax-catalog-import-ssh-import-includes {
+  @apply grid;
+  gap: 5px;
+  padding: 10px;
+  border: var(--ax-border-catalog-import-ssh-import-includes-border);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-catalog-import-ssh-import-includes-background);
+}
+
+.ax-catalog-import-ssh-import-section-title {
+  padding: 0 2px 5px;
+}
+
+.ax-catalog-import-ssh-import-include {
+  min-height: 42px;
+  padding: 7px 8px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-field);
+  background: var(--ax-color-catalog-import-ssh-import-include-background);
+}
+
+.ax-catalog-import-ssh-import-include > div:first-child {
+  @apply grid;
+  @apply min-w-0;
+  flex: 1;
+  gap: 2px;
+}
+
+.ax-catalog-import-ssh-import-include p,
+.ax-catalog-import-ssh-import-item > p,
+.ax-catalog-import-ssh-import-global-notice,
+.ax-catalog-import-ssh-import-edit-error {
+  margin: 3px 0 0;
+  color: var(--ax-color-text-disabled);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-import-ssh-import-include-actions,
+.ax-catalog-import-ssh-import-item-actions,
+.ax-catalog-import-ssh-import-editor > div,
+.ax-catalog-import-ssh-import-footer > div {
+  @apply flex;
+  @apply items-center;
+  gap: 6px;
+}
+
+.ax-catalog-import-include-status {
+  min-width: 58px;
+  padding: 3px 6px;
+  border-radius: var(--ax-radius-compact);
+  @apply text-center;
+  background: var(--ax-color-catalog-import-include-status-background);
+}
+
+.ax-catalog-import-include-status.ax-catalog-import-authorization-required {
+  color: var(--ax-color-catalog-import-include-status-authorization-required-color);
+  background: var(--ax-color-catalog-import-include-status-authorization-required-background);
+}
+
+.ax-catalog-import-include-status.ax-catalog-import-authorized {
+  color: var(--ax-color-catalog-import-include-status-authorized-color);
+  background: var(--ax-color-catalog-import-include-status-authorized-background);
+}
+
+.ax-catalog-import-ssh-import-items {
+  @apply grid;
+  gap: 4px;
+}
+
+.ax-catalog-import-ssh-import-item {
+  @apply grid;
+  gap: 5px;
+  padding: 8px 9px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-field);
+  background: var(--ax-color-catalog-import-ssh-import-item-background);
+}
+
+.ax-catalog-import-ssh-import-item-heading
+  > div:nth-child(2):not(.ax-catalog-import-ssh-import-item-actions) {
+  @apply grid;
+  @apply min-w-0;
+  flex: 1;
+  gap: 3px;
+}
+
+.ax-catalog-import-ssh-import-item-heading strong,
+.ax-catalog-import-ssh-import-item-heading small {
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-import-ssh-import-item-actions label {
+  @apply flex;
+  @apply flex-row;
+  @apply items-center;
+  gap: 4px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-import-ssh-import-item-actions input {
+  width: auto;
+}
+
+.ax-catalog-import-ssh-import-editor {
+  @apply grid;
+  gap: 7px;
+  padding: 9px;
+  border-top: 1px solid var(--ax-color-border);
+}
+
+.ax-catalog-import-ssh-import-editor label {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-catalog-import-ssh-import-editor textarea {
+  min-height: 250px;
+  resize: vertical;
+  font: var(--ax-font-catalog-import-ssh-import-editor-textarea-font);
+}
+
+.ax-catalog-import-ssh-import-editor > div {
+  justify-content: flex-end;
+}
+
+.ax-catalog-import-ssh-import-footer {
+  @apply sticky;
+  bottom: -14px;
+  margin: 0 -14px -14px;
+  padding: 11px 14px;
+  border-top: 1px solid var(--ax-color-border);
+  background: var(--ax-color-catalog-import-ssh-import-footer-background);
+  backdrop-filter: blur(8px);
+}
+
+@media (max-width: 760px) {
+  .ax-catalog-import-ssh-import-toolbar,
+  .ax-catalog-import-ssh-import-footer,
+  .ax-catalog-import-ssh-import-include {
+    @apply items-stretch;
+    @apply flex-col;
+  }
+
+  .ax-catalog-import-ssh-import-metrics {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .ax-catalog-import-ssh-import-include-actions,
+  .ax-catalog-import-ssh-import-footer > div {
+    justify-content: flex-end;
+  }
+}
+
+/* SSH Config dialog geometry, kept local to this workflow. */
+.ax-catalog-import-import-backdrop {
+  place-items: unset;
+  align-items: flex-start;
+  justify-items: center;
+  @apply box-border;
+  padding: 24px;
+  background: var(--ax-color-catalog-import-import-backdrop-background);
+  backdrop-filter: none;
+}
+
+.ax-catalog-import-modal.ax-catalog-import-ssh-config-import-modal {
+  width: 80%;
+  max-width: calc(100vw - 48px);
+  max-height: calc(100vh - 48px);
+  margin-top: 50px;
+  @apply overflow-hidden;
+  border: 0;
+  border-radius: var(--ax-radius-card);
+  background: var(--ax-color-catalog-import-modal-ssh-config-import-modal-background);
+  box-shadow: var(--ax-shadow-catalog-import-modal-ssh-config-import-modal-box-shadow);
+}
+
+.ax-catalog-import-ssh-config-import-modal > header {
+  height: 57px;
+  min-height: 57px;
+  padding: 16px 24px;
+  border-bottom: var(--ax-border-catalog-import-ssh-config-import-modal-header-border-bottom);
+}
+
+.ax-catalog-import-ssh-config-import-modal > header h2 {
+  color: var(--ax-color-catalog-import-ssh-config-import-modal-header-h2-color);
+  font-size: var(--ax-font-size-title-small);
+  font-weight: var(--ax-font-weight-semibold);
+  line-height: var(--ax-line-height-control);
+}
+
+.ax-catalog-import-ssh-config-import-modal > header small {
+  @apply hidden;
+}
+
+.ax-catalog-import-ssh-config-import-modal > header button {
+  width: 32px;
+  height: 32px;
+  min-height: 32px;
+  padding: 0;
+  color: var(--ax-color-catalog-import-ssh-config-import-modal-header-button-color);
+  font-size: var(--ax-font-size-title-large);
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-body {
+  @apply block;
+  max-height: calc(100vh - 129px);
+  padding: 0 24px 24px;
+  @apply overflow-auto;
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-toolbar {
+  @apply flex;
+  height: 54px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 12px 0 9px;
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-reload {
+  width: 112px;
+  min-width: 112px;
+  height: 33px;
+  min-height: 33px;
+  @apply justify-center;
+  gap: 7px;
+  padding: 0 15px;
+  border: var(--ax-border-catalog-import-ssh-config-import-modal-ssh-import-reload-border);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-catalog-import-ssh-config-import-modal-ssh-import-reload-background);
+  color: var(--ax-color-settings-text);
+  font-size: var(--ax-font-size-heading);
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-summary {
+  @apply absolute;
+  width: 1px;
+  height: 1px;
+  @apply overflow-hidden;
+  clip-path: inset(50%);
+}
+
+.ax-catalog-import-ssh-config-import-modal
+  .ax-catalog-import-ssh-import-items.ax-catalog-import-ssh-config-list {
+  @apply block;
+  max-height: 60vh;
+  @apply overflow-auto;
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-item {
+  @apply block;
+  height: 249px;
+  padding: 5px;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-item-heading {
+  @apply flex;
+  height: 27px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 6px;
+  padding: 0 0 5px;
+  color: var(--ax-color-catalog-import-ssh-config-import-modal-ssh-import-item-heading-color);
+  font-size: var(--ax-font-size-heading);
+  line-height: var(--ax-line-height-code-fixed);
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-item-actions {
+  @apply flex;
+  height: 22px;
+  @apply items-center;
+  gap: 5px;
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-item-actions button {
+  @apply grid;
+  width: 14px;
+  height: 22px;
+  min-height: 22px;
+  @apply place-items-center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(
+    --ax-color-catalog-import-ssh-config-import-modal-ssh-import-item-actions-button-color
+  );
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-config-item-content {
+  @apply w-full;
+  height: 198px;
+  margin: 0;
+  @apply overflow-hidden;
+  color: var(--ax-color-catalog-import-ssh-config-import-modal-ssh-config-item-content-color);
+  background: transparent;
+  font: var(--ax-font-catalog-import-ssh-config-import-modal-ssh-config-item-content-font);
+  @apply whitespace-pre-wrap;
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-footer {
+  @apply static;
+  @apply flex;
+  height: 48px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin: 0;
+  padding: 5px 0 10px;
+  border: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-footer > div {
+  @apply flex;
+  gap: 5px;
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-footer button {
+  height: 33px;
+  min-height: 33px;
+  padding: 0 15px;
+  border: var(--ax-border-catalog-import-ssh-config-import-modal-ssh-import-footer-button-border);
+  border-radius: var(--ax-radius-small);
+  background: var(
+    --ax-color-catalog-import-ssh-config-import-modal-ssh-import-footer-button-background
+  );
+  color: var(--ax-color-settings-text);
+  font-size: var(--ax-font-size-heading);
+}
+
+.ax-catalog-import-ssh-config-import-modal
+  .ax-catalog-import-ssh-import-footer
+  button.ax-catalog-import-primary {
+  border-color: var(--ax-color-primary);
+  background: var(--ax-color-primary);
+  color: var(
+    --ax-color-catalog-import-ssh-config-import-modal-ssh-import-footer-button-prim-f2faccd
+  );
+}
+
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-footer > span {
+  @apply absolute;
+  width: 1px;
+  height: 1px;
+  @apply overflow-hidden;
+  clip-path: inset(50%);
+}
+
+.ax-catalog-import-import-backdrop {
+  z-index: var(--ax-layer-catalog-import-import-backdrop-z-index);
+}
+.ax-catalog-import-modal.ax-catalog-import-ssh-config-import-modal {
+  @apply fixed;
+  z-index: var(--ax-layer-catalog-import-modal-ssh-config-import-modal-z-index);
+  top: 74px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 0;
+}
+.ax-catalog-import-spin {
+  animation: ax-catalog-import-import-spin var(--ax-motion-spin) var(--ax-motion-easing-linear)
+    infinite;
+}
+@keyframes ax-catalog-import-import-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Keep the retained header and scrolling content inside the real viewport at 200% zoom. */
+.ax-catalog-import-modal.ax-catalog-import-ssh-config-import-modal {
+  @apply flex;
+  @apply flex-col;
+  max-height: calc(100dvh - 98px);
+}
+.ax-catalog-import-ssh-config-import-modal > header {
+  flex-shrink: 0;
+}
+.ax-catalog-import-ssh-config-import-modal .ax-catalog-import-ssh-import-body {
+  flex: 1 1 auto;
+  @apply min-h-0;
+  max-height: none;
+}

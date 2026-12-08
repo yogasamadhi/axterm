@@ -3,7 +3,7 @@ import type { Context } from '@deepseek-ai/cordis';
 import type { PropsLocale } from '@axterm/ui';
 import { TerminalKeyBarCommands } from './commands.ts';
 import { TerminalShortcutBar } from './panel.tsx';
-import { cssText } from './keybar.module.css';
+import { cssText } from './keybar.css';
 /** One touch viewport/input-control owner per window, independent of the number of live terminal views. */
 export function installTerminalKeyBar(
   ctx: Context,

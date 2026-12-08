@@ -40,13 +40,22 @@ it('rejects a stale Pi output, altered upstream input, undeclared external and D
   const directory = join(root, 'packages/pi-engine');
   const inputs = [
     'vendor/pi/packages/agent/src/agent-loop.ts',
+    'vendor/pi/packages/ai/src/api/bedrock-converse-stream.ts',
     'vendor/pi/packages/ai/src/providers/all.ts',
     'scripts/build-pi-engine.mjs',
     'packages/pi-engine/package.json',
   ];
+  const dependencies = {
+    '@aws-sdk/client-bedrock-runtime': '3.1127.0',
+    '@aws-sdk/credential-provider-node': '3.972.82',
+    '@smithy/node-http-handler': '4.12.1',
+    'http-proxy-agent': '9.1.0',
+    'https-proxy-agent': '9.1.0',
+    ws: '8.21.3',
+  };
   const manifest = JSON.stringify({
     name: '@axterm/engine-pi-core',
-    dependencies: { ws: '8.21.3' },
+    dependencies,
   });
   try {
     mkdirSync(join(directory, 'dist'), { recursive: true });
@@ -60,21 +69,21 @@ it('rejects a stale Pi output, altered upstream input, undeclared external and D
       owner: '@axterm/engine-pi-core',
       sourceRevision: piCommit,
       bundle: { file: 'index.js', sha256: hash('bundle') },
-      externals: ['ws'],
+      externals: Object.keys(dependencies),
       inputs: inputs.map((path) => ({ path, sha256: hash(readFileSync(join(root, path))) })),
       components: [],
     };
     const save = (value = proof) =>
       writeFileSync(join(directory, 'dist/pi-bundle.json'), JSON.stringify(value));
     save();
-    expect(readPiBundleProof(root, directory).externals).toEqual(['ws']);
+    expect(readPiBundleProof(root, directory).externals).toEqual(Object.keys(dependencies));
     writeFileSync(join(directory, 'dist/index.js'), 'changed');
     expect(() => readPiBundleProof(root, directory)).toThrow('output differs');
     writeFileSync(join(directory, 'dist/index.js'), 'bundle');
     writeFileSync(join(root, inputs[0]!), 'changed');
     expect(() => readPiBundleProof(root, directory)).toThrow('input changed');
     writeFileSync(join(root, inputs[0]!), 'fixture');
-    save({ ...proof, externals: ['ws', 'undeclared'] });
+    save({ ...proof, externals: [...proof.externals, 'undeclared'] });
     expect(() => readPiBundleProof(root, directory)).toThrow('Invalid Pi bundle');
     save({
       ...proof,

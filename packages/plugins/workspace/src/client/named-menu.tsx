@@ -4,7 +4,6 @@ import { Dialog, DialogContent, DialogTitle } from '@axterm/ui/controls';
 import type { NamedWorkspace } from '@axterm/plugin-api/configuration';
 import type { NamedWorkspaces } from './named-workspaces.ts';
 import dictionaries from './named-locales.json' with { type: 'json' };
-import styles from './workspace.module.css';
 export { dictionaries as namedDictionaries };
 export type NamedTranslate = (
   key: keyof typeof dictionaries.en,
@@ -16,7 +15,7 @@ declare module '@axterm/ui' {
   }
 }
 const cls = (...names: string[]) =>
-  names.map((name) => name + ' ' + (styles[name] ?? '')).join(' ');
+  names.map((name) => name + ' ' + `ax-workspace-${name}`).join(' ');
 export function NamedWorkspaceMenu({ owner, x }: { owner: NamedWorkspaces; x: NamedTranslate }) {
   const state = useSyncExternalStore(owner.subscribe, owner.getSnapshot),
     [name, setName] = useState(''),

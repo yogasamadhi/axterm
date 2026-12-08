@@ -29,14 +29,13 @@ import type { ConfigurationClientActions } from '@axterm/plugin-api/configuratio
 import type { TerminalFactsModel } from '../facts.ts';
 import type { TerminalThemeCommands } from './commands.ts';
 import type { TerminalThemeAssetPicker } from './assets.ts';
-import styles from './themes.module.css';
 const cx = (...names: string[]) =>
   names
     .flatMap((name) =>
       name
         .split(/\s+/)
         .filter(Boolean)
-        .map((name) => [name, styles[name] ?? ''].join(' ')),
+        .map((name) => [name, `ax-terminals-themes-${name}`].join(' ')),
     )
     .join(' ');
 type ThemeMessageKey = Parameters<TranslateNS<'terminals'>>[0];
@@ -136,8 +135,8 @@ export function TerminalThemeWorkspace({
   );
   const activeTerminalId = activeTerminal?.id;
   const viewLife = useRef(new AbortController());
-  const activeAiRunRef = useRef<AbortController>();
-  const previewRelease = useRef<() => void>();
+  const activeAiRunRef = useRef<AbortController>(undefined);
+  const previewRelease = useRef<() => void>(undefined);
   const lastCompleted = useRef(0);
   const [selectedId, setSelectedId] = useState('');
   const [draftState, setDraft] = useState<TerminalThemeInput>();

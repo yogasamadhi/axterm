@@ -4,7 +4,7 @@ import {
   inspectInlineStyle,
   mapCssVariables,
 } from '../../scripts/level3-style-policy.mjs';
-const file = 'packages/plugins/example/src/client/view.module.css';
+const file = 'packages/plugins/example/src/client/view.css';
 const definitions = new Set([
   '--ax-color-canvas',
   '--ax-color-text',
@@ -13,6 +13,7 @@ const definitions = new Set([
   '--ax-radius-control',
   '--ax-shadow-menu',
   '--ax-motion-fast',
+  '--ax-size-popup-available-height',
 ]);
 describe('DSH theme ownership boundary', () => {
   it('accepts semantic operational CSS and keeps layout geometry with its owner', () => {
@@ -58,22 +59,22 @@ describe('DSH theme ownership boundary', () => {
       ).length,
     ).toBeGreaterThan(0);
     expect(
-      inspectStyleSource(file.replace('.module', ''), '.view{}', definitions).length,
+      inspectStyleSource(file.replace('.css', '.module.css'), '.view{}', definitions).length,
     ).toBeGreaterThan(0);
     expect(inspectStyleSource(file, '.view{', definitions).length).toBeGreaterThan(0);
   });
-  it('admits the theme owner palette and provider-owned geometry from Radix', () => {
+  it('admits the theme owner palette and control-owned popup geometry', () => {
     expect(
       inspectStyleSource(
-        'packages/infra/ui-theme/src/client/tokens.module.css',
-        ':global(:root){--ax-color-text:#fff}',
+        'packages/infra/ui-theme/src/client/tokens.css',
+        ':root{--ax-color-text:#fff}',
         definitions,
       ),
     ).toEqual([]);
     expect(
       inspectStyleSource(
         file,
-        '.view{max-height:var(--radix-select-content-available-height);}',
+        '.view{max-height:var(--ax-size-popup-available-height);}',
         definitions,
       ),
     ).toEqual([]);
@@ -81,14 +82,14 @@ describe('DSH theme ownership boundary', () => {
   it('applies the same rules to static inline visual properties while allowing runtime domain data', () => {
     expect(
       inspectInlineStyle(
-        file.replace('.module.css', '.tsx'),
+        file.replace('.css', '.tsx'),
         'const element=<div style={{color:"#fff",fontSize:12}}/>;',
         definitions,
       ).length,
     ).toBeGreaterThan(0);
     expect(
       inspectInlineStyle(
-        file.replace('.module.css', '.tsx'),
+        file.replace('.css', '.tsx'),
         'const element=<div style={{color:"var(--ax-color-text)",backgroundColor:group.color,width:128}}/>;',
         definitions,
       ),
@@ -101,7 +102,7 @@ describe('DSH theme ownership boundary', () => {
     'const element=<div style={{color:chosen??"#fff"}}/>;',
   ])('rejects palette laundering through local objects, spreads and branches', (source) => {
     expect(
-      inspectInlineStyle(file.replace('.module.css', '.tsx'), source, definitions).length,
+      inspectInlineStyle(file.replace('.css', '.tsx'), source, definitions).length,
     ).toBeGreaterThan(0);
   });
   it('rejects geometry aliases used as a private palette or typography role', () => {
@@ -113,7 +114,7 @@ describe('DSH theme ownership boundary', () => {
       expect(inspectStyleSource(file, css, known).length).toBeGreaterThan(0);
     expect(
       inspectInlineStyle(
-        file.replace('.module.css', '.tsx'),
+        file.replace('.css', '.tsx'),
         'element.style.setProperty("--ax-color-text","#fff")',
         definitions,
       ).length,

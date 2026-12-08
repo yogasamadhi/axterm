@@ -16,7 +16,7 @@ import {
   Input,
   Label,
 } from '@axterm/ui/controls';
-import styles, { cssText } from './ui.module.css';
+import { cssText } from './ui.css';
 export function installPluginsUi(ctx: Context, model: PluginsModel): void {
   ctx.effect(() => ctx.locale.register('plugins', dictionaries));
   ctx.effect(() => {
@@ -90,7 +90,7 @@ export function installPluginsUi(ctx: Context, model: PluginsModel): void {
                 {t('title')}
               </Button>
             </DialogTrigger>
-            <DialogContent className={styles.dialog} data-plugins-manager="">
+            <DialogContent className={'ax-plugins-dialog'} data-plugins-manager="">
               <DialogTitle>{t('title')}</DialogTitle>
               <DialogDescription>{t('trust')}</DialogDescription>
               <Button
@@ -108,7 +108,7 @@ export function installPluginsUi(ctx: Context, model: PluginsModel): void {
                   event.preventDefault();
                   submit(event.currentTarget);
                 }}
-                className={styles.form}
+                className={'ax-plugins-form'}
               >
                 <Label htmlFor="plugin-spec">{t('spec')}</Label>
                 <Input
@@ -135,12 +135,12 @@ export function installPluginsUi(ctx: Context, model: PluginsModel): void {
                   {t('install')}
                 </Button>
               </form>
-              <ul className={styles.packages}>
+              <ul className={'ax-plugins-packages'}>
                 {inventory?.packages.map((pkg) => (
                   <li key={pkg.name}>
                     <strong>{pkg.name}</strong> <span>{pkg.version}</span>
                     {pkg.problem && <code>{pkg.problem}</code>}
-                    <div className={styles.actions}>
+                    <div className={'ax-plugins-actions'}>
                       <Button
                         variant="secondary"
                         disabled={busy}
@@ -179,7 +179,7 @@ export function installPluginsUi(ctx: Context, model: PluginsModel): void {
                   </li>
                 ))}
               </ul>
-              <ul className={styles.packages}>
+              <ul className={'ax-plugins-packages'}>
                 {inventory?.entries.map((row) => (
                   <li key={row.id}>
                     <code>{row.id}</code>
@@ -213,7 +213,7 @@ export function installPluginsUi(ctx: Context, model: PluginsModel): void {
                 ))}
               </ul>
               <h3>{t('builds')}</h3>
-              <ul className={styles.packages}>
+              <ul className={'ax-plugins-packages'}>
                 {inventory?.builds.map((item) => (
                   <li key={item.id}>
                     {item.name}@{item.version}
@@ -255,7 +255,7 @@ export function installPluginsUi(ctx: Context, model: PluginsModel): void {
               )}
               <h3>{t('versionRisk')}</h3>
               <form
-                className={styles.form}
+                className={'ax-plugins-form'}
                 onSubmit={(event) => {
                   event.preventDefault();
                   const data = new FormData(event.currentTarget);
@@ -322,7 +322,7 @@ export function installPluginsUi(ctx: Context, model: PluginsModel): void {
                 {t('retryClient')}
               </Button>
               <h3>{t('commands')}</h3>
-              <ul className={styles.packages}>
+              <ul className={'ax-plugins-packages'}>
                 {state.status === 'ready' &&
                   state.snapshot.commands.map((item) => (
                     <li key={item.id}>

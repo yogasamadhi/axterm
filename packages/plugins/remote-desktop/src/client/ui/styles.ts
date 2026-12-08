@@ -1,8 +1,8 @@
-import styles, { cssText } from './remote-desktop.module.css';
+import { cssText } from './remote-desktop.css';
 export { cssText };
 export const cx = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-remote-desktop-${name}`)
     .join(' ');

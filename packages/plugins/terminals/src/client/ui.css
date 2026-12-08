@@ -1,0 +1,459 @@
+.ax-terminals-tab-add {
+  width: 38px;
+  flex: 0 0 38px;
+  -webkit-app-region: no-drag;
+}
+.ax-terminals-session-list {
+  @apply flex;
+  @apply flex-col;
+  padding: 8px;
+  gap: 2px;
+}
+.ax-terminals-explorer-session-row,
+.ax-terminals-session-empty {
+  min-height: 32px;
+  padding: 0 8px;
+  @apply text-left;
+}
+.ax-terminals-explorer-session-row[aria-current='true'] {
+  background: var(--ax-color-terminals-ui-explorer-session-row-aria-current-true-background);
+  color: var(--ax-color-primary);
+}
+.ax-terminals-empty-pane-landing {
+  @apply absolute;
+  inset: 0;
+  @apply min-w-0;
+  @apply min-h-0;
+  @apply flex;
+  @apply flex-col;
+  @apply items-center;
+  justify-content: safe center;
+  gap: 18px;
+  @apply overflow-x-hidden;
+  @apply overflow-y-auto;
+  padding: 24px;
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+}
+
+.ax-terminals-empty-pane-landing[data-focused='true'] {
+  box-shadow: var(--ax-shadow-terminals-empty-111b576f9e);
+}
+
+.ax-terminals-empty-pane-intro {
+  @apply flex;
+  @apply flex-col;
+  @apply items-center;
+  gap: 9px;
+  @apply text-center;
+}
+
+.ax-terminals-empty-pane-glyph {
+  width: 46px;
+  height: 46px;
+  @apply grid;
+  @apply place-items-center;
+  border: 1px solid color-mix(in srgb, var(--ax-color-primary) 44%, var(--ax-color-border));
+  border-radius: var(--ax-radius-sheet);
+  background: var(--ax-color-terminals-empty-5e91fe15f9);
+  color: var(--ax-color-primary);
+  box-shadow: var(--ax-shadow-terminals-empty-261da2ef76);
+}
+
+.ax-terminals-empty-pane-intro h2 {
+  margin: 0;
+  color: var(--ax-color-text-strong);
+  font-size: var(--ax-font-size-heading);
+  font-weight: var(--ax-font-weight-semibold);
+  letter-spacing: var(--ax-letter-spacing-text);
+}
+
+.ax-terminals-empty-pane-actions {
+  z-index: var(--ax-layer-terminals-ui-terminal-canvas-z-index);
+  width: min(390px, 100%);
+  flex: 0 0 auto;
+  @apply grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+  gap: 8px;
+}
+
+.ax-terminals-empty-pane-actions button {
+  overflow-wrap: anywhere;
+  @apply w-full;
+  @apply min-w-0;
+  min-height: 38px;
+  @apply inline-flex;
+  @apply items-center;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 8px 11px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-control);
+  line-height: var(--ax-line-terminals-empty-ad78f61afe);
+  @apply text-left;
+}
+
+.ax-terminals-empty-pane-actions button:hover,
+.ax-terminals-empty-pane-actions button:focus-visible {
+  border-color: var(--ax-color-primary);
+  background: var(--ax-color-terminals-empty-25231d3cb8);
+  color: var(--ax-color-text-strong);
+}
+
+.ax-terminals-empty-pane-actions .ax-terminals-empty-pane-new-terminal {
+  border-color: var(--ax-color-primary);
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+  font-weight: var(--ax-font-weight-semibold);
+}
+
+.ax-terminals-empty-pane-actions .ax-terminals-empty-pane-new-terminal:hover,
+.ax-terminals-empty-pane-actions .ax-terminals-empty-pane-new-terminal:focus-visible {
+  background: var(--ax-color-terminals-empty-b08331a712);
+  color: var(--ax-color-on-primary);
+}
+
+.ax-terminals-empty-pane-landing > footer {
+  width: min(390px, 100%);
+  flex: 0 0 auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--ax-color-border);
+}
+
+.ax-terminals-empty-pane-session {
+  @apply grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  @apply items-center;
+  gap: 7px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-terminals-empty-pane-session select {
+  @apply min-w-0;
+  height: 34px;
+  padding: 0 26px 0 9px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-surface-sunken);
+  color: var(--ax-color-text);
+  @apply cursor-pointer;
+}
+
+@media (max-width: 1300px) {
+  .ax-terminals-empty-pane-landing[data-layout='c2x2'] {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .ax-terminals-empty-pane-landing[data-layout='c2x2'] .ax-terminals-empty-pane-glyph {
+    width: 38px;
+    height: 38px;
+  }
+
+  .ax-terminals-empty-pane-landing[data-layout='c2x2'] .ax-terminals-empty-pane-actions button {
+    min-height: 34px;
+    padding: 6px 9px;
+  }
+}
+
+.ax-terminals-empty-pane-landing,
+.ax-terminals-empty-pane-landing * {
+  @apply box-border;
+}
+.ax-terminals-primary {
+  background: var(--ax-color-primary) !important;
+  color: var(--ax-color-on-primary) !important;
+}
+.ax-terminals-terminal-view,
+.ax-terminals-terminal-canvas {
+  @apply absolute;
+  inset: 0;
+  @apply min-w-0;
+  @apply min-h-0;
+  @apply overflow-hidden;
+}
+.ax-terminals-terminal-canvas {
+  /* FitAddon measures this element's computed size as the xterm content area. */
+  @apply box-content;
+  z-index: var(--ax-layer-terminals-ui-terminal-canvas-z-index);
+  padding: 8px;
+}
+.ax-terminals-terminal-recovery {
+  z-index: var(--ax-layer-terminals-ui-terminal-recovery-z-index);
+  @apply absolute;
+  bottom: 8px;
+  left: 12px;
+  padding: 10px;
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+}
+.ax-terminals-terminal-recovery button {
+  color: var(--ax-color-primary);
+}
+
+.ax-terminals-terminal-paste-backdrop {
+  @apply fixed;
+  inset: 0;
+  z-index: var(--ax-layer-terminals-ui-terminal-paste-backdrop-z-index);
+  @apply grid;
+  @apply place-items-center;
+  background: var(--ax-color-terminals-ui-terminal-paste-backdrop-background);
+}
+.ax-terminals-terminal-paste-dialog {
+  width: min(720px, calc(100vw - 40px));
+  max-height: calc(100vh - 40px);
+  @apply overflow-auto;
+  padding: 20px;
+  border: var(--ax-border-terminals-ui-terminal-paste-dialog-border);
+  border-radius: var(--ax-radius-card);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+  box-shadow: var(--ax-shadow-terminals-ui-terminal-paste-dialog-box-shadow);
+}
+.ax-terminals-terminal-paste-dialog header,
+.ax-terminals-terminal-paste-dialog footer {
+  @apply flex;
+  @apply justify-between;
+  @apply items-center;
+  gap: 12px;
+}
+.ax-terminals-terminal-paste-dialog h2 {
+  font-size: var(--ax-font-size-title);
+  font-weight: var(--ax-font-weight-medium);
+}
+.ax-terminals-terminal-paste-dialog pre {
+  max-height: min(360px, 48vh);
+  @apply overflow-auto;
+  padding: 12px;
+  @apply whitespace-pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--ax-color-canvas-deep);
+  border: var(--ax-border-terminals-ui-terminal-paste-dialog-pre-border);
+}
+.ax-terminals-terminal-paste-dialog footer {
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+.ax-terminals-terminal-paste-dialog button {
+  padding: 8px 16px;
+  border: var(--ax-border-terminals-ui-terminal-paste-dialog-button-border);
+  border-radius: var(--ax-radius-compact);
+  font: inherit;
+  background: var(--ax-color-surface-raised);
+  color: inherit;
+  @apply cursor-pointer;
+}
+.ax-terminals-terminal-paste-dialog button:focus-visible,
+.ax-terminals-terminal-paste-dialog pre:focus-visible {
+  outline: 2px solid var(--ax-color-primary);
+}
+.ax-terminals-eyebrow {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-small);
+  letter-spacing: var(--ax-letter-spacing-section-fixed);
+}
+
+.ax-terminals-terminal-background {
+  @apply absolute;
+  z-index: var(--ax-layer-terminals-ui-terminal-background-z-index);
+  inset: -8px;
+  @apply grid;
+  @apply place-items-center;
+  @apply overflow-hidden;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  @apply pointer-events-none;
+}
+.ax-terminals-terminal-background-text span {
+  max-width: 90%;
+  overflow-wrap: anywhere;
+  @apply text-center;
+  @apply whitespace-pre-wrap;
+}
+
+/* Retained per-session tools; the existing xterm and Files owners keep their resources. */
+.ax-terminals-terminal-session-toolbar {
+  @apply box-border;
+  height: 32px;
+  @apply flex;
+  @apply items-center;
+  gap: 6px;
+  padding: 0 6px 0 10px;
+  border-bottom: 1px solid var(--ax-color-surface-sunken);
+  background: var(--ax-color-canvas-deep);
+  color: var(--ax-color-text-muted);
+  box-shadow: var(--ax-shadow-terminals-ui-terminal-session-toolbar-box-shadow);
+}
+.ax-terminals-session-mode-tabs {
+  align-self: stretch;
+  @apply flex;
+  @apply items-stretch;
+  gap: 18px;
+  margin-right: 8px;
+  border: 0;
+}
+.ax-terminals-session-mode-tabs button {
+  @apply relative;
+  width: auto;
+  @apply min-w-0;
+  height: 31px;
+  min-height: 31px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-control);
+  font-weight: var(--ax-font-weight-regular);
+}
+.ax-terminals-session-mode-tabs button[data-state='active']::after {
+  @apply absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: var(--ax-color-text);
+  content: '';
+}
+.ax-terminals-session-state {
+  width: 5px;
+  height: 5px;
+  flex: 0 0 5px;
+  border-radius: var(--ax-radius-circle);
+  background: var(--ax-color-success);
+}
+.ax-terminals-session-state.ax-terminals-disconnected {
+  background: var(--ax-color-danger);
+}
+.ax-terminals-terminal-session-toolbar select {
+  width: auto;
+  min-width: 80px;
+  max-width: 220px;
+  height: 24px;
+  min-height: 24px;
+  padding: 0 20px 0 4px;
+  @apply overflow-hidden;
+  border: 0;
+  border-radius: var(--ax-radius-tiny);
+  outline: 0;
+  background: transparent;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-body);
+  @apply text-ellipsis;
+  margin-left: auto;
+}
+.ax-terminals-session-pane-actions {
+  @apply flex;
+  @apply items-center;
+  gap: 2px;
+}
+.ax-terminals-session-pane-actions button {
+  @apply grid;
+  @apply place-items-center;
+  width: 24px;
+  min-width: 24px;
+  height: 24px;
+  min-height: 24px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ax-radius-tiny);
+  background: transparent;
+  color: var(--ax-color-text-muted);
+}
+.ax-terminals-terminal-content,
+.ax-terminals-terminal-files-content {
+  @apply absolute;
+  inset: 32px 0 0;
+  padding: 0;
+  @apply overflow-hidden;
+}
+.ax-terminals-terminal-content[hidden],
+.ax-terminals-terminal-files-content[hidden] {
+  @apply hidden;
+}
+.ax-terminals-terminal-files-error {
+  @apply absolute;
+  top: 34px;
+  left: 12px;
+  z-index: var(--ax-layer-terminals-ui-terminal-files-error-z-index);
+  padding: 6px;
+  background: var(--ax-color-canvas-deep);
+  color: var(--ax-color-danger);
+}
+
+.ax-terminals-status-encoding {
+  @apply inline-flex;
+  @apply items-center;
+  gap: 4px;
+  color: var(--ax-color-text-muted);
+}
+.ax-terminals-status-encoding select {
+  width: 84px;
+  height: 22px;
+  @apply min-h-0;
+  padding: 0 18px 0 5px;
+  border: 0;
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+  font: inherit;
+}
+
+.ax-terminals-terminal-files-content {
+  @apply flex;
+  @apply flex-col;
+}
+
+/* Original empty page composition; domain controls are supplied through child Slots. */
+.ax-terminals-no-session-view {
+  @apply absolute;
+  inset: 0;
+  @apply min-w-0;
+  @apply min-h-0;
+  @apply flex;
+  @apply flex-col;
+  @apply items-center;
+  @apply overflow-auto;
+  padding: 50px 24px 28px;
+  background: var(--ax-color-canvas);
+  @apply text-center;
+}
+.ax-terminals-no-session-actions {
+  order: 1;
+  flex: 0 0 auto;
+  @apply flex;
+  @apply flex-wrap;
+  @apply items-center;
+  @apply justify-center;
+  gap: 8px;
+}
+.ax-terminals-no-session-actions button {
+  @apply inline-flex;
+  @apply items-center;
+  @apply justify-center;
+  gap: 6px;
+  height: 32px;
+  min-height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-control);
+}
+.ax-terminals-no-session-actions button:hover {
+  border-color: var(--ax-color-primary);
+  color: var(--ax-color-text);
+}
+
+.ax-terminals-terminal-canvas {
+  background: inherit;
+}
+.ax-terminals-empty-pane-landing {
+  inset: max(var(--ax-size-tab-height), var(--ax-native-controls-height, 0px)) 0 0;
+}

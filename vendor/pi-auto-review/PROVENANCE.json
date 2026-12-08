@@ -1,31 +1,36 @@
 {
   "repository": "https://github.com/erichll/pi-packages",
-  "revision": "6eb4d9668f6d23fb6793029d5d145b8ae0fcd0ad",
+  "revision": "75d8abc6c6f6675be29edf2006f2879041ae5427",
   "package": "@erichll/pi-auto-review",
-  "version": "0.26.0",
+  "version": "0.28.4",
   "license": "MIT",
   "scope": [
-    "src/policy.ts",
     "src/path-surfaces.ts",
+    "src/permission-facts.ts",
+    "src/policy.ts",
     "src/review/shell-text.ts",
     "LICENSE"
   ],
   "files": [
     {
       "path": "LICENSE",
-      "sha256": "75054b6a08e1008c86b6045ab99add2c8fa571987880951a9929f11ee56a7d64"
+      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
     },
     {
       "path": "src/path-surfaces.ts",
-      "sha256": "e80c43c5a0d0ae6bcf1a3d358f7c388e6e7b6f18fbed81d408c2cf58a54225fb"
+      "sha256": "4e7db7aef1b0e8bfad9531891cd156908ac7f2740070289b7048130dab439aa9"
+    },
+    {
+      "path": "src/permission-facts.ts",
+      "sha256": "eb7dbadef5c7eea93ed12b662ec15dfce9f35372008c4891471f43b4601c9cf4"
     },
     {
       "path": "src/policy.ts",
-      "sha256": "6ed03ed1cdad5073f92b45efabfa9a1520af552ae479b2708dbbcc18cddfd180"
+      "sha256": "e25a4cf07c9fe017f4bff8abb049877debae6d2428de6e2565be9b75c68b695d"
     },
     {
       "path": "src/review/shell-text.ts",
-      "sha256": "b4145845c1f9f389132692ba18f6a57bda1669e465536851a7ae7dbd1ccb2cc3"
+      "sha256": "1c0810af025124d260207465cab832bdd0ddf8c8f9125c27cb82535eef92fea7"
     }
   ]
 }

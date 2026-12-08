@@ -53,7 +53,7 @@
     "@axterm/infra-gateway": "workspace:*",
     "@axterm/infra-scope": "workspace:*",
     "@axterm/ui": "workspace:*",
-    "react": "18.3.1",
+    "react": "19.3.1",
     "@axterm/infra-storage-domain": "workspace:*",
     "@axterm/data-schema": "workspace:*",
     "lucide-react": "1.44.0",
@@ -72,6 +72,6 @@
     }
   },
   "devDependencies": {
-    "@types/react": "18.3.31"
+    "@types/react": "19.3.3"
   }
 }

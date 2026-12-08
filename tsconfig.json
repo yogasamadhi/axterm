@@ -182,7 +182,7 @@
     "apps/desktop-host/tests/**/*.test.ts"
   ],
   "files": [
-    "packages/plugins/terminals/src/client/style-modules.d.ts",
+    "packages/plugins/terminals/src/client/styles.d.ts",
     "packages/plugins/terminals/src/client/rendering/ligatures.d.ts",
     "packages/plugins/remote-desktop/src/client/ui/novnc.d.ts"
   ]

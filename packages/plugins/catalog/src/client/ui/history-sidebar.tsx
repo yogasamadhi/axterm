@@ -9,7 +9,6 @@ import type { HistoryActions } from './history-actions.ts';
 import { historyReconnectRequirement } from './history-actions.ts';
 import { connectionHistoryTarget } from './history-model.ts';
 import { useI18n } from './i18n.tsx';
-import styles from './history.module.css';
 export function ConnectionHistorySidebar({
   model,
   settings,
@@ -46,7 +45,7 @@ export function ConnectionHistorySidebar({
       : undefined;
   return (
     <>
-      <div className={styles['history-container']}>
+      <div className={'ax-catalog-history-history-container'}>
         <HistoryPanel
           page={ready ? selected.page : undefined}
           selectedSort={selected.sort}
@@ -112,7 +111,7 @@ export function ConnectionHistorySidebar({
         }}
       >
         <DialogContent
-          className={styles['history-secret']}
+          className={'ax-catalog-history-history-secret'}
           aria-describedby={undefined}
           onEscapeKeyDown={(event) => {
             if (operation.busy) event.preventDefault();

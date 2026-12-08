@@ -26,10 +26,10 @@ import type { Context } from '@deepseek-ai/cordis';
 import type { WorkspaceRootShare, DesktopStartupUi } from '@axterm/ui/workspace';
 import type {} from '@axterm/ui';
 import { WorkspaceStore } from './store.ts';
-import styles, { cssText } from './workspace.module.css';
-import { cssText as startupCssText } from './startup.module.css';
+import { cssText } from './workspace.css';
+import { cssText as startupCssText } from './startup.css';
 const classes = (...values: string[]) =>
-  values.map((value) => `${value} ${styles[value] ?? ''}`).join(' ');
+  values.map((value) => `${value} ax-workspace-${value}`).join(' ');
 export const inject = ['slots', 'locale', 'shortcuts'];
 /** Product chrome owns only composition and UI arrangement. Domain panels own their actions. */
 export function apply(ctx: Context): void {

@@ -1,0 +1,79 @@
+.ax-terminals-reconnect-terminal-reconnect-overlay {
+  @apply absolute;
+  right: 12px;
+  bottom: 6px;
+  z-index: var(--ax-layer-terminals-reconnect-terminal-reconnect-overlay-z-index);
+  @apply flex;
+  @apply items-center;
+  color: var(--ax-color-terminals-reconnect-terminal-reconnect-overlay-color);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-terminals-reconnect-terminal-reconnect-message {
+  @apply pointer-events-none;
+}
+
+.ax-terminals-reconnect-terminal-reconnect-actions {
+  @apply absolute;
+  right: 0;
+  bottom: calc(100% + 4px);
+  @apply flex;
+  gap: 4px;
+  padding: 4px;
+  border: var(--ax-border-terminals-reconnect-terminal-reconnect-actions-border);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-terminals-reconnect-terminal-reconnect-actions-background);
+  box-shadow: var(--ax-shadow-terminals-reconnect-terminal-reconnect-actions-box-shadow);
+  opacity: 0;
+  @apply pointer-events-none;
+}
+
+.ax-terminals-reconnect-terminal-reconnect-overlay:hover
+  .ax-terminals-reconnect-terminal-reconnect-actions,
+.ax-terminals-reconnect-terminal-reconnect-overlay:focus-within
+  .ax-terminals-reconnect-terminal-reconnect-actions,
+.ax-terminals-reconnect-terminal-reconnect-overlay.ax-terminals-reconnect-error
+  .ax-terminals-reconnect-terminal-reconnect-actions {
+  opacity: 1;
+  @apply pointer-events-auto;
+}
+
+.ax-terminals-reconnect-terminal-reconnect-overlay.ax-terminals-reconnect-error {
+  color: var(--ax-color-terminals-reconnect-terminal-reconnect-overlay-error-color);
+}
+
+.ax-terminals-reconnect-terminal-reconnect-overlay button {
+  @apply inline-flex;
+  @apply items-center;
+  gap: 4px;
+  min-height: 22px;
+  padding: 2px 7px;
+  color: var(--ax-color-terminals-reconnect-terminal-reconnect-overlay-button-color);
+  font: inherit;
+  border: var(--ax-border-terminals-reconnect-terminal-reconnect-overlay-button-border);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-terminals-reconnect-terminal-reconnect-overlay-button-background);
+}
+
+.ax-terminals-reconnect-terminal-reconnect-overlay button:hover:not(:disabled) {
+  color: var(
+    --ax-color-terminals-reconnect-terminal-reconnect-overlay-button-hover-not-disa-f57b9f9
+  );
+  border-color: var(
+    --ax-color-terminals-reconnect-terminal-reconnect-overlay-button-hover-not-disa-85adf3a
+  );
+}
+
+.ax-terminals-reconnect-terminal-reconnect-overlay button:disabled {
+  opacity: var(--ax-opacity-terminals-reconnect-terminal-reconnect-overlay-button-disabled-opacity);
+}
+
+.ax-terminals-reconnect-spin {
+  animation: ax-terminals-reconnect-session-spin var(--ax-motion-spin)
+    var(--ax-motion-easing-linear) infinite;
+}
+@keyframes ax-terminals-reconnect-session-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

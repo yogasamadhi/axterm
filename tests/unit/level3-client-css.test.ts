@@ -7,9 +7,10 @@ import { retainBootstrapCss } from '../../scripts/retain-bootstrap-css.mjs';
 it('keeps document bootstrap styles without turning plugin styles into global side effects', () => {
   const plugin = retainBootstrapCss(resolve('.'));
   for (const path of [
-    'apps/web/src/auth.module.css',
-    'apps/web/src/base.module.css',
-    'packages/infra/ui-theme/lib/bootstrap.module.css',
+    'apps/web/src/auth.css',
+    'apps/web/src/base.css',
+    'apps/web/src/boot-page.css',
+    'packages/infra/ui-theme/lib/bootstrap.css',
   ]) {
     expect(plugin.transform('export default {}', resolve(path))?.moduleSideEffects).toBe(
       'no-treeshake',
@@ -18,7 +19,7 @@ it('keeps document bootstrap styles without turning plugin styles into global si
   expect(
     plugin.transform(
       'export default {}',
-      resolve('packages/plugins/catalog/src/client/ui/tree/bookmark-tree.module.css'),
+      resolve('packages/plugins/catalog/src/client/ui/tree/bookmark-tree.css'),
     ),
   ).toBeNull();
   expect(
@@ -30,26 +31,25 @@ afterEach(async () => {
   for (const directory of directories.splice(0))
     await rm(directory, { recursive: true, force: true });
 });
-it('compiles owned CSS Modules to stable class maps and explicit text without executing DOM injection', async () => {
+it('compiles Tailwind syntax to explicitly registered text without executing DOM injection', async () => {
   const directory = await mkdtemp(join(tmpdir(), 'axterm-owned-css-'));
   directories.push(directory);
   await mkdir(join(directory, 'src/client'), { recursive: true });
   await writeFile(
-    join(directory, 'src/client/frame.module.css'),
-    '.frame { color: var(--ax-color-text); } .frame[data-state="ready"] { display: grid; }',
+    join(directory, 'src/client/frame.css'),
+    '.ax-fixture-frame { color: var(--ax-color-text); } .ax-fixture-frame[data-state="ready"] { @apply grid; }',
   );
   const plugin = ownedClientCss(directory);
-  const id = await plugin.resolveId(
-    './frame.module.css',
-    join(directory, 'lib/types/client/index.js'),
-  );
-  expect(id).toContain('src/client/frame.module.css');
+  const id = await plugin.resolveId('./frame.css', join(directory, 'lib/types/client/index.js'));
+  expect(id).toContain('src/client/frame.css');
   const source = await plugin.load(id!);
   const module = await import(
     'data:text/javascript;base64,' + Buffer.from(source!).toString('base64')
   );
-  expect(module.default.frame).toMatch(/^ax_[a-f0-9]{10}_frame$/);
-  expect(module.cssText).toContain('.' + module.default.frame + '[data-state="ready"]');
+  expect(module.cssText).toContain('.ax-fixture-frame[data-state="ready"]');
+  expect(module.cssText).toContain('display: grid');
+  expect(module.cssText).not.toContain('@apply');
+  expect(module.default).toBeUndefined();
   expect(source).not.toMatch(/document|appendChild|createElement/u);
   expect(await plugin.load(id!)).toBe(source);
 });
@@ -69,11 +69,8 @@ it('refuses CSS escaping its owner or introducing unreviewed imports and asset U
     '@import "https://example.invalid/styles.css";',
     '.icon { background: url(https://example.invalid/pixel); }',
   ]) {
-    await writeFile(join(directory, 'src/client/unsafe.module.css'), source);
-    const id = await plugin.resolveId(
-      './unsafe.module.css',
-      join(directory, 'src/client/index.ts'),
-    );
+    await writeFile(join(directory, 'src/client/unsafe.css'), source);
+    const id = await plugin.resolveId('./unsafe.css', join(directory, 'src/client/index.ts'));
     await expect(plugin.load(id!)).rejects.toThrow('explicit package asset');
   }
 });
@@ -108,5 +105,5 @@ it('bundles an explicitly declared vendor stylesheet as text while retaining its
     'data:text/javascript;base64,' + Buffer.from(source!).toString('base64')
   );
   expect(module.cssText).toContain('.vendor-terminal');
-  expect(module.default).toEqual({});
+  expect(module.default).toBeUndefined();
 });

@@ -5,7 +5,7 @@ import type { TerminalFactsModel } from '../facts.ts';
 import { TerminalHistoryCommands } from './commands.ts';
 import { CommandHistoryPopover } from './popover.tsx';
 import { CommandHistorySettingsPanel } from './settings.tsx';
-import { cssText } from './history.module.css';
+import { cssText } from './history.css';
 export function installTerminalHistoryUi(ctx: Context, model: TerminalFactsModel): void {
   ctx.inject(['configurationActions', 'terminalDraftUi'], (owner) => {
     if (!owner.configurationActions.setCommandHistoryEnabled)

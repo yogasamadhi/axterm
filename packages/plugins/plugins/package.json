@@ -40,7 +40,7 @@
     "zod": "4.4.3",
     "@axterm/infra-gateway": "workspace:*",
     "@axterm/ui": "workspace:*",
-    "react": "18.3.1",
+    "react": "19.3.1",
     "@axterm/infra-client-modules": "workspace:*"
   },
   "peerDependencies": {
@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "vitest": "5.0.0",
-    "@types/react": "18.3.31"
+    "@types/react": "19.3.3"
   },
   "axterm": {
     "client": {

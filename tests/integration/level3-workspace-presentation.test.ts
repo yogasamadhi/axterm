@@ -3,7 +3,7 @@ import { openLevel3Settings } from '../support/level3-workspace-actions.ts';
 import { hostSchema, createHostSchema } from '@axterm/plugin-api/catalog';
 import { randomUUID } from 'node:crypto';
 import { spawn, type ChildProcess } from 'node:child_process';
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -64,6 +64,8 @@ it('uses the real product Slots, four language facts and theme media without a f
         ...process.env,
         HOME: home,
         AXTERM_HOME: home,
+        // The fixture sends POSIX commands to a fresh PTY and owns its shell selection.
+        ...(process.platform === 'win32' ? {} : { SHELL: '/bin/bash' }),
         HTTP_PROXY: '',
         HTTPS_PROXY: '',
         ALL_PROXY: '',
@@ -366,8 +368,10 @@ it('uses the real product Slots, four language facts and theme media without a f
   } catch (error) {
     const failedPage = shell?.windows()[0];
     if (failedPage) {
+      const evidence = 'out/level3-migration/final-2026-11-09';
+      await mkdir(evidence, { recursive: true });
       await writeFile(
-        'out/level3-migration/final-2026-11-09/presentation-failure.json',
+        join(evidence, 'presentation-failure.json'),
         JSON.stringify(
           {
             console: (await failedPage.consoleMessages())
@@ -384,7 +388,7 @@ it('uses the real product Slots, four language facts and theme media without a f
         ),
       );
       await failedPage.screenshot({
-        path: 'out/level3-migration/final-2026-11-09/presentation-failure.png',
+        path: join(evidence, 'presentation-failure.png'),
       });
     }
     throw error;

@@ -494,4 +494,3 @@ export function structuralScanText(text: string): string {
   }
   return parts.join("\n");
 }
-

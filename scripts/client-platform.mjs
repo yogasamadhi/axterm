@@ -39,6 +39,39 @@ export const CLIENT_PLATFORM_MODULES = [
   '@axterm/ui/preference',
 ];
 
+/** Require one runtime and type version across every workspace participating in Client assembly. */
+export function clientVersionErrors(web, manifests) {
+  const pins = {
+    react: web.dependencies?.react,
+    'react-dom': web.dependencies?.['react-dom'],
+    '@types/react': web.devDependencies?.['@types/react'],
+    '@types/react-dom': web.devDependencies?.['@types/react-dom'],
+  };
+  if (
+    Object.values(pins).some((version) => !/^19\.\d+\.\d+$/u.test(version ?? '')) ||
+    pins.react !== pins['react-dom']
+  )
+    return [
+      'The Web Client requires matching, exactly pinned React 19 and React DOM runtimes and React 19 types',
+    ];
+  const errors = [];
+  for (const manifest of manifests)
+    for (const field of [
+      'dependencies',
+      'devDependencies',
+      'peerDependencies',
+      'optionalDependencies',
+    ])
+      for (const [name, expected] of Object.entries(pins)) {
+        const actual = manifest[field]?.[name];
+        if (actual !== undefined && actual !== expected)
+          errors.push(
+            `${manifest.name} ${field}.${name} must match the Web Client version ${expected}`,
+          );
+      }
+  return errors;
+}
+
 /** Validate the explicit seed table, including formatter-safe identifier keys. */
 export async function validatePlatformSeed(source) {
   const { default: ts } = await import('typescript');

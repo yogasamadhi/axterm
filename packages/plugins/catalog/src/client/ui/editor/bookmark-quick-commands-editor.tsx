@@ -1,9 +1,8 @@
-import styles from './editor.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-editor-${name}`)
     .join(' ');
 import { ArrowDown, ArrowUp, Plus, Trash2 } from 'lucide-react';
 import type { Bookmark } from '@axterm/plugin-api/catalog';

@@ -14,7 +14,7 @@ export const frameworkNames = Object.freeze([
   'hmr',
   'logger-console',
 ]);
-export const dshCommit = '39163dd30f703a79079e2d2446545cff3c453738';
+export const dshCommit = 'da0d9842537f4ce472691d53ad9467eaa5a0b0a8';
 const root = resolve(import.meta.dirname, '..');
 const hash = (value) => createHash('sha256').update(value).digest('hex');
 

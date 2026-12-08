@@ -1,0 +1,188 @@
+.ax-terminals-transfer-terminal-transfer-indicator {
+  @apply absolute;
+  z-index: var(--ax-layer-terminals-transfer-terminal-transfer-indicator-z-index);
+  left: 13px;
+  bottom: 34px;
+  @apply grid;
+  grid-template-columns: minmax(160px, 280px) auto;
+  @apply items-center;
+  gap: 7px 12px;
+  min-width: 260px;
+  max-width: min(380px, calc(100% - 26px));
+  padding: 9px 10px;
+  border: 1px solid color-mix(in srgb, var(--ax-color-primary) 44%, var(--ax-color-surface-muted));
+  border-radius: var(--ax-radius-compact);
+  background: color-mix(in srgb, var(--ax-color-canvas) 92%, transparent);
+  box-shadow: var(--ax-shadow-menu);
+  backdrop-filter: blur(12px);
+}
+
+.ax-terminals-transfer-terminal-transfer-indicator > div {
+  @apply flex;
+  @apply min-w-0;
+  @apply flex-col;
+  gap: 2px;
+}
+
+.ax-terminals-transfer-terminal-transfer-indicator strong {
+  color: var(--ax-color-primary);
+  font-size: var(--ax-font-size-caption);
+  letter-spacing: var(--ax-letter-spacing-eyebrow);
+}
+
+.ax-terminals-transfer-terminal-transfer-indicator span {
+  @apply overflow-hidden;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-small);
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-terminals-transfer-terminal-transfer-indicator progress {
+  grid-column: 1 / -1;
+  @apply w-full;
+  height: 4px;
+  accent-color: var(--ax-color-primary);
+}
+
+.ax-terminals-transfer-terminal-transfer-indicator button {
+  border: 0;
+  background: transparent;
+  color: var(--ax-color-text-muted);
+  @apply cursor-pointer;
+  font-size: var(--ax-font-size-small);
+}
+
+.ax-terminals-transfer-terminal-transfer-indicator.ax-terminals-transfer-completed {
+  border-color: color-mix(in srgb, var(--ax-color-success) 55%, var(--ax-color-surface-muted));
+}
+
+.ax-terminals-transfer-terminal-transfer-indicator.ax-terminals-transfer-failed,
+.ax-terminals-transfer-terminal-transfer-indicator.ax-terminals-transfer-canceled {
+  border-color: color-mix(in srgb, var(--ax-color-danger) 55%, var(--ax-color-surface-muted));
+}
+
+.ax-terminals-transfer-terminal-transfer-recovery-backdrop {
+  @apply fixed;
+  inset: 0;
+  z-index: var(--ax-layer-terminals-transfer-terminal-transfer-recovery-backdrop-z-index);
+  @apply grid;
+  @apply place-items-center;
+  padding: 24px;
+  background: color-mix(in srgb, var(--ax-color-canvas) 72%, transparent);
+}
+
+.ax-terminals-transfer-terminal-transfer-recovery-dialog {
+  width: min(560px, 100%);
+  max-height: min(80vh, 720px);
+  @apply overflow-auto;
+  padding: 20px;
+  border: 1px solid var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-sheet);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+  box-shadow: var(--ax-shadow-menu);
+}
+
+.ax-terminals-transfer-terminal-transfer-recovery-dialog h2 {
+  margin: 0 0 10px;
+  font-size: var(--ax-font-size-dialog-title);
+}
+.ax-terminals-transfer-terminal-transfer-recovery-dialog p {
+  line-height: var(--ax-line-height-reading);
+}
+.ax-terminals-transfer-terminal-transfer-recovery-dialog ul {
+  padding: 0;
+  list-style: none;
+}
+.ax-terminals-transfer-terminal-transfer-recovery-dialog li {
+  @apply flex;
+  @apply justify-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-block-start: 1px solid var(--ax-color-surface-muted);
+}
+.ax-terminals-transfer-terminal-transfer-recovery-dialog li > div {
+  @apply grid;
+  gap: 5px;
+  @apply min-w-0;
+}
+.ax-terminals-transfer-terminal-transfer-recovery-dialog li span {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+}
+.ax-terminals-transfer-terminal-transfer-recovery-dialog button {
+  align-self: start;
+  padding: 6px 10px;
+  border: 1px solid var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+  @apply cursor-pointer;
+}
+.ax-terminals-transfer-terminal-transfer-recovery-dialog button:focus-visible {
+  outline: 2px solid var(--ax-color-primary);
+}
+
+.ax-terminals-transfer-terminal-context-menu {
+  @apply box-border;
+  max-width: calc(100vw - 12px);
+  max-height: calc(100vh - 12px);
+  @apply overflow-auto;
+  @apply fixed;
+  z-index: var(--ax-layer-terminals-transfer-terminal-context-menu-z-index);
+  width: 205px;
+  padding: 4px 0;
+  border: 1px solid var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-terminals-transfer-terminal-context-menu-background);
+  box-shadow: var(--ax-shadow-menu);
+}
+.ax-terminals-transfer-terminal-context-menu button {
+  @apply w-full;
+  height: 32px;
+  min-height: 32px;
+  @apply grid;
+  grid-template-columns: 16px minmax(0, 1fr) auto;
+  @apply items-center;
+  gap: 8px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-body);
+  @apply text-left;
+}
+.ax-terminals-transfer-terminal-context-menu button:hover,
+.ax-terminals-transfer-terminal-context-menu button:focus-visible {
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+.ax-terminals-transfer-terminal-context-menu button:disabled {
+  background: transparent;
+  color: var(--ax-color-text-disabled);
+}
+.ax-terminals-transfer-terminal-context-menu kbd {
+  color: currentColor;
+  font-family: inherit;
+  font-size: var(--ax-font-size-caption);
+  opacity: var(--ax-opacity-terminals-transfer-terminal-context-menu-kbd-opacity);
+}
+.ax-terminals-transfer-terminal-transfer-recovery-dialog[role='dialog'] {
+  @apply fixed;
+  z-index: var(--ax-layer-terminals-transfer-terminal-transfer-recovery-dialog-role-dialog-z-index);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.ax-terminals-transfer-transfer-ui-error {
+  @apply fixed;
+  z-index: var(--ax-layer-terminals-transfer-transfer-ui-error-z-index);
+  right: 16px;
+  bottom: 48px;
+  padding: 10px;
+  border: 1px solid var(--ax-color-surface-muted);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+}

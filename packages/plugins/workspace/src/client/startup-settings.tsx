@@ -3,7 +3,6 @@ import type { Context } from '@deepseek-ai/cordis';
 import type { PropsLocale } from '@axterm/ui';
 import type { NamedWorkspaces } from './named-workspaces.ts';
 import dictionaries from './startup-locales.json' with { type: 'json' };
-import styles from './startup.module.css';
 export { dictionaries as startupDictionaries };
 declare module '@axterm/ui' {
   interface LocaleNamespaceMap {
@@ -11,7 +10,7 @@ declare module '@axterm/ui' {
   }
 }
 const cls = (...names: string[]) =>
-  names.map((name) => name + ' ' + (styles[name] ?? '')).join(' ');
+  names.map((name) => name + ' ' + `ax-workspace-startup-${name}`).join(' ');
 export function installStartupSettings(ctx: Context, commands: NamedWorkspaces) {
   ctx.inject(['catalogActions'], (owner) =>
     owner.slots.inject('settings.common', function* () {

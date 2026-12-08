@@ -12,6 +12,34 @@ afterEach(async () => {
   container = undefined;
   vi.unstubAllGlobals();
 });
+
+it('keeps both React 19 refs and their cleanup when a control renders its child', async () => {
+  vi.stubGlobal('IS_REACT_ACT_ENVIRONMENT', true);
+  container = document.createElement('div');
+  document.body.append(container);
+  const view = createRoot(container);
+  root = view;
+  const childCleanup = vi.fn();
+  const controlCleanup = vi.fn();
+  const child = vi.fn(() => childCleanup);
+  const control = vi.fn(() => controlCleanup);
+  await act(async () =>
+    view.render(
+      <Button asChild ref={control}>
+        <a href="#destination" ref={child}>
+          Open
+        </a>
+      </Button>,
+    ),
+  );
+  const link = container.querySelector('a');
+  expect(link?.getAttribute('href')).toBe('#destination');
+  expect(child).toHaveBeenCalledWith(link);
+  expect(control).toHaveBeenCalledWith(link);
+  await act(async () => view.render(null));
+  expect(childCleanup).toHaveBeenCalledTimes(1);
+  expect(controlCleanup).toHaveBeenCalledTimes(1);
+});
 for (const builtin of [false, true])
   it(`preserves feature-owned Dialog markup and focus/close composition with asChild and ${builtin ? 'a built-in' : 'an owned'} close action`, async () => {
     vi.stubGlobal('IS_REACT_ACT_ENVIRONMENT', true);
@@ -73,6 +101,10 @@ for (const mode of ['restore', 'prevented', 'detached', 'caller-focus'] as const
           <Dialog open={open} onOpenChange={setOpen}>
             <DialogContent
               aria-describedby={undefined}
+              onOpenAutoFocus={(event) => {
+                event.preventDefault();
+                (event.target as HTMLElement).querySelector('input')!.focus();
+              }}
               onCloseAutoFocus={(event) => {
                 if (mode === 'prevented') event.preventDefault();
                 if (mode === 'prevented' || mode === 'caller-focus')
@@ -80,7 +112,7 @@ for (const mode of ['restore', 'prevented', 'detached', 'caller-focus'] as const
               }}
             >
               <DialogTitle>Action dialog</DialogTitle>
-              <input aria-label="Name" autoFocus />
+              <input aria-label="Name" />
               {mode === 'detached' && (
                 <button data-remove-opener onClick={() => setPresent(false)}>
                   Withdraw opener
@@ -102,6 +134,7 @@ for (const mode of ['restore', 'prevented', 'detached', 'caller-focus'] as const
       opener.click();
     });
     expect(document.activeElement?.getAttribute('aria-label')).toBe('Name');
+    expect(container.getAttribute('aria-hidden')).toBe('true');
     if (mode === 'detached')
       await act(async () =>
         document.querySelector<HTMLButtonElement>('[data-remove-opener]')!.click(),
@@ -113,6 +146,7 @@ for (const mode of ['restore', 'prevented', 'detached', 'caller-focus'] as const
       await new Promise((resolve) => setTimeout(resolve, 10));
     });
     expect(document.querySelector('[role=dialog]')).toBeNull();
+    expect(container.hasAttribute('aria-hidden')).toBe(false);
     if (mode === 'restore') expect(document.activeElement).toBe(opener);
     else if (mode === 'detached') expect(document.activeElement).not.toBe(opener);
     else expect(document.activeElement).toBe(container.querySelector('[data-destination]'));

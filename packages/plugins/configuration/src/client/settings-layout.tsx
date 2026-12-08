@@ -5,7 +5,6 @@ import { useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import type { PropsLocale } from '@axterm/ui';
 import type { SettingsRenderShare } from '@axterm/ui/workspace';
 import type { SettingsNavigation } from './settings-navigation.ts';
-import styles from './ui.module.css';
 export function SettingsLayout({
   navigation,
   t,
@@ -55,10 +54,10 @@ export function SettingsLayout({
   return (
     <>
       {view.tab === 'setting' ? (
-        <div className={`${styles.settingsLayout} settings-item-${view.selected}`}>
+        <div className={`ax-configuration-settingsLayout settings-item-${view.selected}`}>
           <aside
             ref={sidebar}
-            className={`${styles.settingsNavigation} settings-category-sidebar`}
+            className={`ax-configuration-settingsNavigation settings-category-sidebar`}
             aria-label={t('settings.items')}
             onKeyDown={(event) => {
               if (event.target instanceof HTMLInputElement) return;
@@ -78,7 +77,7 @@ export function SettingsLayout({
                 ?.focus();
             }}
           >
-            <label className={styles.settingsSearch}>
+            <label className={'ax-configuration-settingsSearch'}>
               <input
                 maxLength={1024}
                 aria-label={t('settings.search')}
@@ -93,7 +92,7 @@ export function SettingsLayout({
                 key={section}
                 data-settings-category={section}
                 aria-current={view.selected === section ? 'page' : undefined}
-                className={view.selected === section ? styles.active : undefined}
+                className={view.selected === section ? 'ax-configuration-active' : undefined}
                 onClick={() => navigation.select(section)}
               >
                 {t(`section.${section}`)}
@@ -102,11 +101,11 @@ export function SettingsLayout({
             {!visible.length && <p>{t('settings.noMatch')}</p>}
           </aside>
           <div
-            className={`${styles.settingsContent} panel-page`}
+            className={`ax-configuration-settingsContent panel-page`}
             data-settings-category-content={view.selected}
           >
             <header
-              className={`${styles.panelHeading} panel-heading`}
+              className={`ax-configuration-panelHeading panel-heading`}
               data-settings-frame-heading={view.selected}
             >
               <div>
@@ -124,7 +123,7 @@ export function SettingsLayout({
           </div>
         </div>
       ) : (
-        <div className={`${styles.settingsContent} ${styles.secondaryContent}`}>
+        <div className={`ax-configuration-settingsContent ax-configuration-secondaryContent`}>
           {renderSlot(`settings.${view.tab}`, { section: view.tab })}
         </div>
       )}

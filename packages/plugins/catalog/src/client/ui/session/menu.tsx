@@ -13,12 +13,12 @@ import { NewSessionActions } from './actions.ts';
 import { parseQuickConnect } from './parser.ts';
 import { createShortcutDefaults, type ShortcutCommandId } from '@axterm/plugin-api/shortcuts';
 import type {} from '@axterm/ui/shortcuts';
-import styles, { cssText } from './session.module.css';
+import { cssText } from './session.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-session-${name}`)
     .join(' ');
 export function installNewSessionUi(
   ctx: Context,

@@ -4,12 +4,11 @@ import { DEFAULT_SSH_STARTUP, type Host } from '@axterm/plugin-api/catalog';
 import { useI18n } from '../i18n.tsx';
 type Translator = ReturnType<typeof useI18n>['x'];
 export class HostFormInputError extends Error {}
-import styles from './editor.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-editor-${name}`)
     .join(' ');
 export const SSH_KEX_OPTIONS = [
   'curve25519-sha256',

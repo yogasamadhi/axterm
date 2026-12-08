@@ -1,6 +1,5 @@
 import { useLayoutEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
-import styles from './rendering.module.css';
 import { clampUnixTimestampTooltip, type TerminalPointerPosition } from './timestamp.ts';
 
 interface TerminalTimestampTooltipProps {
@@ -29,7 +28,8 @@ export function TerminalTimestampTooltip({ pointer, text }: TerminalTimestampToo
     <div
       ref={tooltipRef}
       className={
-        'terminal-unix-timestamp-tooltip ' + (styles['terminal-unix-timestamp-tooltip'] ?? '')
+        'terminal-unix-timestamp-tooltip ' +
+        'ax-terminals-rendering-terminal-unix-timestamp-tooltip'
       }
       role="tooltip"
       style={{ left: 0, top: 0, visibility: 'hidden' }}

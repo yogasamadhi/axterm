@@ -19,7 +19,7 @@ import {
 import type { MarketModel } from './model.ts';
 import type { MarketEntry } from '@axterm/plugin-api/market';
 import { dictionaries } from './locales.ts';
-import styles, { cssText } from './ui.module.css';
+import { cssText } from './ui.css';
 export function installMarketUi(ctx: Context, model: MarketModel): void {
   ctx.effect(() => ctx.locale.register('market', dictionaries));
   ctx.effect(() => {
@@ -99,7 +99,7 @@ export function installMarketUi(ctx: Context, model: MarketModel): void {
                 {t('title')}
               </Button>
             </DialogTrigger>
-            <DialogContent className={styles.dialog} data-market-dialog="">
+            <DialogContent className={'ax-market-dialog'} data-market-dialog="">
               <DialogTitle>{t('title')}</DialogTitle>
               <DialogDescription>{t('description')}</DialogDescription>
               <DialogClose asChild>
@@ -115,7 +115,7 @@ export function installMarketUi(ctx: Context, model: MarketModel): void {
                 <>
                   <form
                     key={baseline.revision}
-                    className={styles.form}
+                    className={'ax-market-form'}
                     onSubmit={(event) => {
                       event.preventDefault();
                       const data = new FormData(event.currentTarget);
@@ -147,7 +147,7 @@ export function installMarketUi(ctx: Context, model: MarketModel): void {
                     <p>{t('empty')}</p>
                   ) : (
                     <form
-                      className={styles.form}
+                      className={'ax-market-form'}
                       onSubmit={(event) => {
                         event.preventDefault();
                         const data = new FormData(event.currentTarget);
@@ -195,7 +195,7 @@ export function installMarketUi(ctx: Context, model: MarketModel): void {
                       <p>
                         {page.title} · {page.total} · {page.fetchedAt}
                       </p>
-                      <ul className={styles.results}>
+                      <ul className={'ax-market-results'}>
                         {page.entries.map((item) => (
                           <li key={item.name}>
                             <strong>{item.title}</strong>
@@ -259,7 +259,7 @@ export function installMarketUi(ctx: Context, model: MarketModel): void {
                   {entry && version && (
                     <form
                       key={selected}
-                      className={styles.form}
+                      className={'ax-market-form'}
                       data-market-install=""
                       onSubmit={(event) => {
                         event.preventDefault();

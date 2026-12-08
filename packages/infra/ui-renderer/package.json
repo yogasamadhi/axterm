@@ -24,8 +24,8 @@
   },
   "dependencies": {
     "@axterm/ui": "workspace:*",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "use-sync-external-store": "1.6.0",
     "@axterm/infra-scope": "workspace:*"
   },
@@ -33,8 +33,8 @@
     "@deepseek-ai/cordis": "workspace:~"
   },
   "devDependencies": {
-    "@types/react": "18.3.31",
-    "@types/react-dom": "18.3.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
     "@testing-library/react": "16.3.3",
     "@testing-library/dom": "10.4.2"
   }

@@ -188,7 +188,11 @@ function preflight(
         data = config.initial;
       }
       if (!Array.isArray(data)) return undefined;
-      const children = applyEntryPatches(data as EntryOptions[], config.patches, patchWarning(ctx));
+      const { data: children } = applyEntryPatches(
+        data as EntryOptions[],
+        structuredClone(config.patches),
+        patchWarning(ctx),
+      );
       return check(children, pathToFileURL(filename).href)
         ? `its included file ${filename} reaches an incompatible plugin, and that file is never rewritten`
         : undefined;
@@ -215,7 +219,7 @@ export function prepareProfilePatches(
   binName = 'axterm',
 ): PatchOptions[] {
   if (ctx.get('profileContext') === undefined) return patches;
-  const entries = applyEntryPatches([], patches, patchWarning(ctx));
+  const { data: entries } = applyEntryPatches([], structuredClone(patches), patchWarning(ctx));
   const rows = prepareProfileEntries(ctx, entries, parentURL, binName);
   return rows.length === 0 ? [] : [{ insert: rows }];
 }

@@ -13,12 +13,11 @@ import { TERMINAL_ENCODINGS, type TerminalProfile } from '@axterm/plugin-api/ter
 import { Dialog, DialogContent, DialogTitle } from '@axterm/ui/controls';
 import { useI18n } from '../i18n.tsx';
 import type { ProtocolSaveWorkflow, ProtocolCredentialDraft } from './protocol-save-workflow.ts';
-import styles from './editor.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-editor-${name}`)
     .join(' ');
 function ErrorBanner({ text }: { text: string }) {
   return <p role="alert">{text}</p>;

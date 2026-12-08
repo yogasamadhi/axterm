@@ -1,0 +1,285 @@
+/* Frozen product preference selectors; all classes are module scoped. */
+button.ax-desktop-preferences-primary {
+  border-color: var(--ax-color-desktop-preferences-button-primary-border-color);
+  background: var(--ax-color-desktop-preferences-button-primary-background);
+  color: var(--ax-color-desktop-preferences-button-primary-color);
+}
+button.ax-desktop-preferences-primary:hover {
+  background: var(--ax-color-desktop-preferences-button-primary-hover-background);
+}
+.ax-desktop-preferences-form-grid {
+  @apply grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.ax-desktop-preferences-form-grid label:has(textarea),
+.ax-desktop-preferences-form-grid .ax-desktop-preferences-full-field,
+.ax-desktop-preferences-form-grid .ax-desktop-preferences-modal-actions {
+  grid-column: 1 / -1;
+}
+.ax-desktop-preferences-terminal-security-settings .ax-desktop-preferences-hint {
+  grid-column: 1 / -1;
+}
+.ax-desktop-preferences-stack {
+  @apply grid;
+  gap: 12px;
+}
+.ax-desktop-preferences-modal-actions {
+  @apply flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 5px;
+}
+.ax-desktop-preferences-hint {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+  line-height: var(--ax-line-height-relaxed);
+}
+.ax-desktop-preferences-danger-text {
+  @apply whitespace-pre-wrap;
+  color: var(--ax-color-desktop-preferences-danger-text-color);
+  background: var(--ax-color-desktop-preferences-danger-text-background);
+  padding: 10px;
+  border-radius: var(--ax-radius-field);
+}
+.ax-desktop-preferences-surface h3 {
+  margin: 0 0 10px;
+  font-size: var(--ax-font-size-small);
+  font-weight: var(--ax-font-weight-emphasis-soft);
+  color: var(--ax-color-desktop-preferences-surface-h3-color);
+}
+.ax-desktop-preferences-surface {
+  padding: 14px;
+  border: var(--ax-border-desktop-preferences-surface-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-desktop-preferences-surface-background);
+}
+.ax-desktop-preferences-ai-chat-workspace > .ax-desktop-preferences-surface {
+  margin: 0;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+}
+.ax-desktop-preferences-spin {
+  animation: ax-desktop-preferences-spin var(--ax-motion-spin) var(--ax-motion-easing-linear)
+    infinite;
+}
+button.ax-desktop-preferences-primary {
+  border-color: var(--ax-color-action-success-border);
+  background: var(--ax-color-action-success);
+  color: var(--ax-color-on-action-success);
+  transition: border-color var(--ax-motion-interaction) var(--ax-motion-easing-ease);
+}
+button.ax-desktop-preferences-primary:hover {
+  border-color: var(--ax-color-desktop-preferences-button-primary-hover-border-color);
+  background: var(--ax-color-action-success-hover);
+}
+button.ax-desktop-preferences-primary:disabled {
+  border-color: var(--ax-color-border);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text-muted);
+}
+.ax-desktop-preferences-surface {
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-surface-sunken);
+  box-shadow: var(--ax-shadow-desktop-preferences-surface-box-shadow);
+}
+.ax-desktop-preferences-surface {
+  padding: 16px;
+}
+.ax-desktop-preferences-surface h3 {
+  color: var(--ax-color-desktop-preferences-surface-h3-color);
+  font-size: var(--ax-font-size-control);
+}
+.ax-desktop-preferences-file-permission-editor .ax-desktop-preferences-hint,
+.ax-desktop-preferences-file-permission-editor .ax-desktop-preferences-danger-text {
+  margin: 9px 0 0;
+}
+.ax-desktop-preferences-hint {
+  font-size: var(--ax-font-size-body);
+}
+.ax-desktop-preferences-host-manager-toolbar > .ax-desktop-preferences-primary {
+  order: -1;
+}
+.ax-desktop-preferences-terminal-suggestions-ai .ax-desktop-preferences-spin {
+  animation: ax-desktop-preferences-terminal-suggestion-spin var(--ax-motion-spin-quick)
+    var(--ax-motion-easing-linear) infinite;
+}
+.ax-desktop-preferences-terminal-suggestions-ai .ax-desktop-preferences-spin {
+  animation: none;
+}
+.ax-desktop-preferences-no-session-actions button.ax-desktop-preferences-primary {
+  border-color: var(--ax-color-surface-muted);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+}
+.ax-desktop-preferences-settings-item-terminal
+  .ax-desktop-preferences-terminal-profile-settings
+  > form
+  > .ax-desktop-preferences-modal-actions {
+  order: 30;
+}
+.ax-desktop-preferences-settings-item-terminal
+  .ax-desktop-preferences-terminal-profile-settings
+  > .ax-desktop-preferences-surface.ax-desktop-preferences-list {
+  margin-top: 24px;
+}
+.ax-desktop-preferences-settings-item-common .ax-desktop-preferences-surface > header {
+  align-items: flex-start;
+  @apply flex-wrap;
+}
+.ax-desktop-preferences-settings-item-common .ax-desktop-preferences-form-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ax-desktop-preferences-shortcut-editor-actions button,
+.ax-desktop-preferences-shortcut-capture button {
+  @apply inline-flex;
+  @apply items-center;
+  @apply justify-center;
+  gap: 6px;
+}
+.ax-desktop-preferences-shortcut-capture kbd {
+  min-width: 30px;
+  padding: 3px 7px;
+  border: 1px solid var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-surface-raised);
+  box-shadow: var(--ax-shadow-desktop-preferences-shortcut-capture-kbd-box-shadow);
+  color: var(--ax-color-text);
+  font: var(--ax-font-desktop-preferences-shortcut-capture-kbd-font);
+  @apply text-center;
+}
+.ax-desktop-preferences-shortcut-capture {
+  @apply flex;
+  @apply items-center;
+  @apply flex-wrap;
+  gap: 8px;
+  min-height: 58px;
+  padding: 10px;
+  border: 1px dashed var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-small);
+  outline: none;
+  background: var(--ax-color-surface-raised);
+}
+.ax-desktop-preferences-shortcut-capture:focus {
+  border-color: var(--ax-color-primary);
+  box-shadow: var(--ax-shadow-desktop-preferences-shortcut-capture-focus-box-shadow);
+}
+.ax-desktop-preferences-shortcut-capture > span {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}
+.ax-desktop-preferences-shortcut-capture button {
+  padding: 3px;
+  border: 0;
+  background: transparent;
+}
+.ax-desktop-preferences-shortcut-editor-actions {
+  @apply flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.ax-desktop-preferences-global-hotkey-setting {
+  @apply grid;
+  grid-template-columns: minmax(220px, 1fr) auto;
+  @apply items-center;
+  gap: 14px 24px;
+  padding: 18px 20px;
+  border-top: 1px solid var(--ax-color-border);
+  background: color-mix(in srgb, var(--ax-color-surface-raised) 48%, transparent);
+}
+.ax-desktop-preferences-global-hotkey-setting > div:first-child {
+  @apply flex;
+  @apply flex-col;
+  gap: 3px;
+}
+.ax-desktop-preferences-global-hotkey-setting small,
+.ax-desktop-preferences-global-hotkey-setting p {
+  margin: 0;
+}
+.ax-desktop-preferences-global-hotkey-value {
+  @apply flex;
+  @apply items-center;
+  gap: 8px;
+}
+.ax-desktop-preferences-global-hotkey-value kbd {
+  padding: 4px 8px;
+  border: 1px solid var(--ax-color-surface-muted);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-surface-raised);
+  font: var(--ax-font-desktop-preferences-global-hotkey-value-kbd-font);
+}
+.ax-desktop-preferences-global-hotkey-value > span {
+  padding: 2px 6px;
+  border-radius: var(--ax-radius-pill);
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+}
+.ax-desktop-preferences-global-hotkey-value > span.ax-desktop-preferences-registered {
+  background: var(--ax-color-desktop-preferences-global-hotkey-value-span-registered-background);
+  color: var(--ax-color-desktop-preferences-global-hotkey-value-span-registered-color);
+}
+.ax-desktop-preferences-global-hotkey-value > span.ax-desktop-preferences-inactive {
+  background: var(--ax-color-desktop-preferences-global-hotkey-value-span-inactive-background);
+  color: var(--ax-color-desktop-preferences-global-hotkey-value-span-inactive-color);
+}
+.ax-desktop-preferences-global-hotkey-editor {
+  grid-column: 1 / -1;
+  @apply grid;
+  gap: 10px;
+}
+
+.ax-desktop-preferences-preferences :where(input, select, button) {
+  font: inherit;
+  color: inherit;
+}
+.ax-desktop-preferences-preferences label {
+  @apply flex;
+  @apply flex-col;
+  gap: 6px;
+}
+.ax-desktop-preferences-preferences :where(input:not([type='checkbox']), select) {
+  min-height: 30px;
+  padding: 6px 8px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-surface-raised);
+}
+.ax-desktop-preferences-preferences .ax-desktop-preferences-checkbox-line {
+  @apply flex-row;
+  @apply flex-wrap;
+  @apply items-center;
+}
+.ax-desktop-preferences-preferences .ax-desktop-preferences-checkbox-line small {
+  flex-basis: 100%;
+}
+
+.ax-desktop-preferences-preferences > h3 svg {
+  @apply block;
+}
+
+.ax-desktop-preferences-preferences {
+  @apply min-w-0;
+}
+.ax-desktop-preferences-preferences .ax-desktop-preferences-stack {
+  @apply min-w-0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.ax-desktop-preferences-preferences .ax-desktop-preferences-form-grid {
+  @apply min-w-0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.ax-desktop-preferences-preferences label,
+.ax-desktop-preferences-preferences input,
+.ax-desktop-preferences-preferences select {
+  @apply min-w-0;
+  @apply max-w-full;
+}
+.ax-desktop-preferences-preferences .ax-desktop-preferences-modal-actions {
+  @apply flex-wrap;
+}
+.ax-desktop-preferences-preferences .ax-desktop-preferences-modal-actions button {
+  min-height: 32px;
+  padding: 6px 10px;
+}

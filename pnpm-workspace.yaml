@@ -41,7 +41,7 @@ patchedDependencies:
   trzsz2@1.2.0: patches/trzsz2@1.2.0.patch
 
 # Lucide's declarations import React but omit its type peer. Keep each React
-# 18.3.1 Client face paired with its own types.
+# 19.3.1 Client face paired with its own types.
 packageExtensions:
   lucide-react@1.44.0:
     peerDependencies:

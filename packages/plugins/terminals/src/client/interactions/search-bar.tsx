@@ -7,16 +7,15 @@ import {
   type TerminalSearchResults,
 } from './policy.ts';
 import type { TranslateNS } from '@axterm/ui';
-import styles from './interactions.module.css';
 const cx = (value: string) =>
   value
     .split(/\s+/u)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-terminals-interactions-${name}`)
     .join(' ');
 
 interface TerminalSearchBarProps {
   x: TranslateNS<'terminals'>;
-  inputRef: RefObject<HTMLInputElement>;
+  inputRef: RefObject<HTMLInputElement | null>;
   query: string;
   options: TerminalSearchOptions;
   results: TerminalSearchResults;

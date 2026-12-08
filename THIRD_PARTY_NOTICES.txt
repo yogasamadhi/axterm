@@ -15,6 +15,11 @@ replace file-level notices, source-availability duties or legal review.
 Axterm's own code is licensed under Apache-2.0 (see LICENSE). That license does
 not replace the licenses or copyright notices below.
 
+Tailwind CSS 4.3.5
+------------------
+The first-party browser stylesheets are compiled with Tailwind CSS. Its original
+MIT text is preserved in licenses/tailwindcss-LICENSE.txt.
+
 GNU Bash 5.3.20 for macOS
 ------------------------
 Copyright (C) 2025 Free Software Foundation, Inc. GNU Bash and the included
@@ -502,21 +507,21 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 Pi AI / Agent / telemetry source engine
 Source: https://github.com/earendil-works/pi
-Revision: 8636e211e7834e4ca46a22aec1d65dfd2eac8677 (Pi 1.5.2)
-Copyright (c) 2025 Mario Zechner
+Revision: ff930c4e06aa12ce9ea51579440244cbdbbed584 (Pi 1.8.0)
+Copyright (c) 2026 Earendil Inc.
 License: MIT; full text: licenses/pi-LICENSE.txt
 The pinned model catalog is included under packages/pi-engine/catalog; its immutable source and SHA-256 revision are recorded in provenance.json.
 
 Pi Auto Review pure policy / shell scanning / evidence source
-Source: https://github.com/erichll/pi-packages/tree/6eb4d9668f6d23fb6793029d5d145b8ae0fcd0ad/packages/pi-auto-review
-Revision: 6eb4d9668f6d23fb6793029d5d145b8ae0fcd0ad (0.26.0)
+Source: https://github.com/erichll/pi-packages/tree/75d8abc6c6f6675be29edf2006f2879041ae5427/packages/pi-auto-review
+Revision: 75d8abc6c6f6675be29edf2006f2879041ae5427 (0.28.4)
 Copyright (c) 2026
 License: MIT; full text: licenses/pi-auto-review-LICENSE.txt
-Only the three pure source modules listed in vendor/pi-auto-review/PROVENANCE.json are compiled into the private Pi engine. No extension loader or upstream permission runtime is installed.
+Only the four pure source modules listed in vendor/pi-auto-review/PROVENANCE.json are compiled into the private Pi engine. No extension loader or upstream permission runtime is installed.
 
 DeepSeek Harness Cordis framework and adapted application infrastructure
 Source: https://github.com/deepseek-ai/deepseek-harness
-Framework revision: 39163dd30f703a79079e2d2446545cff3c453738
+Framework revision: da0d9842537f4ce472691d53ad9467eaa5a0b0a8
 Adapted infrastructure retains its original 8bd073392eef6f54e921a093b95076248eb08cbb source attribution.
 Copyright (c) 2026 DeepSeek
 The nine Cordis foundation packages and the adapted HMR component retain
@@ -528,9 +533,9 @@ Adapted application infrastructure source paths and upstream hashes are in
 compliance/DSH_INFRASTRUCTURE_SOURCE.json. This is reference provenance, not
 a change to the application's first-party license or a rights-review approval.
 
-Pi schema 1.5.2 — direct vendor/pi source
+Pi schema 1.8.0 — direct vendor/pi source
 ---------------------------------------
-The pinned Pi source at 8636e211e7834e4ca46a22aec1d65dfd2eac8677 includes
+The pinned Pi source at ff930c4e06aa12ce9ea51579440244cbdbbed584 includes
 @earendil-works/pi-schema. Its upstream TypeBox-derived notice is retained
 verbatim in licenses/pi-schema-typebox-LICENSE.txt and in the compiled engine
 third-party notices. Pi AI/Agent/schema source is independent of the DSH

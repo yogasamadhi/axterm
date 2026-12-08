@@ -2,8 +2,8 @@ import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
-const tokens = resolve('packages/infra/ui-theme/src/client/tokens.module.css');
-const controls = 'packages/api/ui/src/client/controls.module.css';
+const tokens = resolve('packages/infra/ui-theme/src/client/tokens.css');
+const controls = 'packages/api/ui/src/client/controls.css';
 import { ownedStyleDeclarations } from '../support/owned-product-styles';
 
 function contrastRatio(foreground: string, background: string): number {
@@ -55,8 +55,8 @@ describe('Axterm shell semantic contrast', () => {
   });
 
   it('uses semantic on-color roles instead of low-contrast white shell text', async () => {
-    const primary = await ownedStyleDeclarations(controls, /^\.primary$/u),
-      danger = await ownedStyleDeclarations(controls, /^\.destructive$/u);
+    const primary = await ownedStyleDeclarations(controls, /^\.ax-ui-controls-primary$/u),
+      danger = await ownedStyleDeclarations(controls, /^\.ax-ui-controls-destructive$/u);
     expect(
       primary.some(
         (rule) => rule.get('background') === '#2fc7a1' && rule.get('color') === '#06201b',
@@ -70,7 +70,7 @@ describe('Axterm shell semantic contrast', () => {
   });
 
   it('keeps disabled buttons readable without fading their text below contrast', async () => {
-    const rules = await ownedStyleDeclarations(controls, /\.button:disabled/u);
+    const rules = await ownedStyleDeclarations(controls, /\.ax-ui-controls-button:disabled/u);
     expect(
       rules.some(
         (rule) =>
@@ -83,11 +83,11 @@ describe('Axterm shell semantic contrast', () => {
   });
 
   it('does not animate primary text and background through low-contrast intermediate colors', async () => {
-    for (const path of [
-      controls,
-      'packages/plugins/catalog/src/client/ui/editor/editor.module.css',
-    ]) {
-      const rules = await ownedStyleDeclarations(path, /(?:\.primary$|button\.primary$)/u);
+    for (const path of [controls, 'packages/plugins/catalog/src/client/ui/editor/editor.css']) {
+      const rules = await ownedStyleDeclarations(
+        path,
+        /\.(?:ax-ui-controls|ax-catalog-editor)-primary$/u,
+      );
       for (const rule of rules) {
         const transition = rule.get('transition');
         if (transition !== undefined) expect(transition).toBe('border-color 120ms ease');

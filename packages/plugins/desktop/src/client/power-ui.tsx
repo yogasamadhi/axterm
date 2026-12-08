@@ -6,7 +6,7 @@ import type { PropsLocale } from '@axterm/ui';
 import type {} from '@axterm/ui/workspace';
 import type { DesktopRuntimeModel } from './index.ts';
 import dictionaries from './power-locales.json' with { type: 'json' };
-import styles, { cssText } from './power.module.css';
+import { cssText } from './power.css';
 declare module '@axterm/ui' {
   interface LocaleNamespaceMap {
     desktopPower: keyof typeof dictionaries.en;
@@ -35,20 +35,20 @@ export function installDesktopPowerUi(ctx: Context, model: DesktopRuntimeModel) 
           if (!notice) return null;
           return (
             <div
-              className={styles.banner}
+              className={'ax-desktop-power-banner'}
               data-testid="session-recovery"
               data-recovery-kind="resumed"
               role="status"
               aria-live="polite"
             >
-              <span className={styles.icon} aria-hidden="true">
+              <span className={'ax-desktop-power-icon'} aria-hidden="true">
                 <CheckCircle2 size={16} />
               </span>
-              <span className={styles.copy}>
+              <span className={'ax-desktop-power-copy'}>
                 <strong>{t('title')}</strong>
                 <small>{t('message')}</small>
               </span>
-              <span className={styles.actions}>
+              <span className={'ax-desktop-power-actions'}>
                 <button
                   type="button"
                   onClick={() => {
@@ -63,7 +63,7 @@ export function installDesktopPowerUi(ctx: Context, model: DesktopRuntimeModel) 
                 </button>
                 <button
                   type="button"
-                  className={styles.dismiss}
+                  className={'ax-desktop-power-dismiss'}
                   aria-label={t('dismiss')}
                   title={t('dismiss')}
                   onClick={model.dismissResume}

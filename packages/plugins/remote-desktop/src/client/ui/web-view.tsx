@@ -34,7 +34,7 @@ export function WebSessionView({
 }) {
   const { x } = useI18n();
   const stage = useRef<HTMLDivElement>(null);
-  const presentation = useRef<WebPresentation>();
+  const presentation = useRef<WebPresentation>(undefined);
   const facts = useSyncExternalStore(model.subscribe, model.getSnapshot);
   const session =
     facts.status === 'ready'

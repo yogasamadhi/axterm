@@ -25,12 +25,11 @@ import type { BookmarkTreeUiStore } from '../tree/tree-ui.tsx';
 import type { CatalogEditorOwner } from '../editor/owner.ts';
 import { useI18n } from '../i18n.tsx';
 import { maskHostAddress } from '../privacy.ts';
-import styles from './manager.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-manager-${name}`)
     .join(' ');
 type Translator = ReturnType<typeof useI18n>['x'];
 export interface CatalogManagerProps {

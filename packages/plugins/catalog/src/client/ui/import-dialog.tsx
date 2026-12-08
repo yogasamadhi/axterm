@@ -2,7 +2,6 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from '
 import { remoteErrorOf } from '@axterm/plugin-api';
 import type { ImportDialogActions } from './import-actions.ts';
 import { Dialog, DialogContent, DialogTitle } from '@axterm/ui/controls';
-import styles from './import.module.css';
 import {
   sshConfigImportDraftSchema,
   type BookmarkTree,
@@ -30,7 +29,7 @@ const cx = (...names: string[]) =>
     .join(' ')
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-import-${name}`)
     .join(' ');
 
 export function SshConfigImportDialog({
@@ -64,7 +63,7 @@ export function SshConfigImportDialog({
   const [editValue, setEditValue] = useState('');
   const [editError, setEditError] = useState('');
   const mounted = useRef(false);
-  const request = useRef<AbortController>();
+  const request = useRef<AbortController>(undefined);
   const command = useSyncExternalStore(client.subscribe, client.getSnapshot);
   const locked = busy || command.status !== 'idle';
 

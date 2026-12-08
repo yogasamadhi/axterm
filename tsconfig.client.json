@@ -111,5 +111,5 @@
     "packages/api/*/src/client/**/*.tsx"
   ],
   "exclude": ["packages/api/*/src/host"],
-  "files": ["packages/api/ui/src/client/style-modules.d.ts"]
+  "files": ["packages/api/ui/src/client/styles.d.ts"]
 }

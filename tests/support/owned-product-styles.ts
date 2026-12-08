@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import postcss from 'postcss';
+import { compileClientStyle } from '../../scripts/client-css.mjs';
 /** Inspect declared CSS at its real owner; semantic values resolve against the dark Theme baseline. */
 export async function ownedStyleDeclarations(
   path: string,
@@ -8,10 +9,10 @@ export async function ownedStyleDeclarations(
   const variables = new Map<string, string>();
   for (const file of ['tokens', 'semantic-roles']) {
     const theme = postcss.parse(
-      await readFile(`packages/infra/ui-theme/src/client/${file}.module.css`, 'utf8'),
+      await readFile(`packages/infra/ui-theme/src/client/${file}.css`, 'utf8'),
     );
     theme.walkRules((rule) => {
-      if (rule.selector === ':global(:root)')
+      if (rule.selector === ':root')
         rule.walkDecls((decl) => {
           variables.set(decl.prop, decl.value);
         });
@@ -29,7 +30,7 @@ export async function ownedStyleDeclarations(
     return value.replace(/\s+/gu, ' ').trim();
   };
   const declarations: Map<string, string>[] = [];
-  postcss.parse(await readFile(path, 'utf8')).walkRules((rule) => {
+  postcss.parse(await compileClientStyle(await readFile(path, 'utf8'), path)).walkRules((rule) => {
     if (!selector.test(rule.selector)) return;
     const values = new Map<string, string>();
     rule.walkDecls((decl) => {

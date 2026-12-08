@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { access, readFile, readdir } from 'node:fs/promises';
 import { createRequire } from 'node:module';
-import { join, resolve } from 'node:path';
+import { basename, join, resolve } from 'node:path';
 import { promisify } from 'node:util';
 import { expect, it } from 'vitest';
 import { resolveLevel3PackagedArtifact } from '../fixtures/level3-packaged-artifact';
@@ -58,7 +58,25 @@ it.skipIf(!result)(
     expect(missingPackagedComponents(index, inventory.packages)).toEqual([]);
     expect(mismatchedPackagedLicenseTexts(texts, inventory.packages)).toEqual([]);
     const originalLicenseFiles = (await readdir(resolve('licenses'))).sort();
-    expect((await readdir(join(legal, 'licenses'))).sort()).toEqual(originalLicenseFiles);
+    const expectedLicenseFiles = [...originalLicenseFiles];
+    if (process.platform === 'darwin') {
+      const bash = inventory.bundledBash;
+      if (!bash) throw new Error('macOS desktop package is missing its bundled Bash record');
+      expectedLicenseFiles.push(basename(bash.license), basename(bash.source));
+      const notices = [
+        ['oh-my-bash/LICENSE.md', 'oh-my-bash-LICENSE.md'],
+        ['ble/licenses/LICENSE.md', 'ble-sh-LICENSE.md'],
+        ['ble/licenses/contrib/LICENSE', 'ble-sh-contrib-LICENSE.txt'],
+        ['bash-completion/COPYING', 'bash-completion-COPYING.txt'],
+      ] as const;
+      for (const [source, target] of notices) {
+        expectedLicenseFiles.push(target);
+        expect(await readFile(join(legal, 'licenses', target))).toEqual(
+          await readFile(join(packaged.appDirectory, 'bash-interactive', source)),
+        );
+      }
+    }
+    expect((await readdir(join(legal, 'licenses'))).sort()).toEqual(expectedLicenseFiles.sort());
     for (const name of originalLicenseFiles)
       expect(await readFile(join(legal, 'licenses', name))).toEqual(
         await readFile(resolve('licenses', name)),

@@ -6,8 +6,8 @@ import { BootPage } from './boot-page.ts';
 import { mountClient } from './mount.ts';
 import { getStaticModules } from './seed.ts';
 import { installWindowDragRecall } from './window-drag/recall.ts';
-import '@axterm/infra-ui-theme/bootstrap.module.css';
-import './base.module.css';
+import '@axterm/infra-ui-theme/bootstrap.css';
+import './base.css';
 import { ScriptBundleTransport } from './script-transport.ts';
 
 export type BootSeams = Pick<ClientModuleCreateOptions, 'loadBundle' | 'resolveAsset'>;

@@ -17,7 +17,7 @@ import { AiI18nProvider } from './i18n.tsx';
 import { dictionaries } from './locales.ts';
 import { AiBookmarkLauncher } from './bookmark-flow.ts';
 import { AiBookmarkDialog } from './bookmark-dialog.tsx';
-import styles, { cssText } from './ui.module.css';
+import { cssText } from './ui.css';
 /** UI-only contributions. The renderer remains the sole owner of the React root. */
 export function installAiUi(ctx: Context, model: AiModel): void {
   ctx.effect(() => ctx.locale.register('ai', dictionaries));
@@ -222,7 +222,7 @@ export function installAiUi(ctx: Context, model: AiModel): void {
                 data-ai-sidebar-toggle
                 data-activity-item="ai"
                 variant="ghost"
-                className={styles['ai-open-workspace']}
+                className={'ax-ai-ai-open-workspace'}
                 aria-label={t('panels.aiInspector')}
                 title={t('panels.aiInspector')}
                 onClick={() => {

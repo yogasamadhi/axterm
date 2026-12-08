@@ -6,14 +6,14 @@ import type { LegalDocumentDescriptor } from '@axterm/plugin-api/configuration';
 import type { SettingsModel } from './index.ts';
 import { LegalDocumentsModel } from './legal.ts';
 import dictionaries from './legal-locales.json' with { type: 'json' };
-import styles, { cssText } from './legal.module.css';
+import { cssText } from './legal.css';
 declare module '@axterm/ui' {
   interface LocaleNamespaceMap {
     legal: keyof typeof dictionaries.en;
   }
 }
 const cls = (...names: string[]) =>
-  names.map((name) => name + ' ' + (styles[name] ?? '')).join(' ');
+  names.map((name) => name + ' ' + `ax-configuration-legal-${name}`).join(' ');
 type Text = PropsLocale<'legal'>['t'];
 type LegalBundle = {
   components: Array<{

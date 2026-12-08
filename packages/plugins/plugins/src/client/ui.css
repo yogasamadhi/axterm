@@ -1,0 +1,41 @@
+.ax-plugins-dialog {
+  width: min(820px, calc(100vw - 32px));
+  max-height: calc(100dvh - 48px);
+  @apply overflow-auto;
+}
+.ax-plugins-form {
+  @apply grid;
+  gap: 10px;
+  margin-block: 16px;
+  padding: 16px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card);
+}
+.ax-plugins-form label {
+  @apply flex;
+  gap: 8px;
+  @apply items-center;
+}
+.ax-plugins-packages {
+  list-style: none;
+  padding: 0;
+  margin-block: 12px;
+  @apply grid;
+  gap: 8px;
+}
+.ax-plugins-packages li {
+  @apply flex;
+  gap: 8px;
+  @apply items-center;
+  @apply flex-wrap;
+  overflow-wrap: anywhere;
+  padding: 10px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-control);
+}
+.ax-plugins-actions {
+  @apply flex;
+  gap: 6px;
+  margin-inline-start: auto;
+  @apply flex-wrap;
+}

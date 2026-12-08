@@ -10,12 +10,11 @@ import type {
 } from '@axterm/plugin-api/connections';
 import type { EditorOperations } from './operations.ts';
 import { useI18n } from '../i18n.tsx';
-import styles from './editor.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-editor-${name}`)
     .join(' ');
 interface TunnelDraft {
   editing?: TunnelProfile;

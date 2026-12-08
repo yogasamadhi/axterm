@@ -1,0 +1,16 @@
+.ax-terminals-rendering-terminal-unix-timestamp-tooltip {
+  @apply fixed;
+  z-index: var(--ax-layer-terminals-rendering-terminal-unix-timestamp-tooltip-z-index);
+  max-width: calc(100vw - 16px);
+  @apply overflow-hidden;
+  padding: 3px 8px;
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-terminals-rendering-terminal-unix-timestamp-tooltip-background);
+  color: var(--ax-color-terminals-rendering-terminal-unix-timestamp-tooltip-color);
+  font-size: var(--ax-font-size-control);
+  line-height: var(--ax-line-height-small);
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+  @apply pointer-events-none;
+  user-select: none;
+}

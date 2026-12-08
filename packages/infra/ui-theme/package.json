@@ -15,7 +15,7 @@
       "default": "./lib/client.js"
     },
     "./package.json": "./package.json",
-    "./bootstrap.module.css": "./lib/bootstrap.module.css"
+    "./bootstrap.css": "./lib/bootstrap.css"
   },
   "dependencies": {
     "@axterm/ui": "workspace:*"

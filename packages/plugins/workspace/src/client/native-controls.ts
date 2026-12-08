@@ -1,6 +1,6 @@
 import { useLayoutEffect, type RefObject } from 'react';
 /** Retained bounded Axterm measurement: native buttons stay in physical pixels while the document zooms. */
-export function useNativeControls(root: RefObject<HTMLDivElement>): void {
+export function useNativeControls(root: RefObject<HTMLDivElement | null>): void {
   useLayoutEffect(() => {
     const shell = root.current;
     if (!shell || document.documentElement.dataset.platform !== 'darwin') return;

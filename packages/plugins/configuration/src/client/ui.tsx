@@ -1,5 +1,5 @@
 import syncPresentationDictionaries from './sync-presentation-locales.json' with { type: 'json' };
-import { cssText as syncCss } from './sync-presentation.module.css';
+import { cssText as syncCss } from './sync-presentation.css';
 import { installLegalUi } from './legal-ui.tsx';
 import { installBehaviorPreferences } from './behavior-ui.tsx';
 import { SettingsNavigation, settingsSections } from './settings-navigation.ts';
@@ -29,7 +29,7 @@ import { SavedCredentialsPanel } from './credential-ui.tsx';
 import type { SavedCredentialsModel } from './credentials.ts';
 import type { SettingsModel } from './index.ts';
 import { dictionaries } from './locales.ts';
-import styles, { cssText } from './ui.module.css';
+import { cssText } from './ui.css';
 /** Configuration owns commands, presentation adapters and its actual settings surface. */
 export function installSettingsUi(
   ctx: Context,
@@ -90,7 +90,7 @@ export function installSettingsUi(
           <Button
             variant="ghost"
             size="icon"
-            className={styles.trigger}
+            className={'ax-configuration-trigger'}
             data-configuration-settings-trigger=""
             aria-label={t('title')}
             title={t('title')}
@@ -186,7 +186,11 @@ export function installSettingsUi(
           }
         }
         return (
-          <section className={styles.page} data-configuration-settings="" aria-label={t('title')}>
+          <section
+            className={'ax-configuration-page'}
+            data-configuration-settings=""
+            aria-label={t('title')}
+          >
             <SettingsLayout
               loadError={
                 !ready && (
@@ -207,7 +211,7 @@ export function installSettingsUi(
               general={
                 <>
                   <section
-                    className={`${styles.presentationSurface} surface language-settings-panel`}
+                    className={`ax-configuration-presentationSurface surface language-settings-panel`}
                     aria-labelledby="language-settings-title"
                   >
                     <header>
@@ -216,7 +220,7 @@ export function installSettingsUi(
                         <h2 id="language-settings-title">{t('language.title')}</h2>
                       </div>
                     </header>
-                    <p className={styles.hint}>{t('language.description')}</p>
+                    <p className={'ax-configuration-hint'}>{t('language.description')}</p>
                     <Label htmlFor="application-language">{t('language.title')}</Label>
                     <Select
                       value={locale.active}
@@ -256,18 +260,18 @@ export function installSettingsUi(
                           ))}
                       </SelectContent>
                     </Select>
-                    <p className={styles.hint}>
+                    <p className={'ax-configuration-hint'}>
                       {saving ? t('language.saving') : t('language.fallback')}
                     </p>
                     {languageNotice && (
-                      <p className={styles.hint} role="status">
+                      <p className={'ax-configuration-hint'} role="status">
                         {t(languageNotice === 'saved' ? 'language.saved' : 'language.saveFailed')}
                       </p>
                     )}
                   </section>
                   {contribution('desktop.updater')}
                   <section
-                    className={`${styles.presentationSurface} surface settings-privacy-panel`}
+                    className={`ax-configuration-presentationSurface surface settings-privacy-panel`}
                     aria-label={t('settings.privacy')}
                   >
                     <header>
@@ -275,9 +279,9 @@ export function installSettingsUi(
                         <small>{t('settings.privacy')}</small>
                         <h3>{t('settings.addressDisplay')}</h3>
                       </div>
-                      <Label className={styles.checkLabel}>
+                      <Label className={'ax-configuration-checkLabel'}>
                         <Input
-                          className={styles.check}
+                          className={'ax-configuration-check'}
                           type="checkbox"
                           checked={ready ? settings.baseline.settings.privacy.hideAddresses : false}
                           disabled={!ready || saving}
@@ -292,10 +296,10 @@ export function installSettingsUi(
                         {t('settings.hideAddresses')}
                       </Label>
                     </header>
-                    <p className={styles.hint}>{t('settings.hideAddressesHint')}</p>
+                    <p className={'ax-configuration-hint'}>{t('settings.hideAddressesHint')}</p>
                     {(notice === 'privacyFailed' || notice === 'saved') && (
                       <p
-                        className={styles.hint}
+                        className={'ax-configuration-hint'}
                         role={notice === 'privacyFailed' ? 'alert' : 'status'}
                       >
                         {notice === 'privacyFailed'
@@ -309,7 +313,7 @@ export function installSettingsUi(
                     )}
                   </section>
                   <section
-                    className={`${styles.preferenceGroup} settings-preference-group`}
+                    className={`ax-configuration-preferenceGroup settings-preference-group`}
                     aria-labelledby="settings-appearance-group"
                   >
                     <h2 id="settings-appearance-group">{t('settings.appearanceGroup')}</h2>
@@ -345,7 +349,7 @@ export function installSettingsUi(
                     {contribution('configuration.behavior')}
                   </section>
                   <section
-                    className={`${styles.preferenceGroup} settings-preference-group`}
+                    className={`ax-configuration-preferenceGroup settings-preference-group`}
                     aria-labelledby="settings-connection-group"
                   >
                     <h2 id="settings-connection-group">{t('settings.connectionGroup')}</h2>
@@ -366,7 +370,7 @@ export function installSettingsUi(
               sync={<SyncPanel ctx={ctx} model={sync} credentials={credentials} t={t} />}
             />
             <p
-              className={styles.notice}
+              className={'ax-configuration-notice'}
               role={
                 notice === 'failed' ||
                 notice === 'privacyFailed' ||

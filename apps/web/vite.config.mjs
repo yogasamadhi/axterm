@@ -1,6 +1,7 @@
 import { loaderCspCompiler } from '../../scripts/loader-csp-compiler.mjs';
 import { retainBootstrapCss } from '../../scripts/retain-bootstrap-css.mjs';
 import { defineConfig } from 'vite';
+import tailwind from '@tailwindcss/vite';
 import { fileURLToPath } from 'node:url';
 import { validatePlatformSeed } from '../../scripts/client-platform.mjs';
 import { readFileSync } from 'node:fs';
@@ -10,6 +11,7 @@ export default defineConfig({
   root: fileURLToPath(new URL('.', import.meta.url)),
   base: './',
   plugins: [
+    tailwind(),
     loaderCspCompiler(fileURLToPath(new URL('../../', import.meta.url))),
     retainBootstrapCss(fileURLToPath(new URL('../../', import.meta.url))),
   ],
@@ -23,6 +25,8 @@ export default defineConfig({
     ],
   },
   define: {
+    // Cordis Loader also reads this before asking the browser module table to import a Client.
+    'process.platform': '"browser"',
     'process.versions.node': '"0.0.0"',
     'process.execArgv': '[]',
     'process.env.CORDIS_SHARED': 'undefined',

@@ -75,7 +75,7 @@ it('boots an authenticated real Profile, delivers independent Client factories a
           const state=React.useSyncExternalStore(model.subscribe,model.getSnapshot);
           const [selected,setSelected]=React.useState('first');
           const input=React.useRef(null);
-          return h('main',{'data-probe-state':state.status},state.status==='ready'
+          return h('main',{'data-probe-state':state.status,'data-react-version':React.version},state.status==='ready'
             ? h('output',{'data-generation':state.baseline.metadata.generation},state.baseline.version.appVersion)
             : state.status,
             h(C.Dialog,null,h(C.DialogTrigger,{asChild:true},h(C.Button,null,'Open controls')),
@@ -163,10 +163,11 @@ it('boots an authenticated real Profile, delivers independent Client factories a
     }
     expect(await page.locator('output').textContent()).toBe('0.10.0');
     expect(await page.locator('output').getAttribute('data-generation')).toMatch(/^[0-9a-f-]{36}$/);
-    // A real browser exercises the public shared controls through the platform seed,
-    // not a separate React root or a feature-local copy of Radix.
+    // The fixture consumes the platform's React and the single registered controls stylesheet.
+    expect(await page.locator('main').getAttribute('data-react-version')).toBe('19.3.1');
     expect(await page.locator('style[data-plugin="@axterm/ui"]').count()).toBe(1);
     const trigger = page.getByRole('button', { name: 'Open controls', exact: true });
+    expect(await trigger.evaluate((node) => getComputedStyle(node).display)).toBe('inline-flex');
     await trigger.click();
     const dialog = page.getByRole('dialog', { name: 'Connection controls' });
     await dialog.waitFor();

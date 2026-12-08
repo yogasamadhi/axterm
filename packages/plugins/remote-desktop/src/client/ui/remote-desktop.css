@@ -1,0 +1,390 @@
+/* Retained current Axterm protocol surface declarations. */
+.ax-remote-desktop-rdp-view {
+  @apply absolute;
+  inset: 0;
+  @apply grid;
+  @apply min-w-0;
+  @apply min-h-0;
+  grid-template-rows: 34px minmax(0, 1fr);
+  background: var(--ax-color-remote-desktop-remote-desktop-rdp-view-background);
+  color: var(--ax-color-text);
+}
+
+.ax-remote-desktop-rdp-view.ax-remote-desktop-rdp-loading {
+  place-content: center;
+  grid-template-rows: none;
+  gap: 9px;
+  color: var(--ax-color-text-muted);
+  @apply text-center;
+}
+
+.ax-remote-desktop-rdp-toolbar {
+  z-index: var(--ax-layer-remote-desktop-remote-desktop-rdp-toolbar-z-index);
+  @apply flex;
+  @apply min-w-0;
+  @apply items-center;
+  gap: 5px;
+  padding: 4px 7px;
+  border-bottom: 1px solid var(--ax-color-border);
+  background: var(--ax-color-remote-desktop-remote-desktop-rdp-toolbar-background);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-remote-desktop-rdp-toolbar label,
+.ax-remote-desktop-rdp-toolbar button,
+.ax-remote-desktop-rdp-state {
+  @apply inline-flex;
+  @apply items-center;
+  gap: 5px;
+  @apply whitespace-nowrap;
+}
+
+.ax-remote-desktop-rdp-toolbar label {
+  margin-left: auto;
+}
+
+.ax-remote-desktop-rdp-toolbar select,
+.ax-remote-desktop-rdp-toolbar button {
+  min-height: 25px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-surface-raised);
+  color: inherit;
+}
+
+.ax-remote-desktop-rdp-state.ax-remote-desktop-ready {
+  color: var(--ax-color-remote-desktop-remote-desktop-rdp-state-ready-color);
+}
+
+.ax-remote-desktop-rdp-state.ax-remote-desktop-failed,
+.ax-remote-desktop-rdp-state.ax-remote-desktop-closed {
+  color: var(--ax-color-remote-desktop-remote-desktop-rdp-state-failed-rdp-state-closed-color);
+}
+
+.ax-remote-desktop-rdp-canvas-stage {
+  @apply flex;
+  @apply min-w-0;
+  @apply min-h-0;
+  @apply items-center;
+  @apply justify-center;
+  @apply overflow-auto;
+  background: var(--ax-color-remote-desktop-remote-desktop-rdp-canvas-stage-background);
+}
+
+.ax-remote-desktop-rdp-canvas-stage canvas {
+  @apply block;
+  flex: none;
+  max-width: none;
+  max-height: none;
+  outline: none;
+}
+
+.ax-remote-desktop-rdp-view.ax-remote-desktop-scale-viewport .ax-remote-desktop-rdp-canvas-stage {
+  @apply overflow-hidden;
+}
+
+.ax-remote-desktop-rdp-view.ax-remote-desktop-scale-viewport canvas {
+  @apply w-full;
+  @apply h-full;
+  object-fit: contain;
+}
+
+.ax-remote-desktop-vnc-toolbar {
+  @apply overflow-x-auto;
+}
+
+.ax-remote-desktop-vnc-toolbar .ax-remote-desktop-rdp-state {
+  min-width: 96px;
+  margin-right: auto;
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+}
+
+.ax-remote-desktop-vnc-toolbar label {
+  margin-left: 0;
+}
+
+.ax-remote-desktop-vnc-toolbar button[aria-pressed='true'] {
+  border-color: color-mix(in srgb, var(--ax-color-primary) 68%, var(--ax-color-border));
+  color: var(--ax-color-primary);
+}
+
+.ax-remote-desktop-vnc-view:has(.ax-remote-desktop-vnc-verification) {
+  grid-template-rows: 34px auto minmax(0, 1fr);
+}
+
+.ax-remote-desktop-vnc-verification {
+  z-index: var(--ax-layer-remote-desktop-remote-desktop-vnc-verification-z-index);
+  @apply flex;
+  @apply items-center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-bottom: var(--ax-border-remote-desktop-remote-desktop-vnc-verification-border-bottom);
+  background: var(--ax-color-remote-desktop-remote-desktop-vnc-verification-background);
+  color: var(--ax-color-remote-desktop-remote-desktop-vnc-verification-color);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-remote-desktop-vnc-verification span {
+  flex: 1;
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-remote-desktop-vnc-verification button {
+  min-height: 25px;
+  border: var(--ax-border-remote-desktop-remote-desktop-vnc-verification-button-border);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-remote-desktop-remote-desktop-vnc-verification-button-background);
+  color: inherit;
+}
+
+.ax-remote-desktop-vnc-canvas-stage > div {
+  @apply w-full;
+  @apply h-full;
+}
+
+.ax-remote-desktop-spice-toolbar .ax-remote-desktop-rdp-state {
+  margin-right: auto;
+}
+
+.ax-remote-desktop-spice-toolbar button[aria-pressed='true'] {
+  border-color: color-mix(in srgb, var(--ax-color-primary) 68%, var(--ax-color-border));
+  color: var(--ax-color-primary);
+}
+
+.ax-remote-desktop-spice-canvas-stage {
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.ax-remote-desktop-spice-canvas-stage > canvas {
+  @apply block;
+  flex: none;
+}
+
+.ax-remote-desktop-spice-canvas-stage.ax-remote-desktop-scale-viewport {
+  @apply items-center;
+  @apply justify-center;
+  @apply overflow-hidden;
+}
+
+.ax-remote-desktop-remote-desktop-root {
+  @apply relative;
+  @apply w-full;
+  @apply h-full;
+  @apply min-w-0;
+  @apply min-h-0;
+}
+.ax-remote-desktop-remote-desktop-outcome {
+  @apply fixed;
+  bottom: 32px;
+  right: 16px;
+  padding: 12px;
+  z-index: var(--ax-layer-remote-desktop-remote-desktop-remote-desktop-outcome-z-index);
+  background: var(--ax-color-surface-sunken);
+  border: 1px solid var(--ax-color-border);
+}
+.ax-remote-desktop-spin {
+  animation: ax-remote-desktop-remote-spin var(--ax-motion-spin) var(--ax-motion-easing-linear)
+    infinite;
+}
+@keyframes ax-remote-desktop-remote-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ax-remote-desktop-web-session-view {
+  @apply absolute;
+  inset: 0;
+  @apply grid;
+  @apply min-w-0;
+  @apply min-h-0;
+  grid-template-rows: 34px minmax(0, 1fr);
+  @apply overflow-hidden;
+  background: var(--ax-color-remote-desktop-remote-desktop-web-session-view-background);
+  color: var(--ax-color-text);
+}
+
+.ax-remote-desktop-web-session-view.ax-remote-desktop-hide-address-bar {
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.ax-remote-desktop-web-session-view:has(.ax-remote-desktop-web-session-notice) {
+  grid-template-rows: 34px auto minmax(0, 1fr);
+}
+
+.ax-remote-desktop-web-session-view.ax-remote-desktop-hide-address-bar:has(
+    .ax-remote-desktop-web-session-notice
+  ) {
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+.ax-remote-desktop-web-session-toolbar {
+  z-index: var(--ax-layer-remote-desktop-remote-desktop-web-session-toolbar-z-index);
+  @apply flex;
+  @apply min-w-0;
+  @apply items-center;
+  gap: 4px;
+  padding: 4px 7px;
+  border-bottom: 1px solid var(--ax-color-border);
+  background: var(--ax-color-remote-desktop-remote-desktop-web-session-toolbar-background);
+}
+
+.ax-remote-desktop-web-session-toolbar button,
+.ax-remote-desktop-web-session-notice button,
+.ax-remote-desktop-web-session-fallback button {
+  @apply inline-flex;
+  min-height: 25px;
+  @apply items-center;
+  @apply justify-center;
+  gap: 5px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-surface-raised);
+  color: inherit;
+}
+
+.ax-remote-desktop-web-session-toolbar button:disabled {
+  opacity: var(
+    --ax-opacity-remote-desktop-remote-desktop-web-session-toolbar-button-disabled-opacity
+  );
+}
+
+.ax-remote-desktop-web-session-toolbar .ax-remote-desktop-web-session-address {
+  min-width: 80px;
+  flex: 1;
+  justify-content: flex-start;
+  @apply overflow-hidden;
+  padding: 0 9px;
+  background: var(
+    --ax-color-remote-desktop-remote-desktop-web-session-toolbar-web-session-addres-110bd01
+  );
+  color: var(--ax-color-text-muted);
+  @apply text-left;
+}
+
+.ax-remote-desktop-web-session-address span {
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-remote-desktop-web-session-zoom {
+  @apply flex;
+  flex: none;
+}
+
+.ax-remote-desktop-web-session-zoom button {
+  min-width: 26px;
+  border-radius: var(--ax-radius-none);
+}
+
+.ax-remote-desktop-web-session-zoom button:first-child {
+  border-radius: var(
+    --ax-radius-remote-desktop-remote-desktop-web-session-zoom-button-first-child-bo-d327ded
+  );
+}
+
+.ax-remote-desktop-web-session-zoom button + button {
+  margin-left: -1px;
+}
+
+.ax-remote-desktop-web-session-zoom button:last-child {
+  border-radius: var(
+    --ax-radius-remote-desktop-remote-desktop-web-session-zoom-button-last-child-bor-6e66f04
+  );
+}
+
+.ax-remote-desktop-web-session-notice,
+.ax-remote-desktop-web-session-error {
+  z-index: var(
+    --ax-layer-remote-desktop-remote-desktop-web-session-notice-web-session-error-z-index
+  );
+  @apply flex;
+  @apply min-w-0;
+  @apply items-center;
+  gap: 7px;
+  padding: 5px 9px;
+  border-bottom: var(
+    --ax-border-remote-desktop-remote-desktop-web-session-notice-web-session-error-b-954b90b
+  );
+  background: var(
+    --ax-color-remote-desktop-remote-desktop-web-session-notice-web-session-error-b-bf0d77a
+  );
+  color: var(--ax-color-remote-desktop-remote-desktop-web-session-notice-web-session-error-color);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-remote-desktop-web-session-notice span {
+  @apply min-w-0;
+  flex: 1;
+  @apply overflow-hidden;
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-remote-desktop-web-session-error {
+  @apply absolute;
+  right: 8px;
+  bottom: 8px;
+  z-index: var(--ax-layer-remote-desktop-remote-desktop-web-session-error-z-index);
+  max-width: min(480px, calc(100% - 16px));
+  border: var(--ax-border-remote-desktop-remote-desktop-web-session-error-border);
+  border-radius: var(--ax-radius-compact);
+  background: var(--ax-color-remote-desktop-remote-desktop-web-session-error-background);
+  color: var(--ax-color-remote-desktop-remote-desktop-web-session-error-color);
+}
+
+.ax-remote-desktop-web-session-stage {
+  @apply relative;
+  @apply min-w-0;
+  @apply min-h-0;
+  @apply overflow-hidden;
+  background: var(--ax-color-remote-desktop-remote-desktop-web-session-stage-background);
+}
+
+.ax-remote-desktop-web-session-fallback,
+.ax-remote-desktop-web-session-auth {
+  @apply absolute;
+  inset: 0;
+  z-index: var(
+    --ax-layer-remote-desktop-remote-desktop-web-session-fallback-web-session-auth-z-index
+  );
+  @apply flex;
+  @apply items-center;
+  @apply justify-center;
+  @apply flex-col;
+  gap: 10px;
+  padding: 24px;
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text-muted);
+  @apply text-center;
+}
+
+.ax-remote-desktop-web-session-auth label {
+  @apply grid;
+  width: min(360px, 100%);
+  gap: 5px;
+  color: var(--ax-color-text);
+  @apply text-left;
+}
+
+.ax-remote-desktop-web-session-auth input {
+  @apply w-full;
+  min-height: 34px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-small);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+}
+
+.ax-remote-desktop-web-session-auth > button {
+  min-width: 100px;
+}
+
+.ax-remote-desktop-web-session-auth-error {
+  color: var(--ax-color-remote-desktop-remote-desktop-web-session-auth-error-color);
+}

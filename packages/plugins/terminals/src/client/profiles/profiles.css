@@ -1,0 +1,229 @@
+.ax-terminals-profiles-terminal-security-settings {
+  @apply grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 0;
+  padding: 12px;
+  border: var(--ax-border-terminals-profiles-terminal-security-settings-border);
+  border-radius: var(--ax-radius-control);
+}
+.ax-terminals-profiles-terminal-security-settings legend {
+  padding: 0 5px;
+  color: var(--ax-color-terminals-profiles-terminal-security-settings-legend-color);
+  font-size: var(--ax-font-size-caption);
+}
+.ax-terminals-profiles-terminal-security-settings .ax-terminals-profiles-hint {
+  grid-column: 1 / -1;
+}
+
+.ax-terminals-profiles-settings-item-terminal .ax-terminals-profiles-terminal-profile-settings {
+  @apply block;
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-profile-settings
+  > form {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-profile-settings
+  > form
+  > h3 {
+  order: 0;
+  @apply flex;
+  @apply items-center;
+  gap: 6px;
+  margin: 6px 0 0;
+  font-size: var(--ax-font-size-title-small);
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-default-profile-settings {
+  margin-bottom: 24px;
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-default-profile-settings
+  > h2 {
+  margin: 0 0 10px;
+  color: var(
+    --ax-color-terminals-profiles-settings-item-terminal-terminal-default-profile-s-6d21dd7
+  );
+  font-size: var(--ax-font-size-control);
+  font-weight: var(--ax-font-weight-emphasis-soft);
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-profile-settings
+  > form
+  > .ax-terminals-profiles-terminal-security-settings:first-of-type {
+  @apply contents;
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-profile-settings
+  > form
+  > .ax-terminals-profiles-terminal-security-settings:first-of-type
+  > legend {
+  @apply hidden;
+}
+
+.ax-terminals-profiles-settings-item-terminal .ax-terminals-profiles-terminal-setting-scrollback {
+  order: 10;
+  margin-top: 32px;
+}
+
+.ax-terminals-profiles-settings-item-terminal .ax-terminals-profiles-terminal-setting-renderer {
+  order: 11;
+}
+
+.ax-terminals-profiles-settings-item-terminal .ax-terminals-profiles-terminal-setting-font-size {
+  order: 12;
+}
+
+.ax-terminals-profiles-settings-item-terminal .ax-terminals-profiles-terminal-setting-font-family {
+  order: 13;
+}
+
+.ax-terminals-profiles-settings-item-terminal .ax-terminals-profiles-terminal-setting-term {
+  order: 2;
+}
+
+.ax-terminals-profiles-settings-item-terminal .ax-terminals-profiles-terminal-setting-advanced {
+  order: 14;
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-profile-settings
+  > form
+  > .ax-terminals-profiles-terminal-security-settings:last-of-type {
+  order: 18;
+}
+
+.ax-terminals-profiles-settings-item-terminal .ax-terminals-profiles-terminal-setting-profile {
+  order: 1;
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-profile-settings
+  > form
+  > .ax-terminals-profiles-modal-actions {
+  order: 30;
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-profile-settings
+  > .ax-terminals-profiles-surface.ax-terminals-profiles-list {
+  margin-top: 24px;
+}
+
+.ax-terminals-profiles-settings-item-terminal
+  .ax-terminals-profiles-terminal-recovery-settings-panel {
+  margin-top: 24px;
+}
+
+.ax-terminals-profiles-settings-item-terminal {
+  color: var(--ax-color-text);
+}
+.ax-terminals-profiles-settings-item-terminal,
+.ax-terminals-profiles-settings-item-terminal * {
+  @apply box-border;
+}
+.ax-terminals-profiles-stack {
+  @apply flex;
+  @apply flex-col;
+  gap: 12px;
+}
+.ax-terminals-profiles-surface {
+  padding: 16px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-surface-sunken);
+}
+.ax-terminals-profiles-list {
+  @apply grid;
+  gap: 7px;
+}
+.ax-terminals-profiles-list-row {
+  @apply flex;
+  @apply items-center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 9px 12px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+}
+.ax-terminals-profiles-list-row > div {
+  flex: 1;
+  @apply min-w-0;
+}
+.ax-terminals-profiles-list-row strong,
+.ax-terminals-profiles-list-row small {
+  @apply block;
+}
+.ax-terminals-profiles-list-row small,
+.ax-terminals-profiles-hint {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}
+.ax-terminals-profiles-modal-actions {
+  @apply flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.ax-terminals-profiles-check {
+  @apply flex;
+  @apply items-center;
+  gap: 8px;
+}
+.ax-terminals-profiles-check input {
+  width: auto;
+  @apply min-h-0;
+}
+.ax-terminals-profiles-settings-item-terminal label {
+  @apply grid;
+  gap: 6px;
+  font-size: var(--ax-font-size-control);
+}
+.ax-terminals-profiles-settings-item-terminal label.ax-terminals-profiles-check {
+  @apply flex;
+}
+.ax-terminals-profiles-full-field {
+  grid-column: 1 / -1;
+}
+.ax-terminals-profiles-primary {
+  background: var(--ax-color-primary);
+}
+
+/* Retain the original form's computed control box model in this owner. */
+.ax-terminals-profiles-settings-item-terminal input,
+.ax-terminals-profiles-settings-item-terminal select,
+.ax-terminals-profiles-settings-item-terminal textarea {
+  @apply w-full;
+  min-height: 34px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-canvas);
+  color: var(--ax-color-text);
+  padding: 7px 10px;
+  font: inherit;
+  font-size: var(--ax-font-size-control);
+}
+.ax-terminals-profiles-settings-item-terminal input::placeholder,
+.ax-terminals-profiles-settings-item-terminal textarea::placeholder {
+  color: var(--ax-color-field-placeholder);
+}
+.ax-terminals-profiles-settings-item-terminal input[type='checkbox'] {
+  width: auto;
+  @apply min-h-0;
+}
+.ax-terminals-profiles-settings-item-terminal input:focus-visible,
+.ax-terminals-profiles-settings-item-terminal select:focus-visible,
+.ax-terminals-profiles-settings-item-terminal textarea:focus-visible {
+  outline: 1px solid var(--ax-color-primary);
+  outline-offset: 1px;
+}

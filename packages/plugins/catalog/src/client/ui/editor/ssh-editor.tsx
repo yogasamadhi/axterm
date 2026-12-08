@@ -39,12 +39,11 @@ import {
   SSH_HMAC_OPTIONS,
 } from './ssh-fields.tsx';
 import type { CatalogModel } from '../../index.ts';
-import styles from './editor.module.css';
 const classes = (value: string) =>
   value
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-catalog-editor-${name}`)
     .join(' ');
 type HostFormTab = 'auth' | 'settings' | 'quickCommands' | 'triggers' | 'tunnels' | 'hops';
 type HostAuthType = Host['authType'];
@@ -114,7 +113,7 @@ export function SshBookmarkEditor({
   const [bookmarkTriggers, setBookmarkTriggers] = useState(activeEditingBookmark?.triggers ?? []);
   const [error, setError] = useState('');
   const [overwritePrompt, setOverwritePrompt] = useState<Host>();
-  const overwriteDecision = useRef<(value: boolean) => void>();
+  const overwriteDecision = useRef<(value: boolean) => void>(undefined);
   const cancelOverwrite = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     if (overwritePrompt) cancelOverwrite.current?.focus();
@@ -148,7 +147,7 @@ export function SshBookmarkEditor({
       CreateConnectionInput,
       'temporarySecret' | 'temporaryPassphrase' | 'temporaryCertificate' | 'connectionProfileId'
     >;
-  }>();
+  }>(undefined);
   const savingBookmark =
     saveState.status === 'running' ||
     saveState.status === 'uncertain' ||

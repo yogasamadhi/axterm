@@ -13,12 +13,11 @@ import {
 import type { ConfigurationClientActions } from '@axterm/plugin-api/configuration';
 import type { TerminalFactsModel } from '../facts.ts';
 import type { TerminalProfileCommands } from './commands.ts';
-import styles from './profiles.module.css';
 type Translator = TranslateNS<'terminals'>;
 const cx = (value: string) =>
   value
     .split(/\s+/u)
-    .map((name) => name + ' ' + (styles[name] ?? ''))
+    .map((name) => name + ' ' + `ax-terminals-profiles-${name}`)
     .join(' ');
 export function TerminalProfilesPanel({
   model,

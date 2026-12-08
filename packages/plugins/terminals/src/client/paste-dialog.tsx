@@ -3,8 +3,7 @@ import type {} from './locales.ts';
 import { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import type { TerminalPasteReview } from './paste.ts';
-import styles from './ui.module.css';
-const cx = (name: string) => name + ' ' + (styles[name] ?? '');
+const cx = (name: string) => name + ' ' + `ax-terminals-${name}`;
 /** Retained review behavior. Clipboard text stays in the owning renderer's bounded transient refs. */
 export function TerminalPasteDialog({
   t,

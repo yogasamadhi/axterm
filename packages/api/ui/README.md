@@ -1,7 +1,7 @@
 # @axterm/ui
 
 Public Slots, observable store contracts and selected Axterm browser controls.
-The package is ESM and targets React/ReactDOM 18.3.1. Host plugins may consume
+The package is ESM and targets React/ReactDOM 19.3.1. Host plugins may consume
 common contracts and types; browser controls belong to the Client face.
 
 ```tsx
@@ -43,14 +43,14 @@ export function ConnectionForm() {
 The platform provides one controls module and installs `controlsCssText` with the
 UI renderer's lifetime. Importing controls does not mutate the DOM or mount a React
 root. Contribute a component through your selected Slot; do not install another
-stylesheet or bundle React/Radix into a Client factory.
+DOM stylesheet or bundle another React instance into a Client factory. Plugins can register their own compiled CSS with the public Client styles API.
 
 Button accepts `primary`, `secondary`, `ghost` and `destructive` variants and
 `default`, `small` and `icon` sizes. Inputs, labels, textareas, Dialog, Select, Tabs
 and Tooltip forward their native/primitive refs and expose typed props. Use
 `asChild` for trigger/action composition. Supply localized titles, descriptions,
 labels and close actions; the shared package does not own feature translations.
-Dialogs and selects use portals, focus management and keyboard behavior from Radix.
+Dialogs and selects provide focus management, keyboard behavior and portal placement through Axterm controls. Styles compile with Tailwind CSS.
 Controls use application `--ax-*` theme tokens with standalone fallbacks.
 
 Business calls, state, credentials, IO and approvals remain in the owning plugin.

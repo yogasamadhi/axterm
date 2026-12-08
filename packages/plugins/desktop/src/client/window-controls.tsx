@@ -5,11 +5,11 @@ import type { PropsLocale } from '@axterm/ui';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@axterm/ui/controls';
 import { WindowControlsOwner } from './window-controls-owner.ts';
 import { dictionaries } from './window-control-locales.ts';
-import styles, { cssText } from './window-controls.module.css';
+import { cssText } from './window-controls.css';
 const cx = (value: string) =>
   value
     .split(/\s+/u)
-    .map((name) => `${name} ${styles[name] ?? ''}`)
+    .map((name) => `${name} ax-desktop-window-controls-${name}`)
     .join(' ');
 export function installWindowControls(ctx: Context): void {
   ctx.inject(

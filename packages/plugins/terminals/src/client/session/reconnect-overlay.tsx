@@ -2,9 +2,9 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Connection } from '@axterm/plugin-api/connections';
 import { RefreshCw, X } from 'lucide-react';
 import { terminalReconnectPresentation } from './reconnect.ts';
-import styles from './reconnect.module.css';
 import type { TranslateNS } from '@axterm/ui';
-const cx = (...names: string[]) => names.map((name) => name + ' ' + (styles[name] ?? '')).join(' ');
+const cx = (...names: string[]) =>
+  names.map((name) => name + ' ' + `ax-terminals-reconnect-${name}`).join(' ');
 
 export function TerminalReconnectOverlay({
   x,

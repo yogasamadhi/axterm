@@ -31,9 +31,8 @@ import type {
 } from '@axterm/ui/workspace';
 import type { Settings, WorkspaceLayoutMode } from '@axterm/plugin-api/configuration';
 import { type WorkspaceStore, paneCount } from './store.ts';
-import styles from './workspace.module.css';
 const cls = (...values: string[]) =>
-  values.map((value) => `${value} ${styles[value] ?? ''}`).join(' ');
+  values.map((value) => `${value} ax-workspace-${value}`).join(' ');
 type Text = Pick<PropsLocale<'workspace'>, 't'>;
 export const layoutChoices = ['c1', 'c2', 'r2', 'c3', 'r3', 'c2x2', 'c1r2', 'r1c2'] as const;
 const layoutLabels = [

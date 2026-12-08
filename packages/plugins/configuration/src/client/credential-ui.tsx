@@ -15,7 +15,6 @@ import {
   type CredentialCommandReceipt,
 } from '@axterm/plugin-api/saved-credentials';
 import type { SavedCredentialsModel } from './credentials.ts';
-import styles from './ui.module.css';
 /** Secret inputs live only in the current form element and its single submitted command. */
 export function SavedCredentialsPanel({
   model,
@@ -98,21 +97,21 @@ export function SavedCredentialsPanel({
   const ready = state.status === 'ready';
   return (
     <section
-      className={styles.group}
+      className={'ax-configuration-group'}
       aria-labelledby="configuration-credentials"
       data-configuration-credentials=""
     >
       <h2 id="configuration-credentials">{t('credentialsTitle')}</h2>
-      <p className={styles.hint}>{t('credentialsDescription')}</p>
+      <p className={'ax-configuration-hint'}>{t('credentialsDescription')}</p>
       {ready ? (
-        <ul className={styles.credentials}>
+        <ul className={'ax-configuration-credentials'}>
           {state.baseline.credentials.map((item) => (
             <li key={item.ref} data-credential-ref={item.ref}>
               <strong>{item.label}</strong>
               <span>{item.kind}</span>
               <span title={t('credentialCreatedAt')}>{item.createdAt}</span>
               <span title={t('credentialUpdatedAt')}>{item.updatedAt}</span>
-              <div className={styles.actions}>
+              <div className={'ax-configuration-actions'}>
                 <Button
                   disabled={busy || !!pending}
                   onClick={() => {
@@ -135,7 +134,7 @@ export function SavedCredentialsPanel({
                 </Button>
               </div>
               {deleting === item.ref && (
-                <div className={styles.actions}>
+                <div className={'ax-configuration-actions'}>
                   <Button
                     disabled={busy || !!pending}
                     onClick={() => void submit(() => model.remove(item.ref))}
@@ -211,7 +210,7 @@ export function SavedCredentialsPanel({
           maxLength={131072}
           disabled={!ready || busy || !!pending}
         />
-        <div className={styles.actions}>
+        <div className={'ax-configuration-actions'}>
           <Button type="submit" disabled={!ready || busy || !!pending}>
             {t(selected ? 'credentialReplace' : 'credentialCreate')}
           </Button>

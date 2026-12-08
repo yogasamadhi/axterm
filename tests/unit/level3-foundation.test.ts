@@ -1,4 +1,5 @@
 import { checkOperationMap } from '../../scripts/level3-operation-map.mjs';
+import { clientVersionErrors } from '../../scripts/client-platform.mjs';
 import { cp, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -19,6 +20,23 @@ afterEach(async () => {
 });
 
 describe('Level 3 migration foundation', () => {
+  it('rejects React runtime or type drift in independently loaded Client packages', () => {
+    const web = {
+      dependencies: { react: '19.3.1', 'react-dom': '19.3.1' },
+      devDependencies: { '@types/react': '19.3.3', '@types/react-dom': '19.3.0' },
+    };
+    const fixture = {
+      name: '@axterm/plugin-fixture',
+      peerDependencies: { react: '19.3.1' },
+      devDependencies: { '@types/react': '19.3.3' },
+    };
+    expect(clientVersionErrors(web, [fixture])).toEqual([]);
+    expect(
+      clientVersionErrors(web, [{ ...fixture, peerDependencies: { react: '18.3.1' } }]),
+    ).toEqual([
+      '@axterm/plugin-fixture peerDependencies.react must match the Web Client version 19.3.1',
+    ]);
+  });
   it('reserves the React root for the selected UI renderer', () => {
     const source = "import {createRoot} from 'react-dom/client'";
     expect(
@@ -213,7 +231,7 @@ describe('Level 3 migration foundation', () => {
         owner,
         'client',
       ),
-    ).toEqual([]);
+    ).toEqual(expect.arrayContaining([expect.stringContaining('Retired UI stack')]));
     expect(
       inspectLevel3Source(
         file,

@@ -1,8 +1,8 @@
-import styles, { cssText } from './files.module.css';
+import { cssText } from './files.css';
 export { cssText };
 export const cx = (value: string | undefined) =>
   (value ?? '')
     .split(/\s+/u)
     .filter(Boolean)
-    .map((name) => `${name} ${styles[name] ?? ''}`)
+    .map((name) => `${name} ax-files-${name}`)
     .join(' ');

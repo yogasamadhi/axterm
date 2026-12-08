@@ -1,0 +1,450 @@
+.ax-catalog-manager-host-filter-bar {
+  @apply flex;
+  @apply items-center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.ax-catalog-manager-group-strip {
+  @apply min-w-0;
+  flex: 1;
+  @apply flex;
+  gap: 4px;
+  margin: 0;
+  @apply overflow-x-auto;
+}
+
+.ax-catalog-manager-group-strip button {
+  min-height: 30px;
+  flex: 0 0 auto;
+  gap: 6px;
+  padding: 5px 9px;
+  border: 0;
+  color: var(--ax-color-text-muted);
+  background: transparent;
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-manager-group-strip button small {
+  color: var(--ax-color-text-disabled);
+  font-size: var(--ax-font-size-caption);
+}
+
+.ax-catalog-manager-group-strip button.ax-catalog-manager-active {
+  color: var(--ax-color-catalog-manager-group-strip-button-active-color);
+  background: var(--ax-color-surface-raised);
+}
+
+.ax-catalog-manager-host-search {
+  width: 250px;
+  height: 32px;
+  flex: 0 0 auto;
+  @apply flex;
+  @apply items-center;
+  gap: 7px;
+  padding: 0 9px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  color: var(--ax-color-text-disabled);
+  background: var(--ax-color-catalog-manager-host-search-background);
+}
+
+.ax-catalog-manager-host-search:focus-within {
+  border-color: var(--ax-color-catalog-manager-host-search-focus-within-border-color);
+}
+
+.ax-catalog-manager-host-search input {
+  @apply min-w-0;
+  min-height: 29px;
+  height: 29px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-manager-card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(390px, 1fr));
+  gap: 9px;
+}
+
+.ax-catalog-manager-host-card {
+  @apply min-w-0;
+  min-height: 76px;
+  gap: 13px;
+  padding: 12px 13px;
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-catalog-manager-host-card-background);
+  box-shadow: var(--ax-shadow-catalog-manager-host-card-box-shadow);
+}
+
+.ax-catalog-manager-host-card:hover,
+.ax-catalog-manager-host-card:focus-within {
+  border-color: var(--ax-color-catalog-manager-host-card-hover-host-card-focus-within-border-color);
+  background: var(--ax-color-catalog-manager-host-card-hover-host-card-focus-within-background);
+}
+
+.ax-catalog-manager-card-icon {
+  width: 39px;
+  height: 39px;
+  flex: 0 0 auto;
+  border: var(--ax-border-catalog-manager-card-icon-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-catalog-manager-card-icon-background);
+  color: var(--ax-color-primary);
+}
+
+.ax-catalog-manager-card-copy {
+  flex: 1;
+  @apply overflow-hidden;
+  gap: 4px;
+}
+
+.ax-catalog-manager-card-copy strong {
+  @apply flex;
+  @apply items-center;
+  gap: 6px;
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-heading);
+}
+
+.ax-catalog-manager-card-copy strong svg {
+  color: var(--ax-color-warning);
+}
+
+.ax-catalog-manager-card-copy strong .ax-catalog-manager-bookmark-title-color {
+  flex: 0 0 auto;
+  color: inherit;
+  font-size: var(--ax-font-size-body);
+  line-height: var(--ax-line-height-compact);
+}
+
+.ax-catalog-manager-card-copy span {
+  @apply overflow-hidden;
+  color: var(--ax-color-catalog-manager-card-copy-span-color);
+  font-size: var(--ax-font-size-small);
+  @apply text-ellipsis;
+  @apply whitespace-nowrap;
+}
+
+.ax-catalog-manager-card-copy small.ax-catalog-manager-connection-state {
+  @apply flex;
+  @apply items-center;
+  gap: 5px;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-caption);
+  text-transform: none;
+}
+
+.ax-catalog-manager-connection-state i {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--ax-radius-circle);
+  background: var(--ax-color-catalog-manager-connection-state-i-background);
+}
+
+.ax-catalog-manager-connection-state.ax-catalog-manager-ready {
+  color: var(--ax-color-catalog-manager-connection-state-ready-color) !important;
+}
+
+.ax-catalog-manager-connection-state.ax-catalog-manager-ready i {
+  background: var(--ax-color-primary);
+}
+
+.ax-catalog-manager-connection-state.ax-catalog-manager-failed {
+  color: var(--ax-color-danger) !important;
+}
+
+.ax-catalog-manager-connection-state.ax-catalog-manager-failed i {
+  background: var(--ax-color-danger);
+}
+
+.ax-catalog-manager-connection-state.ax-catalog-manager-connecting i,
+.ax-catalog-manager-connection-state.ax-catalog-manager-authenticating i,
+.ax-catalog-manager-connection-state.ax-catalog-manager-reconnecting i,
+.ax-catalog-manager-connection-state.ax-catalog-manager-resolving i {
+  background: var(--ax-color-warning);
+}
+
+.ax-catalog-manager-card-actions {
+  @apply flex;
+  flex: 0 0 auto;
+  gap: 5px;
+}
+
+.ax-catalog-manager-card-actions button:not(.ax-catalog-manager-connect-action) {
+  opacity: 0;
+}
+
+.ax-catalog-manager-host-card:hover .ax-catalog-manager-card-actions button,
+.ax-catalog-manager-host-card:focus-within .ax-catalog-manager-card-actions button {
+  opacity: 1;
+}
+
+.ax-catalog-manager-empty-state {
+  min-height: 220px;
+  border-color: var(--ax-color-border);
+  border-radius: var(--ax-radius-panel);
+  color: var(--ax-color-text-disabled);
+}
+
+.ax-catalog-manager-empty-state strong {
+  color: var(--ax-color-catalog-manager-empty-state-strong-color);
+  font-size: var(--ax-font-size-heading);
+}
+
+.ax-catalog-manager-empty-state span {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}
+
+.ax-catalog-manager-card-grid {
+  @apply grid;
+  gap: 7px;
+}
+.ax-catalog-manager-host-card {
+  @apply flex;
+  @apply items-center;
+  gap: 12px;
+  padding: 12px 13px;
+  border: var(--ax-border-catalog-manager-host-card-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-catalog-manager-host-card-background);
+}
+.ax-catalog-manager-host-card:hover {
+  border-color: var(--ax-color-catalog-manager-host-card-hover-border-color);
+  background: var(--ax-color-catalog-manager-host-card-hover-background);
+}
+.ax-catalog-manager-card-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-catalog-manager-card-icon-background);
+  color: var(--ax-color-catalog-manager-card-icon-color);
+  @apply grid;
+  @apply place-items-center;
+}
+.ax-catalog-manager-card-copy {
+  @apply grid;
+  gap: 3px;
+  @apply min-w-0;
+}
+.ax-catalog-manager-card-copy strong {
+  font-size: var(--ax-font-size-body);
+}
+.ax-catalog-manager-card-copy span {
+  font: var(--ax-font-catalog-manager-card-copy-span-font);
+  color: var(--ax-color-catalog-manager-card-copy-span-color);
+}
+.ax-catalog-manager-card-copy small {
+  color: var(--ax-color-catalog-manager-card-copy-small-color);
+  font-size: var(--ax-font-size-tiny);
+  text-transform: uppercase;
+}
+.ax-catalog-manager-card-actions {
+  margin-left: auto;
+}
+
+.ax-catalog-manager-workspace-sidebar {
+  color: var(--ax-color-text);
+  @apply min-w-0;
+}
+.ax-catalog-manager-workspace-sidebar,
+.ax-catalog-manager-workspace-sidebar * {
+  @apply box-border;
+}
+.ax-catalog-manager-panel-page {
+  @apply min-w-0;
+}
+.ax-catalog-manager-panel-heading {
+  @apply grid;
+  gap: 10px;
+}
+.ax-catalog-manager-panel-heading h1 {
+  font-size: var(--ax-font-size-title-small);
+}
+.ax-catalog-manager-panel-heading p {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}
+.ax-catalog-manager-toolbar {
+  @apply flex;
+  @apply flex-wrap;
+  gap: 4px;
+}
+.ax-catalog-manager-card-grid {
+  @apply grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+}
+.ax-catalog-manager-host-card {
+  @apply flex;
+  @apply flex-wrap;
+  @apply items-center;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+}
+.ax-catalog-manager-card-copy {
+  @apply grid;
+  flex: 1;
+  @apply min-w-0;
+  gap: 3px;
+  overflow-wrap: anywhere;
+}
+.ax-catalog-manager-card-copy strong {
+  font-size: var(--ax-font-size-control);
+}
+.ax-catalog-manager-card-copy span,
+.ax-catalog-manager-card-copy small {
+  font-size: var(--ax-font-size-body);
+  color: var(--ax-color-text-muted);
+}
+.ax-catalog-manager-card-actions {
+  @apply flex;
+  @apply flex-wrap;
+  gap: 4px;
+}
+.ax-catalog-manager-card-actions button {
+  min-height: 26px;
+  padding: 3px 5px;
+}
+.ax-catalog-manager-bookmark-manager-back {
+  @apply w-full;
+  @apply flex;
+  @apply items-center;
+  gap: 6px;
+}
+.ax-catalog-manager-empty-state {
+  padding: 20px 10px;
+  color: var(--ax-color-text-muted);
+  @apply text-center;
+}
+.ax-catalog-manager-spin {
+  animation: ax-catalog-manager-manager-spin var(--ax-motion-spin) var(--ax-motion-easing-linear)
+    infinite;
+}
+@keyframes ax-catalog-manager-manager-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ax-catalog-manager-explorerTitle {
+  @apply flex;
+  @apply items-center;
+  @apply justify-between;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: var(--ax-font-size-body);
+  color: var(--ax-color-text-muted);
+}
+.ax-catalog-manager-explorerTitle button {
+  padding: 3px 6px;
+  min-height: 24px;
+  font-size: var(--ax-font-size-body);
+}
+
+/* Frozen Axterm contextual manager rules formerly inherited from global chrome. */
+.ax-catalog-manager-workspace-sidebar {
+  padding: 16px 12px 0 16px;
+  background: var(--ax-color-canvas);
+}
+.ax-catalog-manager-workspace-sidebar :where(h1, h2, p) {
+  margin: 0;
+}
+.ax-catalog-manager-workspace-sidebar button {
+  @apply inline-flex;
+  @apply items-center;
+  @apply justify-center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 6px 10px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-soft);
+  background: var(--ax-color-surface-raised);
+  color: var(--ax-color-text);
+  font-size: var(--ax-font-size-control);
+  line-height: var(--ax-line-height-small);
+}
+.ax-catalog-manager-workspace-sidebar button:hover {
+  background: var(--ax-color-canvas);
+}
+.ax-catalog-manager-workspace-sidebar button.ax-catalog-manager-primary {
+  background: var(--ax-color-action-success);
+  color: var(--ax-color-on-action-success);
+  border-color: var(--ax-color-action-success-border);
+}
+.ax-catalog-manager-workspace-sidebar button.ax-catalog-manager-primary:hover {
+  background: var(--ax-color-action-success-hover);
+}
+.ax-catalog-manager-bookmark-manager-back {
+  width: auto;
+  gap: 4px;
+}
+.ax-catalog-manager-panel-page {
+  @apply w-full;
+  padding: 8px 0 20px;
+}
+.ax-catalog-manager-panel-heading {
+  @apply flex;
+  @apply flex-col;
+  @apply items-stretch;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.ax-catalog-manager-panel-heading small {
+  color: var(--ax-color-success);
+  font-size: var(--ax-font-size-caption);
+}
+.ax-catalog-manager-panel-heading h1 {
+  margin: 7px 0 6px;
+  font-size: var(--ax-font-size-title-small);
+  font-weight: var(--ax-font-weight-semibold);
+  letter-spacing: var(--ax-letter-spacing-normal);
+}
+.ax-catalog-manager-panel-heading p {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+  line-height: var(--ax-line-height-small);
+}
+.ax-catalog-manager-host-manager-toolbar {
+  @apply grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.ax-catalog-manager-host-manager-toolbar button {
+  @apply min-w-0;
+  @apply whitespace-normal;
+}
+.ax-catalog-manager-host-filter-bar {
+  @apply flex-col;
+  @apply items-stretch;
+  gap: 8px;
+}
+.ax-catalog-manager-host-search {
+  @apply w-full;
+}
+.ax-catalog-manager-empty-state {
+  min-height: 220px;
+  @apply grid;
+  @apply place-items-center;
+  align-content: center;
+  gap: 8px;
+  padding: 0;
+  border: 1px dashed var(--ax-color-border);
+  border-radius: var(--ax-radius-panel);
+  color: var(--ax-color-text-disabled);
+}
+.ax-catalog-manager-empty-state h2 {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-heading);
+  font-weight: var(--ax-font-weight-semibold);
+}
+.ax-catalog-manager-empty-state p {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+}

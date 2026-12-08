@@ -6,7 +6,7 @@ import type { PropsLocale } from '@axterm/ui';
 import type { SettingsModel } from './index.ts';
 import { BehaviorPreferenceCommands, type BehaviorPreferences } from './behavior-commands.ts';
 import dictionaries from './behavior-locales.json' with { type: 'json' };
-import styles, { cssText } from './behavior.module.css';
+import { cssText } from './behavior.css';
 declare module '@axterm/ui' {
   interface LocaleNamespaceMap {
     activityRail: keyof typeof railDictionaries.en;
@@ -14,7 +14,7 @@ declare module '@axterm/ui' {
   }
 }
 const cls = (...names: string[]) =>
-  names.map((name) => name + ' ' + (styles[name] ?? '')).join(' ');
+  names.map((name) => name + ' ' + `ax-configuration-behavior-${name}`).join(' ');
 export function installBehaviorPreferences(ctx: Context, model: SettingsModel): void {
   const commands = new BehaviorPreferenceCommands(model);
   ctx.effect(() => () => commands.close());

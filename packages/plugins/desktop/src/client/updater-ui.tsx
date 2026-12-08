@@ -6,11 +6,11 @@ import type { UpdaterAction, UpdaterStatus } from '@axterm/plugin-api/desktop';
 import type { DesktopUpdaterModel } from './updater-model.ts';
 import type { DesktopUpdateCommands } from './updater-commands.ts';
 import { dictionaries } from './updater-locales.ts';
-import styles, { cssText } from './updater.module.css';
+import { cssText } from './updater.css';
 const cx = (value: string) =>
   value
     .split(/\s+/u)
-    .map((name) => `${name} ${styles[name] ?? ''}`)
+    .map((name) => `${name} ax-desktop-updater-${name}`)
     .join(' ');
 type Translate = PropsLocale<'desktopUpdater'>['t'];
 const labels: Record<UpdaterStatus['state'], keyof typeof dictionaries.en> = {

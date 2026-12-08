@@ -15,9 +15,9 @@ import { CatalogTreeActions } from './tree/tree-actions.ts';
 import { BookmarkTreeUiStore } from './tree/tree-ui.tsx';
 import { CatalogSidebar, CatalogGroupOverlay } from './tree/sidebar.tsx';
 import { dictionaries } from './locales.ts';
-import { cssText as managerCss } from './manager/manager.module.css';
-import { cssText as treeCss } from './tree/bookmark-tree.module.css';
-import { cssText as editorCss } from './editor/editor.module.css';
+import { cssText as managerCss } from './manager/manager.css';
+import { cssText as treeCss } from './tree/bookmark-tree.css';
+import { cssText as editorCss } from './editor/editor.css';
 export function installCatalogWorkspace(ctx: Context, model: CatalogModel): void {
   ctx.inject(
     [

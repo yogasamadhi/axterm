@@ -1,0 +1,4 @@
+.ax-desktop-recovery-command {
+  overflow-wrap: anywhere;
+  @apply whitespace-pre-wrap;
+}

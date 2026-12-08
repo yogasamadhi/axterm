@@ -9,6 +9,7 @@ export {
 import { obj, str, unsafe } from '../../../vendor/pi/packages/schema/src/index.ts';
 import type { AgentMessage, AgentTool } from '../../../vendor/pi/packages/agent/src/types.ts';
 import type { Message } from '../../../vendor/pi/packages/ai/src/types.ts';
+import { registerLazyBedrockProvider } from '../../../vendor/pi/packages/ai/src/lazy-bedrock-provider.ts';
 import { builtinProviders } from '../../../vendor/pi/packages/ai/src/providers/all.ts';
 import { createModels } from '../../../vendor/pi/packages/ai/src/models.ts';
 export { cleanupSessionResources as cleanupPiSessionResources } from '../../../vendor/pi/packages/ai/src/session-resources.ts';
@@ -25,6 +26,7 @@ export function piSkills() {
   return skills.map((skill) => ({ ...skill }));
 }
 
+registerLazyBedrockProvider();
 const providers = builtinProviders();
 // Only APIs with a bounded desktop transport and a portable configuration contract.
 const supportedApis = new Set<string>([

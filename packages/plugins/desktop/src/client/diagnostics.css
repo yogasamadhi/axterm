@@ -1,0 +1,59 @@
+.ax-desktop-diagnostics-diagnostic-grid {
+  @apply grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 8px;
+}
+
+.ax-desktop-diagnostics-metric {
+  @apply grid;
+  @apply min-w-0;
+  gap: 7px;
+  padding: 13px;
+  border: var(--ax-border-desktop-diagnostics-metric-border);
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-desktop-diagnostics-metric-background);
+}
+.ax-desktop-diagnostics-metric span {
+  @apply min-w-0;
+  @apply overflow-hidden;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-tiny);
+  @apply text-ellipsis;
+  text-transform: uppercase;
+  letter-spacing: var(--ax-letter-spacing-caption-fixed);
+  @apply whitespace-nowrap;
+}
+.ax-desktop-diagnostics-metric strong {
+  font: var(--ax-font-desktop-diagnostics-metric-strong-font);
+  color: var(--ax-color-desktop-diagnostics-metric-strong-color);
+}
+
+.ax-desktop-diagnostics-settings-advanced-diagnostics {
+  margin-block: 24px;
+  @apply min-w-0;
+}
+
+.ax-desktop-diagnostics-settings-advanced-diagnostics > summary {
+  @apply cursor-pointer;
+  font-weight: var(--ax-font-weight-semibold);
+  min-height: 32px;
+  overflow-wrap: anywhere;
+}
+
+.ax-desktop-diagnostics-settings-diagnostics-content {
+  margin-top: 12px;
+  @apply min-w-0;
+}
+
+.ax-desktop-diagnostics-settings-diagnostics-content .ax-desktop-diagnostics-metric span {
+  @apply whitespace-normal;
+  overflow-wrap: anywhere;
+}
+
+.ax-desktop-diagnostics-surface {
+  padding: 16px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-surface-sunken);
+  box-shadow: var(--ax-shadow-desktop-diagnostics-surface-box-shadow);
+}

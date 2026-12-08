@@ -84,6 +84,10 @@ describe('independent source snapshot preparation', () => {
     await writeFile(join(source, 'vendor/pi/LICENSE'), 'MIT license\n');
     await mkdir(join(source, 'vendor/pi-auto-review/src/review'), { recursive: true });
     await writeFile(join(source, 'vendor/pi-auto-review/src/policy.ts'), 'pure policy\n');
+    await writeFile(
+      join(source, 'vendor/pi-auto-review/src/permission-facts.ts'),
+      'pure evidence normalization\n',
+    );
     await writeFile(join(source, 'vendor/pi-auto-review/LICENSE'), 'MIT license\n');
     await writeFile(join(source, 'vendor/pi-auto-review/src/index.ts'), 'unrelated extension\n');
     await writeFile(join(source, 'vendor/pi/.git'), 'gitdir: private-checkout\n');
@@ -138,6 +142,9 @@ describe('independent source snapshot preparation', () => {
     expect(existsSync(join(prepared.snapshotDirectory, 'vendor/pi/LICENSE'))).toBe(true);
     expect(
       existsSync(join(prepared.snapshotDirectory, 'vendor/pi-auto-review/src/policy.ts')),
+    ).toBe(true);
+    expect(
+      existsSync(join(prepared.snapshotDirectory, 'vendor/pi-auto-review/src/permission-facts.ts')),
     ).toBe(true);
     expect(existsSync(join(prepared.snapshotDirectory, 'vendor/pi-auto-review/LICENSE'))).toBe(
       true,

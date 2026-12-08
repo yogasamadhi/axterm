@@ -62,7 +62,7 @@ function GlobalProxyForm({
     [notice, setNotice] = useState(''),
     [error, setError] = useState('');
   const saving = useSyncExternalStore(workflow.subscribe, workflow.getSnapshot);
-  const test = useRef<AbortController>();
+  const test = useRef<AbortController>(undefined);
   useEffect(() => () => test.current?.abort(), []);
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();

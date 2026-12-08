@@ -1,0 +1,361 @@
+.ax-configuration-trigger {
+  width: 38px;
+  min-height: 38px;
+  border-radius: var(--ax-radius-none);
+  flex: 0 0 38px;
+  -webkit-app-region: no-drag;
+}
+.ax-configuration-dialog {
+  width: min(760px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  @apply overflow-y-auto;
+}
+.ax-configuration-group {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-panel);
+}
+.ax-configuration-group h2 {
+  margin: 0 0 16px;
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-semibold);
+}
+.ax-configuration-hint {
+  margin: 8px 0 18px;
+  font-size: var(--ax-font-size-control);
+  color: var(--ax-color-text-muted);
+  line-height: var(--ax-line-height-reading);
+}
+.ax-configuration-checkLabel {
+  min-height: 32px;
+  padding-block: 4px;
+  margin-block: 8px;
+  @apply flex;
+  @apply items-center;
+  gap: 8px;
+}
+.ax-configuration-check {
+  width: 16px;
+  min-height: 16px;
+  height: 16px;
+  padding: 0;
+  accent-color: var(--ax-color-primary);
+}
+.ax-configuration-notice {
+  min-height: 18px;
+  margin-bottom: 0;
+  color: var(--ax-color-text-muted);
+}
+.ax-configuration-notice[role='alert'] {
+  color: var(--ax-color-danger);
+}
+
+.ax-configuration-credentials {
+  list-style: none;
+  padding: 0;
+  max-height: 240px;
+  @apply overflow-y-auto;
+}
+.ax-configuration-credentials li {
+  @apply flex;
+  @apply flex-col;
+  gap: 6px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--ax-color-border);
+  overflow-wrap: anywhere;
+}
+.ax-configuration-credentials li span {
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+}
+.ax-configuration-actions {
+  @apply flex;
+  @apply flex-wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.ax-configuration-fileInput[hidden] {
+  @apply hidden;
+}
+
+.ax-configuration-syncForm {
+  border: 0;
+  padding: 0;
+  margin-top: 12px;
+  @apply grid;
+  gap: 8px;
+  @apply min-w-0;
+}
+.ax-configuration-syncResult {
+  @apply block;
+  @apply whitespace-pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 240px;
+  @apply overflow-auto;
+  font-size: var(--ax-font-size-control);
+}
+
+.ax-configuration-page {
+  @apply absolute;
+  inset: 0;
+  @apply min-h-0;
+}
+.ax-configuration-settingsLayout {
+  @apply absolute;
+  inset: 127px 20px 0;
+  @apply grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 36px;
+  @apply min-h-0;
+}
+.ax-configuration-settingsNavigation {
+  @apply flex;
+  @apply min-h-0;
+  @apply flex-col;
+  padding-top: 25px;
+  @apply overflow-y-auto;
+}
+.ax-configuration-settingsSearch {
+  @apply relative;
+  @apply block;
+  margin-bottom: 1px;
+}
+.ax-configuration-settingsSearch input {
+  @apply w-full;
+  height: 33px;
+  padding-block: 0;
+  padding-inline: 10px 38px;
+  border: 1px solid var(--ax-color-settings-input-border);
+  border-radius: var(--ax-radius-tiny);
+  background: var(--ax-color-settings-raised);
+  color: var(--ax-color-text);
+  font: inherit;
+}
+.ax-configuration-settingsSearch svg {
+  @apply absolute;
+  top: 9px;
+  inset-inline-end: 9px;
+  color: var(--ax-color-settings-text);
+  @apply pointer-events-none;
+}
+.ax-configuration-settingsNavigation > button {
+  @apply w-full;
+  height: 33px;
+  min-height: 33px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--ax-radius-none);
+  background: transparent;
+  color: var(--ax-color-text-strong);
+  font-size: var(--ax-font-size-subheading);
+  font-weight: var(--ax-font-weight-regular);
+  text-align: start;
+  transition: none;
+}
+.ax-configuration-settingsNavigation > button:hover,
+.ax-configuration-settingsNavigation > button.ax-configuration-active {
+  background: var(--ax-color-primary);
+  color: var(--ax-color-on-primary);
+}
+.ax-configuration-settingsContent {
+  @apply min-w-0;
+  @apply h-full;
+  margin: 0;
+  padding-block: 25px 40px;
+  padding-inline: 0 8px;
+  @apply overflow-auto;
+  overflow-wrap: anywhere;
+}
+.ax-configuration-page > .ax-configuration-settingsContent {
+  @apply absolute;
+  inset: 127px 20px 0;
+  height: auto;
+}
+.ax-configuration-settingsContent > .ax-configuration-group:first-child {
+  margin-top: 0;
+}
+.ax-configuration-page > .ax-configuration-notice:empty {
+  @apply hidden;
+}
+.ax-configuration-page > .ax-configuration-notice:not(:empty) {
+  @apply absolute;
+  inset: auto 20px 0;
+  z-index: var(--ax-layer-configuration-ui-page-notice-not-empty-z-index);
+  background: var(--ax-color-settings-canvas);
+}
+@media (max-width: 700px) {
+  .ax-configuration-settingsLayout {
+    grid-template-columns: minmax(100px, 27%) minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+
+.ax-configuration-panelHeading {
+  @apply flex;
+  @apply justify-between;
+  gap: 20px;
+  @apply items-center;
+  margin-bottom: 24px;
+}
+.ax-configuration-panelHeading small {
+  color: var(--ax-color-heading-eyebrow);
+  font: var(--ax-font-configuration-ui-panelheading-small-font);
+  letter-spacing: var(--ax-letter-spacing-brand-fixed);
+}
+.ax-configuration-panelHeading h1 {
+  margin: 7px 0 6px;
+  font-size: var(--ax-font-size-icon-large);
+  font-weight: var(--ax-font-weight-semibold);
+  letter-spacing: var(--ax-letter-spacing-heading-tight);
+}
+.ax-configuration-panelHeading p {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+}
+.ax-configuration-panelHeading[data-settings-frame-heading='terminal'] {
+  @apply absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  @apply overflow-hidden;
+  clip: rect(0, 0, 0, 0);
+  @apply whitespace-nowrap;
+  border: 0;
+}
+.ax-configuration-presentationSurface {
+  padding: 16px;
+  margin-block: 0 16px;
+  border: 1px solid var(--ax-color-border);
+  border-radius: var(--ax-radius-card-soft);
+  background: var(--ax-color-surface-sunken);
+  box-shadow: var(--ax-shadow-configuration-ui-presentationsurface-box-shadow);
+}
+.ax-configuration-presentationSurface header {
+  @apply flex;
+  @apply justify-between;
+  gap: 12px;
+  @apply items-center;
+}
+.ax-configuration-presentationSurface header small {
+  color: var(--ax-color-heading-eyebrow);
+  font-size: var(--ax-font-size-caption);
+  letter-spacing: var(--ax-letter-spacing-brand-fixed);
+}
+.ax-configuration-presentationSurface header h2 {
+  margin: 7px 0 6px;
+  font-size: var(--ax-font-size-dialog-title);
+}
+.ax-configuration-presentationSurface label {
+  @apply grid;
+  gap: 6px;
+  font-size: var(--ax-font-size-control);
+}
+.ax-configuration-presentationSurface .ax-configuration-checkLabel {
+  @apply flex;
+}
+.ax-configuration-presentationSurface [role='combobox'] {
+  @apply w-full;
+  height: 33px;
+  min-height: 33px;
+  background: var(--ax-color-settings-raised);
+  border: 1px solid var(--ax-color-settings-input-border);
+  border-radius: var(--ax-radius-compact);
+  font: inherit;
+}
+.ax-configuration-preferenceGroup {
+  @apply grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin-block: 24px;
+  @apply min-w-0;
+}
+.ax-configuration-preferenceGroup > h2 {
+  margin: 0;
+  font-size: var(--ax-font-size-title-small);
+  color: var(--ax-color-text);
+}
+
+.ax-configuration-presentationSurface .ax-configuration-hint {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-body);
+  line-height: var(--ax-line-height-relaxed);
+}
+.ax-configuration-presentationSurface header small {
+  color: var(--ax-color-text);
+  font: inherit;
+  font-size: var(--ax-font-size-small);
+  letter-spacing: normal;
+}
+.ax-configuration-presentationSurface header h2 {
+  margin: 0;
+  font: inherit;
+  font-weight: var(--ax-font-weight-medium);
+  font-size: var(--ax-font-size-subheading);
+  line-height: var(--ax-line-height-body-fixed);
+}
+.ax-configuration-presentationSurface label[for='application-language'] {
+  margin-bottom: 6px;
+}
+.ax-configuration-presentationSurface [role='combobox'] {
+  height: 34px;
+  min-height: 34px;
+  border-radius: var(--ax-radius-control);
+  background: var(--ax-color-control-hover);
+  color: var(--ax-color-text);
+  border-color: var(--ax-color-border);
+}
+.ax-configuration-presentationSurface.settings-privacy-panel {
+  margin-top: 0;
+}
+.ax-configuration-presentationSurface.settings-privacy-panel header h3 {
+  margin: 0;
+  color: var(--ax-color-text-muted);
+  font-size: var(--ax-font-size-control);
+}
+.ax-configuration-presentationSurface.settings-privacy-panel .ax-configuration-checkLabel {
+  font-size: var(--ax-font-size-control);
+}
+@media (max-width: 900px) {
+  .ax-configuration-presentationSurface header {
+    @apply flex-wrap;
+  }
+}
+
+.ax-configuration-presentationSurface {
+  margin-bottom: 0;
+}
+.ax-configuration-presentationSurface header h2,
+.ax-configuration-presentationSurface header h3,
+.ax-configuration-preferenceGroup > h2 {
+  font-weight: var(--ax-font-weight-medium);
+}
+.ax-configuration-presentationSurface [role='combobox'] {
+  @apply flex;
+  @apply justify-between;
+  text-align: start;
+  font-weight: var(--ax-font-weight-regular);
+  background: var(--ax-color-canvas);
+}
+.ax-configuration-presentationSurface [role='combobox'] > span:first-child {
+  @apply inline;
+}
+.ax-configuration-presentationSurface.settings-privacy-panel .ax-configuration-checkLabel {
+  min-height: 28px;
+  margin: 0;
+  padding: 0;
+}
+.ax-configuration-presentationSurface.settings-privacy-panel input[type='checkbox'] {
+  width: 13px;
+  height: 13px;
+  min-height: 13px;
+}
+
+.ax-configuration-page > .ax-configuration-secondaryContent {
+  right: 0;
+  padding: 0 20px 40px 0;
+}

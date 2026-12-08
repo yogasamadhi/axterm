@@ -58,10 +58,10 @@ describe('transition product copy', () => {
 
     const ordinaryRendererSources = [
       'packages/plugins/workspace/src/client/index.tsx',
-      'packages/plugins/catalog/src/client/ui/editor/editor.module.css',
-      'packages/plugins/catalog/src/client/ui/profiles/profiles.module.css',
+      'packages/plugins/catalog/src/client/ui/editor/editor.css',
+      'packages/plugins/catalog/src/client/ui/profiles/profiles.css',
       'packages/plugins/files/src/client/ui/file-selection-model.ts',
-      'packages/plugins/catalog/src/client/ui/import.module.css',
+      'packages/plugins/catalog/src/client/ui/import.css',
       'packages/plugins/terminals/src/client/rendering/key-input.ts',
       'packages/plugins/terminals/src/client/rendering/timestamp.ts',
     ];

@@ -9,8 +9,8 @@ import {
   connectionHistoryRelativeTime,
   connectionHistoryTarget,
 } from './history-model.ts';
-import styles from './history.module.css';
-const cx = (...names: string[]) => names.map((name) => `${name} ${styles[name] ?? ''}`).join(' ');
+const cx = (...names: string[]) =>
+  names.map((name) => `${name} ax-catalog-history-${name}`).join(' ');
 import { useI18n } from './i18n.tsx';
 
 export function HistoryPanel({
