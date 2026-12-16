@@ -74,7 +74,11 @@ const input = (runId = 'run') =>
   });
 
 it('loads bundled Bedrock code and sends a request through the AWS SDK', async () => {
-  const requests: Array<{ method?: string; url?: string; authorization?: string }> = [];
+  const requests: Array<{
+    method: string | undefined;
+    url: string | undefined;
+    authorization: string | undefined;
+  }> = [];
   const endpoint = await server((request, response) => {
     requests.push({
       method: request.method,

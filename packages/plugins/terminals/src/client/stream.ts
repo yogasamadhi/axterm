@@ -4,7 +4,11 @@ import {
   terminalControlSchema,
   type TerminalServerControl,
 } from '@axterm/plugin-api/terminals';
-import type { ConnectionHandle, ConnectionWebSocket } from '@axterm/infra-connection/client';
+import {
+  sendConnectionBytes,
+  type ConnectionHandle,
+  type ConnectionWebSocket,
+} from '@axterm/infra-connection/client';
 import { TerminalOutputConsumer, type TerminalOutputMetrics } from './terminal-output-consumer.ts';
 import {
   decodeTerminalMessage,
@@ -66,7 +70,7 @@ export class TerminalStream {
         get bufferedAmount() {
           return socket.bufferedAmount ?? 0;
         },
-        send: (data) => socket.send(data),
+        send: (data) => sendConnectionBytes(socket, data),
       },
       (issue) => this.notifyIssue(issue),
     );

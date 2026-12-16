@@ -9,7 +9,11 @@ export async function buildLevel3Shell(root = resolve(import.meta.dirname, '..')
   const desktop = join(root, 'apps/desktop');
   const shellCheck = spawnSync(
     process.execPath,
-    [join(root, 'node_modules/typescript/bin/tsc'), '-p', join(desktop, 'tsconfig.shell.json')],
+    [
+      join(root, 'node_modules/@typescript/native/bin/tsc'),
+      '-p',
+      join(desktop, 'tsconfig.shell.json'),
+    ],
     { stdio: 'inherit' },
   );
   if (shellCheck.status !== 0) throw new Error('Strict Desktop shell check failed');

@@ -1,4 +1,5 @@
 import { expect, it } from 'vitest';
+import { sendConnectionBytes } from '../../packages/infra/connection/src/client/socket.ts';
 import {
   StreamInbox,
   ClientUplinkQueue,
@@ -8,6 +9,24 @@ import {
   MAX_REMOTE_BUFFER_BYTES,
   MAX_REMOTE_QUEUED_FRAMES,
 } from '../../packages/api/plugin-api/src/stream-protocol.ts';
+
+it.each([ArrayBuffer, SharedArrayBuffer])(
+  'sends only the WebSocket byte view backed by %p',
+  (BackingBuffer) => {
+    const bytes = new Uint8Array(new BackingBuffer(4));
+    bytes.set([1, 2, 3, 4]);
+    sendConnectionBytes(
+      {
+        send(data) {
+          expect(data).toEqual(Uint8Array.of(2, 3));
+          if (typeof data === 'string') throw new Error('expected binary data');
+          expect(data.buffer).toBeInstanceOf(ArrayBuffer);
+        },
+      },
+      bytes.subarray(1, 3),
+    );
+  },
+);
 
 it.each(['bytes', 'frames'] as const)(
   'fails and discards a stalled Client downlink by %s, then rejects later frames',

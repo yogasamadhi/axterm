@@ -7,6 +7,39 @@ import { buildCommandLine } from '../../packages/infra/win32-process/src/process
 import { parseWindowsStartRequest } from '../../packages/infra/subprocess-local/src/runner-protocol.ts';
 import { spawnSubprocess } from '../../packages/infra/subprocess-local/src/spawn.ts';
 import LocalSubprocess from '../../packages/infra/subprocess-local/src/index.ts';
+import { workspaceExecutionFacts } from '../../packages/plugins/ai/src/adapters/workspace-command.ts';
+
+it('selects the packaged Windows PowerShell and preserves its script through argv', () => {
+  const workspace = {
+    terminalId: 'local',
+    terminalKind: 'local',
+    workspaceDirectory: 'C:\\selected folder',
+    commandDirectory: 'C:\\selected folder',
+    execution: 'local',
+  } as const;
+  const bundled = 'C:\\Program Files\\Axterm\\powershell\\pwsh.exe';
+  const comSpec = 'C:\\Windows\\System32\\cmd.exe';
+  const command = '[Console]::Write("引号 & spaces")\nexit 37';
+  const facts = workspaceExecutionFacts(command, workspace, 'win32', comSpec, bundled);
+  expect(facts).toMatchObject({ shell: 'PowerShell', executable: bundled, command });
+  expect(facts.arguments?.slice(0, -1)).toEqual([
+    '-NoLogo',
+    '-NoProfile',
+    '-NonInteractive',
+    '-EncodedCommand',
+  ]);
+  expect(Buffer.from(facts.arguments!.at(-1)!, 'base64').toString('utf16le')).toBe(command);
+  expect(workspaceExecutionFacts('dir', workspace, 'win32', comSpec, '.\\pwsh.exe')).toMatchObject({
+    shell: 'cmd.exe',
+    executable: comSpec,
+    arguments: ['/d', '/s', '/c', '"dir"'],
+  });
+  expect(workspaceExecutionFacts('pwd', workspace, 'darwin', comSpec, bundled)).toMatchObject({
+    shell: '/bin/sh',
+    executable: '/bin/sh',
+    arguments: ['-c', 'pwd'],
+  });
+});
 
 it('preserves the reviewed CMD/PowerShell payload verbatim while keeping normal argv escaping as the default', () => {
   const program = 'C:\\Program Files\\owned\\cmd.exe';

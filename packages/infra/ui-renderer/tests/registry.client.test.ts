@@ -9,7 +9,6 @@
  */
 import { Context } from '@deepseek-ai/cordis';
 import { describe, expect, it, vi } from 'vitest';
-import type { FC } from 'react';
 import { StaleAuthorizationError } from '@axterm/ui';
 import type { ScopedStandardSourceBinding, SlotRendererHost, Slots } from '@axterm/ui';
 import { SlotRegistry } from '../src/client/registry.ts';
@@ -24,7 +23,7 @@ declare module '@axterm/ui' {
   }
 }
 
-const C: FC<object> = () => null;
+const C = (): null => null;
 
 /**
  * Register/install/renderSlot through a type-erased view: the typed register
@@ -474,7 +473,9 @@ describe('declaration injection', () => {
       name: 'active-injection',
       inject: ['slots'],
       apply: (ctx: Context) => {
-        ctx.slots.inject('t.host', () => ctx.slots.register({ name: 't.host' }, C));
+        ctx.slots.inject('t.host', () =>
+          ctx.slots.register({ name: 't.host', inject: () => ({}) }, C),
+        );
       },
     });
     await activeFiber.await();
@@ -670,12 +671,14 @@ describe('declaration injection', () => {
     );
     const componentA = (): null => null;
     const componentB = (): null => null;
-    const mount = (name: string, component: FC<object>) =>
+    const mount = (name: string, component: () => null) =>
       bench.ctx.plugin({
         name,
         inject: ['slots'],
         apply: (ctx: Context) => {
-          ctx.slots.inject('t.host', () => ctx.slots.register({ name: 't.host' }, component));
+          ctx.slots.inject('t.host', () =>
+            ctx.slots.register({ name: 't.host', inject: () => ({}) }, component),
+          );
         },
       });
     const first = mount('replacement-a', componentA);

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Prepared independent source snapshot, excluding this review ledger",
-  "sourceScopeSha256": "5d36bac1deb852291e843c04acd4b2125e50878ef14599e554cd4632ecb0a2e2",
+  "sourceScopeSha256": "2536271556bebe46c19a3b4e574b05ed35d92db39d8ebaf00b6baa25a5a8b4bb",
   "limitations": [
     "A path and byte hash identify review scope; they do not establish authorship, license, rights or package inclusion.",
     "Git author metadata and prospective contribution rules do not grant retrospective permission for these bytes.",
@@ -3212,8 +3212,8 @@
     {
       "file": {
         "path": "package.json",
-        "bytes": 16381,
-        "sha256": "fcbd3a3444a746d4afa6f63d799f135d24a1b127718d5fdc0587debbc4be08c0"
+        "bytes": 16459,
+        "sha256": "c59b115fd6499a014a88e02b42551c4b24fa41d1e8582d963ce8b3266445b874"
       },
       "review": {
         "status": "pending",
@@ -5912,8 +5912,8 @@
     {
       "file": {
         "path": "packages/api/ui/tests/type-chain.client.test.tsx",
-        "bytes": 19676,
-        "sha256": "350f0bfcd9908f0c8ed7d1fa82130c91c161131979763de0aa9a22a148895114"
+        "bytes": 19684,
+        "sha256": "dcf3c189a96538598698eeff8111b241f805ab2571ffee703eadae34cbd58b41"
       },
       "review": {
         "status": "pending",
@@ -8592,8 +8592,8 @@
     {
       "file": {
         "path": "packages/infra/connection/src/client/index.ts",
-        "bytes": 14607,
-        "sha256": "f6393954b97d99240f0ca4bd6ab8ae6e9f17576ae8a7e3888cc77dadbcbacd39"
+        "bytes": 14658,
+        "sha256": "91a9d60dc3dd00ce575841cafb593249b28e4adb5e2c902f36e042ed8260d2d6"
       },
       "review": {
         "status": "pending",
@@ -8652,8 +8652,8 @@
     {
       "file": {
         "path": "packages/infra/connection/src/client/socket.ts",
-        "bytes": 2908,
-        "sha256": "ca2c10f7373a431518278f5741638ee7c363e94a4cdc5e52aad1f6704c9634ed"
+        "bytes": 3229,
+        "sha256": "0570fd564a6f104ca32b0b13e36e03fc15722df5698fd5155fc4bfafc0047d2f"
       },
       "review": {
         "status": "pending",
@@ -13192,8 +13192,8 @@
     {
       "file": {
         "path": "packages/infra/typert-loader/package.json",
-        "bytes": 687,
-        "sha256": "3250c10026dcb55e309dd46513b2776e0246257888f0abbd724b6e187f5e10a5"
+        "bytes": 765,
+        "sha256": "520906aa929b468799702ad2eba12ea7324b97dda89700bd61ef0840201a8cdb"
       },
       "review": {
         "status": "pending",
@@ -13792,8 +13792,8 @@
     {
       "file": {
         "path": "packages/infra/ui-renderer/tests/registry.client.test.ts",
-        "bytes": 42589,
-        "sha256": "fa3218b331c43b1bc895e7b427407040d8dc629c92320c6d9b47a7d846a80804"
+        "bytes": 42634,
+        "sha256": "cdd140732da12460024d0c4250e01960b2d64a897c0bb2db19d763ed2d336e62"
       },
       "review": {
         "status": "pending",
@@ -15352,8 +15352,8 @@
     {
       "file": {
         "path": "packages/plugins/ai/src/adapters/workspace-command.ts",
-        "bytes": 6414,
-        "sha256": "137753e491dafb70b7c5e600021c69405549cb54b5134dd5456ba79bb53509ed"
+        "bytes": 7629,
+        "sha256": "052402571de6ffda0b2c2e5328bb09262bb95211fdb71b473b26f5415bde9dee"
       },
       "review": {
         "status": "pending",
@@ -15372,8 +15372,8 @@
     {
       "file": {
         "path": "packages/plugins/ai/src/application/ai-context.ts",
-        "bytes": 9236,
-        "sha256": "27d3cc64582c9ea69f1a6e0e07f60c621ade66a7d1dbd779c43e45746dd98d1d"
+        "bytes": 9461,
+        "sha256": "d221b17b3411815ee75d61b2bcc16cd5b59f762ae5965a089820c004bd48b057"
       },
       "review": {
         "status": "pending",
@@ -15392,8 +15392,8 @@
     {
       "file": {
         "path": "packages/plugins/ai/src/application/ai-service.ts",
-        "bytes": 61999,
-        "sha256": "3df6614db1b55c24d52b715da484c95a3dab2f9450255c5ff88326f42b43a0b6"
+        "bytes": 62086,
+        "sha256": "09461e42a8e71698143e0e5bbd7f4fc6b7855ca9ca65357a6da5f15a57838dcd"
       },
       "review": {
         "status": "pending",
@@ -15452,8 +15452,8 @@
     {
       "file": {
         "path": "packages/plugins/ai/src/application/ai-workspace-service.ts",
-        "bytes": 5017,
-        "sha256": "dea15795a18508c1b01ab97e5bb89b04fafffba85fce1ea9000257fa0bea4ecb"
+        "bytes": 5170,
+        "sha256": "fa36e61bad4c549fde25b97685d508c95b5dcf23301e11cfce2b99bdba013ba3"
       },
       "review": {
         "status": "pending",
@@ -27252,8 +27252,8 @@
     {
       "file": {
         "path": "packages/plugins/remote-desktop/src/client/stream.ts",
-        "bytes": 2619,
-        "sha256": "0185fb7a3ffaa3df7f2f74f740436f4007e6846d4171a0fe69b5aa5a33ab9f0e"
+        "bytes": 2668,
+        "sha256": "29dc57946afc605af2d326e559fb1f51a2b993af75e3ba7bb1c99eb2fb750fe4"
       },
       "review": {
         "status": "pending",
@@ -27512,8 +27512,8 @@
     {
       "file": {
         "path": "packages/plugins/remote-desktop/src/client/ui/vendor-sockets.ts",
-        "bytes": 7945,
-        "sha256": "f81edc264280ca9c0b4feed9255ffc5a8ded7a8f1e3c90a413be107a996a5e09"
+        "bytes": 7994,
+        "sha256": "0f511461ec91fd69a089f3d702a7824229d2c13d78235ee3e3fcbe8816066470"
       },
       "review": {
         "status": "pending",
@@ -30232,8 +30232,8 @@
     {
       "file": {
         "path": "packages/plugins/terminals/src/client/stream.ts",
-        "bytes": 7962,
-        "sha256": "33ea1f79e8453f9a6724fe1c3c3d04a099a6a98646e4c9b5c7257f9742a8c2a2"
+        "bytes": 8011,
+        "sha256": "436a38bfc0917e6862f640ab07c416104c258a6a706dc79be623ec7e5a5519ad"
       },
       "review": {
         "status": "pending",
@@ -33572,8 +33572,8 @@
     {
       "file": {
         "path": "pnpm-lock.yaml",
-        "bytes": 321594,
-        "sha256": "fc3ed65169659e5aed55f614f117079f664182c28dbaa52c3c598065e529e944"
+        "bytes": 330004,
+        "sha256": "8e58558ce9ebfd520b8fc89ba13ac2b41bb14376a3906d1d3718106f723af32c"
       },
       "review": {
         "status": "pending",
@@ -33672,8 +33672,8 @@
     {
       "file": {
         "path": "scripts/build-dsh-framework.mjs",
-        "bytes": 2798,
-        "sha256": "fc3647bffe3883c953e465f1c4106c749dd00a7b8103009bd5953d4c26c474d1"
+        "bytes": 2806,
+        "sha256": "799a6a6405bdfec54f9eb5ff9813a7a116a4d42ee6af762c1b4f702fb5227d0e"
       },
       "review": {
         "status": "pending",
@@ -33712,8 +33712,8 @@
     {
       "file": {
         "path": "scripts/build-level3-shell.mjs",
-        "bytes": 2200,
-        "sha256": "1ee5d1e58670555bf9650f68519d267a372863306aa64322bb18d1e0f9e002d5"
+        "bytes": 2233,
+        "sha256": "f546785b51958b5219662cf0ecbe62daa6532985cdb189aa2562311b1d1582af"
       },
       "review": {
         "status": "pending",
@@ -33732,8 +33732,8 @@
     {
       "file": {
         "path": "scripts/build-level3.mjs",
-        "bytes": 15987,
-        "sha256": "553d8c2e433a9f698f8192ab60ee2ab4e60dc8a0aa5816e7d4110b9b0df71cbb"
+        "bytes": 16052,
+        "sha256": "42d094b04452281e91c85f98c30bc60b1718c5e8d81e69669b87ec04082d3cf6"
       },
       "review": {
         "status": "pending",
@@ -35932,8 +35932,8 @@
     {
       "file": {
         "path": "scripts/terminal-pi/powershell.mjs",
-        "bytes": 2928,
-        "sha256": "80adfd3c8675eedf2a3ae2d7f21c3d126781a855d34ed5ef119fdbd595587dee"
+        "bytes": 3126,
+        "sha256": "163cfcfe81fe2c96389e8fcc784b110c5cca5817cad8f00e780b362ea3614857"
       },
       "review": {
         "status": "pending",
@@ -36132,8 +36132,8 @@
     {
       "file": {
         "path": "scripts/typecheck.mjs",
-        "bytes": 3282,
-        "sha256": "a3bc0612dc426c275e35a609255029f994863c878b0129f3fc664de083accb50"
+        "bytes": 3311,
+        "sha256": "a46cdffb0a3aa6d5e02eea4b5a4e7a9a2da9430201caa5192c1b3e4682b24fa8"
       },
       "review": {
         "status": "pending",
@@ -38912,8 +38912,8 @@
     {
       "file": {
         "path": "tests/integration/level3-ai-application.test.ts",
-        "bytes": 34077,
-        "sha256": "9e8bbff0ed7d016437133530bbfc04698414d0c69106830dea1e37d94f8be28a"
+        "bytes": 35058,
+        "sha256": "ba5d8ea76e1f9ae0647b97e2a6acd1139219d38f703b60bd2722e89d9f54d0f5"
       },
       "review": {
         "status": "pending",
@@ -39332,8 +39332,8 @@
     {
       "file": {
         "path": "tests/integration/level3-ai-workspace-command.test.ts",
-        "bytes": 3294,
-        "sha256": "859070cc60617d38ba34a0e00bebe3ea4701db6a5b19fd817bad948d8d7047e0"
+        "bytes": 4432,
+        "sha256": "398333a668626d5ed4ae87bc67aa74033f811751b93028bb7485be06a3fd2726"
       },
       "review": {
         "status": "pending",
@@ -41432,8 +41432,8 @@
     {
       "file": {
         "path": "tests/integration/level3-native-package-materials.test.ts",
-        "bytes": 9184,
-        "sha256": "311e8e36ae02f6bbd019a4802e845af8f9049bc53df03022cbf30d9fe88b6857"
+        "bytes": 9225,
+        "sha256": "0bf2799bb2419fa22d4a770973d22a42926bf30d44e807d42f2b27396e258859"
       },
       "review": {
         "status": "pending",
@@ -41592,8 +41592,8 @@
     {
       "file": {
         "path": "tests/integration/level3-pi-engine.test.ts",
-        "bytes": 23920,
-        "sha256": "bd4bbda8fbaedb3d84fdb16317b493a9f54794f1af865a97dd74211bd7161602"
+        "bytes": 23968,
+        "sha256": "427cc35677abe61d9f2ca6b47e04bacb69637e7697f3198a2ec8139dc39ba946"
       },
       "review": {
         "status": "pending",
@@ -41712,8 +41712,8 @@
     {
       "file": {
         "path": "tests/integration/level3-plugin-api-package.test.ts",
-        "bytes": 37820,
-        "sha256": "de6757f70a7d5a48794a161b5ffd2c6b4943c84a693115de2cc213a78b3b3bde"
+        "bytes": 37828,
+        "sha256": "e4c9d491b25aeca4c7e04b19d75ce8809d1e9a15320dacb1ad331d51d90dcb73"
       },
       "review": {
         "status": "pending",
@@ -47872,8 +47872,8 @@
     {
       "file": {
         "path": "tests/unit/level3-stream-budgets.test.ts",
-        "bytes": 2946,
-        "sha256": "ee3711d16de7ae3ffcd987dc24ae6025c825351656177b4379d165f07c7a2d78"
+        "bytes": 3553,
+        "sha256": "7e55ef48f7f0c042f18aead12b98869f856b2d3ed15842d8789fed29793400ba"
       },
       "review": {
         "status": "pending",
@@ -48912,8 +48912,8 @@
     {
       "file": {
         "path": "tests/unit/level3-workspace-command-quoting.test.ts",
-        "bytes": 3899,
-        "sha256": "c1cc44618591dc200416c5d2474464bb712ec971f48abcd4ea27b8ca24b77bb5"
+        "bytes": 5271,
+        "sha256": "1ac399cf3b73005ea32f204ee97d35619a2448e0147b9406d3a83ae4fdd1cd40"
       },
       "review": {
         "status": "pending",

@@ -327,8 +327,8 @@ describe('terminal-design type chain', () => {
       );
 
       // renderSlot key set ⊄ children declaration.
-      // @ts-expect-error component renderSlot keys exceed the declaration
       core.register(
+        // @ts-expect-error component renderSlot keys exceed the declaration
         { name: 'chain.frame', children: { 'chain.side': { kind: 'single', scope: 'root' } } },
         Over,
       );
@@ -338,8 +338,8 @@ describe('terminal-design type chain', () => {
       core.register({ name: 'chain.frame' }, NoDecl);
 
       // children declared but component consumes no renderSlot.
-      // @ts-expect-error children declared, component consumes no renderSlot
       core.register(
+        // @ts-expect-error children declared, component consumes no renderSlot
         { name: 'chain.frame', children: { 'chain.side': { kind: 'single', scope: 'root' } } },
         Blind,
       );
@@ -375,8 +375,8 @@ describe('terminal-design type chain', () => {
       // Drifted chain component: demands a matched shape the selector cannot
       // supply (NoInfer pins M to the select return — the component position
       // must not widen it).
-      // @ts-expect-error component matched prop drifts from the select return
       core.register(
+        // @ts-expect-error component matched prop drifts from the select return
         {
           name: 'chain.takeover',
           select: ({ items }: { items: readonly Item[] }) =>
@@ -386,8 +386,8 @@ describe('terminal-design type chain', () => {
       );
 
       // select must return M | null, not undefined (find() must be coalesced).
-      // @ts-expect-error select may not return undefined
       core.register(
+        // @ts-expect-error select may not return undefined
         {
           name: 'chain.takeover',
           select: ({ items }: { items: readonly Item[] }) => items.find((i) => i.kind === 'q'),

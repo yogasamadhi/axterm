@@ -1,5 +1,9 @@
 import { idSchema } from '@axterm/plugin-api/catalog';
-import type { ConnectionHandle, ConnectionWebSocket } from '@axterm/infra-connection/client';
+import {
+  sendConnectionBytes,
+  type ConnectionHandle,
+  type ConnectionWebSocket,
+} from '@axterm/infra-connection/client';
 import { REMOTE_DESKTOP_STREAM_PATH } from '@axterm/plugin-api/remote-desktop';
 const MAX_FRAME = 4 * 1024 * 1024;
 const MAX_BUFFER = 8 * 1024 * 1024;
@@ -38,7 +42,7 @@ export class RemoteDesktopStream {
     )
       return false;
     try {
-      this.socket.send(bytes);
+      sendConnectionBytes(this.socket, bytes);
       return true;
     } catch {
       this.dispose();

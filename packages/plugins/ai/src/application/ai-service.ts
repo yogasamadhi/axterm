@@ -446,6 +446,7 @@ export class AiService {
     return buildAiModelContext({
       skillInstructions: this.models.skillInstructions(input.useCase),
       ...(input.workspace ? { workspaceContext: JSON.stringify(input.workspace) } : {}),
+      workspaceShell: input.workspace && this.workspaces?.localShell(input.workspace),
       prompt: input.prompt,
       context: input.context,
       useCase: input.useCase,

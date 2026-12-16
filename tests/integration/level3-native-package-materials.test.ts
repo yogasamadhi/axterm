@@ -60,7 +60,7 @@ it.skipIf(!result)(
     const originalLicenseFiles = (await readdir(resolve('licenses'))).sort();
     const expectedLicenseFiles = [...originalLicenseFiles];
     if (process.platform === 'darwin') {
-      const bash = inventory.bundledBash;
+      const bash = 'bundledBash' in inventory ? inventory.bundledBash : undefined;
       if (!bash) throw new Error('macOS desktop package is missing its bundled Bash record');
       expectedLicenseFiles.push(basename(bash.license), basename(bash.source));
       const notices = [

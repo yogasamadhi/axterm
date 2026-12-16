@@ -652,7 +652,7 @@ async function compile(name: string): Promise<void> {
   const { root, environment } = fixture;
   await execute(
     process.execPath,
-    [resolve('node_modules/typescript/bin/tsc'), '-p', join(root, name)],
+    [resolve('node_modules/@typescript/native/bin/tsc'), '-p', join(root, name)],
     { cwd: root, env: environment, timeout: 8000, maxBuffer: 256 * 1024 },
   ).catch((error: unknown) => {
     const details = error as { stdout?: string; stderr?: string };

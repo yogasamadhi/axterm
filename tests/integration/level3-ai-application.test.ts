@@ -424,12 +424,14 @@ it('stops a source by canceling and joining its actual readonly task without cre
   ).rejects.toThrow('stopped');
 });
 
-it.skipIf(process.platform === 'win32')(
+const isWindows = process.platform === 'win32';
+const bundledPowerShell = process.env.AXTERM_TEST_BUNDLED_PWSH;
+it.skipIf(isWindows && !bundledPowerShell)(
   'executes full-access work through the actual subprocess owner without command review or approval',
   async () => {
     const { mkdtemp, rm, writeFile, stat, readFile } = await import('node:fs/promises');
     const { tmpdir } = await import('node:os');
-    const { join } = await import('node:path');
+    const { dirname, join } = await import('node:path');
     const { default: LocalSubprocess } =
       await import('../../packages/infra/subprocess-local/src/index.ts');
     const { OwnedWorkspaceCommands } =
@@ -442,7 +444,12 @@ it.skipIf(process.platform === 'win32')(
     const processes = new Context();
     cleanup.push(() => processes.fiber.dispose());
     await processes.plugin(LocalSubprocess);
-    const commands = new OwnedWorkspaceCommands(processes.subprocess);
+    const commands = new OwnedWorkspaceCommands(
+      processes.subprocess,
+      process.platform,
+      process.env.ComSpec,
+      bundledPowerShell,
+    );
     cleanup.push(() => commands.close());
     const terminal = terminalSessionSchema.parse({
       id: randomUUID(),
@@ -468,14 +475,24 @@ it.skipIf(process.platform === 'win32')(
       { localHome: directory, remoteWorkspace: directory },
     );
     let modelRequests = 0;
+    const modelMessages: string[] = [];
     const endpoint = await server((request, response) => {
-      request.resume();
+      let body = '';
+      request.setEncoding('utf8');
+      request.on('data', (chunk: string) => {
+        body += chunk;
+      });
       request.on('end', () => {
+        modelMessages.push(body);
         modelRequests++;
         response.writeHead(200, { 'content-type': 'text/event-stream' });
         response.end(
           modelRequests === 1
-            ? piSseCommand('printf loop > loop.txt')
+            ? piSseCommand(
+                isWindows
+                  ? 'Set-Content -LiteralPath loop.txt -NoNewline -Value $PSHOME'
+                  : 'printf loop > loop.txt',
+              )
             : piSseText('openai-chat', 'Actual loop completed') + piSseEnd('openai-chat'),
         );
       });
@@ -505,12 +522,21 @@ it.skipIf(process.platform === 'win32')(
       terminalId: terminal.id,
     };
     const observation = await service.start(
-      { ...base, tool: { name: 'workspace.exec', args: { command: 'pwd' }, target: terminal.id } },
+      {
+        ...base,
+        tool: {
+          name: 'workspace.exec',
+          args: { command: isWindows ? '[Console]::Write($PWD)' : 'pwd' },
+          target: terminal.id,
+        },
+      },
       randomUUID(),
     );
     const observed = await finished(service, observation.id);
     expect(observed.state, JSON.stringify(observed)).toBe('succeeded');
-    expect(observed.result).toContain(directory);
+    expect(JSON.parse(observed.result!)).toMatchObject({
+      stdout: expect.stringContaining(directory),
+    });
     expect(f.repository.listToolCalls(observation.id)[0]).toMatchObject({ state: 'succeeded' });
     expect(f.repository.listToolCalls(observation.id)[0]?.review).toBeUndefined();
     expect(f.repository.listToolCalls(observation.id)[0]?.approvalSource).toBeUndefined();
@@ -520,7 +546,11 @@ it.skipIf(process.platform === 'win32')(
       {
         ...base,
         prompt: 'Remove owned.txt from this temporary directory',
-        tool: { name: 'workspace.exec', args: { command: 'rm owned.txt' }, target: terminal.id },
+        tool: {
+          name: 'workspace.exec',
+          args: { command: isWindows ? 'Remove-Item -LiteralPath owned.txt' : 'rm owned.txt' },
+          target: terminal.id,
+        },
       },
       randomUUID(),
     );
@@ -536,8 +566,13 @@ it.skipIf(process.platform === 'win32')(
       randomUUID(),
     );
     expect((await finished(service, loop.id)).result).toBe('Actual loop completed');
-    expect(await readFile(join(directory, 'loop.txt'), 'utf8')).toBe('loop');
+    expect(await readFile(join(directory, 'loop.txt'), 'utf8')).toBe(
+      isWindows ? dirname(bundledPowerShell!) : 'loop',
+    );
     expect(modelRequests).toBe(2);
+    expect(modelMessages[0]).toContain(
+      `Use ${isWindows ? 'PowerShell' : '/bin/sh'} syntax for local commands.`,
+    );
     expect(f.repository.listApprovals()).toEqual([]);
     expect(f.repository.listToolCalls(loop.id)[0]?.review).toBeUndefined();
     await service.close();

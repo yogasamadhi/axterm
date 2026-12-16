@@ -40,6 +40,9 @@ export class AiWorkspaceService {
   async bind(target: string, args: Record<string, unknown>) {
     return { ...commandSchema.parse(args), workspace: await this.resolve(target) };
   }
+  localShell(workspace: AiWorkspace): string | undefined {
+    if (workspace.execution === 'local') return this.commands.facts('', workspace).shell;
+  }
   targetReady(workspace: AiWorkspace): boolean {
     try {
       const terminal = this.terminals.get(workspace.terminalId);

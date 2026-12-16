@@ -22,6 +22,7 @@ import {
 } from './socket.ts';
 
 export type { ConnectionInteractions } from '../connect-protocol.ts';
+export { sendConnectionBytes } from './socket.ts';
 export type { ConnectionWebSocket, ConnectionWebSocketFactory } from './socket.ts';
 
 declare module '@deepseek-ai/cordis' {

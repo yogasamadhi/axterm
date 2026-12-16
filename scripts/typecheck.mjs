@@ -89,8 +89,12 @@ const configs = [
   'apps/desktop/tsconfig.shell.json',
 ];
 for (const config of configs) {
-  const result = spawnSync(process.execPath, ['node_modules/typescript/bin/tsc', '-p', config], {
-    stdio: 'inherit',
-  });
+  const result = spawnSync(
+    process.execPath,
+    ['node_modules/@typescript/native/bin/tsc', '-p', config],
+    {
+      stdio: 'inherit',
+    },
+  );
   if (result.status !== 0) process.exit(result.status ?? 1);
 }

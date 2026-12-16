@@ -1,4 +1,8 @@
-import type { ConnectionHandle, ConnectionWebSocket } from '@axterm/infra-connection/client';
+import {
+  sendConnectionBytes,
+  type ConnectionHandle,
+  type ConnectionWebSocket,
+} from '@axterm/infra-connection/client';
 import { REMOTE_DESKTOP_STREAM_PATH } from '@axterm/plugin-api/remote-desktop';
 import { idSchema } from '@axterm/plugin-api/catalog';
 const MAX_FRAME = 4 * 1024 * 1024,
@@ -157,7 +161,7 @@ class BoundSocket extends EventTarget {
       this.close(1008, 'protocol bounds');
       throw Error('REMOTE_DESKTOP_SOCKET_BOUNDS');
     }
-    this.physical.send(bytes);
+    sendConnectionBytes(this.physical, bytes);
   }
   close(code = 1000, reason = 'remote desktop closed') {
     if (!this.ended) this.physical.close(code, reason);

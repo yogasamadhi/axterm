@@ -15,7 +15,7 @@ export interface ConnectionWebSocket {
   /** Standard WebSocket state, from CONNECTING (0) through CLOSED (3). */
   readonly readyState: number;
   /** Raw channel frames; each owning channel validates and bounds its own protocol. */
-  send(data: string | Uint8Array): void;
+  send(data: string | Uint8Array<ArrayBuffer>): void;
   binaryType?: string;
   readonly bufferedAmount?: number;
   /**
@@ -41,6 +41,18 @@ export interface ConnectionWebSocket {
     event: Event,
     listener: (event: ConnectionWebSocketEventMap[Event]) => void,
   ): void;
+}
+
+export function sendConnectionBytes(
+  socket: Pick<ConnectionWebSocket, 'send'>,
+  bytes: Uint8Array,
+): void {
+  const { buffer, byteOffset, byteLength } = bytes;
+  socket.send(
+    buffer instanceof ArrayBuffer
+      ? new Uint8Array(buffer, byteOffset, byteLength)
+      : new Uint8Array(bytes),
+  );
 }
 
 /**

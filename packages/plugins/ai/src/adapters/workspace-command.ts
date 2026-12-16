@@ -1,13 +1,49 @@
+import { win32 } from 'node:path';
 import type { SubprocessService, SubprocessHandle } from '@axterm/plugin-api/host';
 import type { AiWorkspace } from '@axterm/plugin-api/ai';
 import type { AiWorkspaceCommands, WorkspaceExecutionFacts } from '../ports/workspace-command.ts';
 import { ApplicationError } from '../application/errors.ts';
+
+function localWorkspaceCommand(
+  command: string,
+  platform: NodeJS.Platform,
+  comSpec: string | undefined,
+  bundledPowerShell: string | undefined,
+) {
+  if (platform !== 'win32')
+    return { shell: '/bin/sh', executable: '/bin/sh', arguments: ['-c', command] };
+
+  if (bundledPowerShell && win32.isAbsolute(bundledPowerShell)) {
+    return {
+      shell: 'PowerShell',
+      executable: bundledPowerShell,
+      // pwsh expects UTF-16LE for -EncodedCommand. This preserves quotes and newlines through CreateProcess.
+      arguments: [
+        '-NoLogo',
+        '-NoProfile',
+        '-NonInteractive',
+        '-EncodedCommand',
+        Buffer.from(command, 'utf16le').toString('base64'),
+      ],
+      env: { POWERSHELL_TELEMETRY_OPTOUT: '1', POWERSHELL_UPDATECHECK: 'Off' },
+    };
+  }
+
+  const executable = comSpec || 'cmd.exe';
+  return {
+    shell: /(?:^|[\\/])cmd\.exe$/iu.test(executable) ? 'cmd.exe' : executable,
+    executable,
+    arguments: ['/d', '/s', '/c', `"${command}"`],
+    windowsVerbatimArguments: true,
+  };
+}
 
 export function workspaceExecutionFacts(
   command: string,
   workspace: AiWorkspace,
   platform = process.platform,
   comSpec = process.env.ComSpec,
+  bundledPowerShell = process.env.AXTERM_BUNDLED_PWSH,
 ): WorkspaceExecutionFacts {
   if (workspace.execution === 'ssh') {
     const quote = (value: string) => `'${value.replaceAll("'", "'\\''")}'`;
@@ -20,12 +56,11 @@ export function workspaceExecutionFacts(
       ...(workspace.connectionId ? { connectionId: workspace.connectionId } : {}),
     };
   }
-  const executable = platform === 'win32' ? comSpec || 'cmd.exe' : '/bin/sh';
+  const shell = localWorkspaceCommand(command, platform, comSpec, bundledPowerShell);
   return {
-    shell:
-      platform === 'win32' && /(?:^|[\\/])cmd\.exe$/iu.test(executable) ? 'cmd.exe' : executable,
-    executable,
-    arguments: platform === 'win32' ? ['/d', '/s', '/c', `"${command}"`] : ['-c', command],
+    shell: shell.shell,
+    executable: shell.executable,
+    arguments: shell.arguments,
     command,
     cwd: workspace.commandDirectory,
   };
@@ -40,9 +75,16 @@ export class OwnedWorkspaceCommands implements AiWorkspaceCommands {
     private readonly subprocess: Pick<SubprocessService, 'spawn'>,
     private readonly platform = process.platform,
     private readonly comSpec = process.env.ComSpec,
+    private readonly bundledPowerShell = process.env.AXTERM_BUNDLED_PWSH,
   ) {}
   facts(command: string, workspace: AiWorkspace) {
-    return workspaceExecutionFacts(command, workspace, this.platform, this.comSpec);
+    return workspaceExecutionFacts(
+      command,
+      workspace,
+      this.platform,
+      this.comSpec,
+      this.bundledPowerShell,
+    );
   }
   resourceCount(): number {
     return this.pending.size + this.failed.size;
@@ -102,16 +144,19 @@ export class OwnedWorkspaceCommands implements AiWorkspaceCommands {
       throw new ApplicationError('VALIDATION_ERROR', 'Invalid workspace command', 400);
     const stop = new AbortController();
     const active = AbortSignal.any([signal, stop.signal]);
-    const argv =
-      this.platform === 'win32'
-        ? [this.comSpec || 'cmd.exe', '/d', '/s', '/c', `"${command}"`]
-        : ['/bin/sh', '-c', command];
+    const shell = localWorkspaceCommand(
+      command,
+      this.platform,
+      this.comSpec,
+      this.bundledPowerShell,
+    );
     const child = this.subprocess.spawn({
-      argv,
+      argv: [shell.executable, ...shell.arguments],
       cwd,
       graceMs: 500,
       signal: active,
-      ...(this.platform === 'win32' ? { windowsVerbatimArguments: true } : {}),
+      ...(shell.windowsVerbatimArguments ? { windowsVerbatimArguments: true } : {}),
+      ...(shell.env ? { env: shell.env } : {}),
       stdio: { stdin: 'ignore', stdout: 'pipe', stderr: 'pipe' },
     });
     let count = 0;

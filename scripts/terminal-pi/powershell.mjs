@@ -8,6 +8,11 @@ const maxTimeoutSeconds = 2_147_483.647;
 /** The Pi PowerShell resolver has no executable override. Its operations seam takes a fixed path. */
 export function createBundledPowerShellOperations(executable) {
   return {
+    /**
+     * @param {string} command
+     * @param {string} cwd
+     * @param {{ onData: (data: Buffer) => void, signal?: AbortSignal, timeout?: number, env?: NodeJS.ProcessEnv }} options
+     */
     async exec(command, cwd, { onData, signal, timeout, env }) {
       if (signal?.aborted) throw new Error('aborted');
       if (

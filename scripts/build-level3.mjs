@@ -116,7 +116,7 @@ for (const packagePath of packages) {
     const types = spawnSync(
       process.execPath,
       [
-        join(root, 'node_modules/typescript/bin/tsc'),
+        join(root, 'node_modules/@typescript/native/bin/tsc'),
         '-p',
         join(directory, 'tsconfig.generated.json'),
       ],
@@ -256,7 +256,7 @@ for (const name of businessPackages) {
   const result = spawnSync(
     process.execPath,
     [
-      join(root, 'node_modules/typescript/bin/tsc'),
+      join(root, 'node_modules/@typescript/native/bin/tsc'),
       '-p',
       join(directory, 'tsconfig.generated.json'),
     ],
@@ -325,7 +325,7 @@ for (const name of businessPackages) {
   const result = spawnSync(
     process.execPath,
     [
-      join(root, 'node_modules/typescript/bin/tsc'),
+      join(root, 'node_modules/@typescript/native/bin/tsc'),
       '-p',
       join(directory, 'tsconfig.generated.json'),
     ],
@@ -369,7 +369,7 @@ await writeFile(join(webPackage, 'tsconfig.generated.json'), JSON.stringify(webC
 const webTypes = spawnSync(
   process.execPath,
   [
-    join(root, 'node_modules/typescript/bin/tsc'),
+    join(root, 'node_modules/@typescript/native/bin/tsc'),
     '-p',
     join(webPackage, 'tsconfig.generated.json'),
   ],
@@ -394,7 +394,11 @@ for (const application of ['cli', 'desktop-host']) {
   await writeFile(join(cli, 'tsconfig.generated.json'), JSON.stringify(config, null, 2));
   const declarations = spawnSync(
     process.execPath,
-    [join(root, 'node_modules/typescript/bin/tsc'), '-p', join(cli, 'tsconfig.generated.json')],
+    [
+      join(root, 'node_modules/@typescript/native/bin/tsc'),
+      '-p',
+      join(cli, 'tsconfig.generated.json'),
+    ],
     { stdio: 'inherit' },
   );
   if (declarations.status !== 0) throw new Error('Strict Profile runner declarations failed');
